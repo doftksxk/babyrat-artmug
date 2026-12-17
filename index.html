@@ -168,21 +168,42 @@
     padding: 6px 12px; font-size: 12px; font-weight: 800; box-shadow: 0 3px 8px rgba(181, 62, 44, 0.25);
   }
 
-  /* 4. 대표 작업 내역 */
+  /* 코드 4. 대표 작업 내역 (호버 시 선명화 및 글자 숨김) 시작 */
   .azia-career-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
   .azia-career-card {
     background: var(--parchment-card); border: 1.5px solid #D9C09C; border-radius: 12px;
     min-height: 92px; padding: 14px 10px; display: flex; flex-direction: column;
     align-items: center; justify-content: center; text-align: center;
     position: relative; overflow: hidden; box-shadow: 0 3px 8px rgba(74, 46, 27, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .azia-career-card:has(.azia-career-bg) { cursor: pointer; }
+  .azia-career-card:has(.azia-career-bg):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(74, 46, 27, 0.14);
   }
   .azia-career-bg {
     position: absolute; inset: 0; background-size: cover; background-position: center;
     filter: blur(4px); opacity: 0.2; transform: scale(1.08);
+    transition: filter 0.28s ease, opacity 0.28s ease, transform 0.28s ease;
   }
-  .azia-career-name { position: relative; z-index: 1; font-size: 14px; font-weight: 800; color: var(--ink-deep); }
-  .azia-career-role { position: relative; z-index: 1; font-size: 12px; font-weight: 700; color: var(--ink-main); margin-top: 3px; }
-
+  .azia-career-card:has(.azia-career-bg):hover .azia-career-bg {
+    filter: blur(0); opacity: 1; transform: scale(1);
+  }
+  .azia-career-name {
+    position: relative; z-index: 1; font-size: 14px; font-weight: 800; color: var(--ink-deep);
+    transition: opacity 0.22s ease;
+  }
+  .azia-career-role {
+    position: relative; z-index: 1; font-size: 12px; font-weight: 700; color: var(--ink-main); margin-top: 3px;
+    transition: opacity 0.22s ease;
+  }
+  .azia-career-card:has(.azia-career-bg):hover .azia-career-name,
+  .azia-career-card:has(.azia-career-bg):hover .azia-career-role {
+    opacity: 0;
+  }
+  /* 코드 4. 대표 작업 내역 (호버 시 선명화 및 글자 숨김) 끝 */
+  
   /* 5. 달력 · 예약 현황 */
   .azia-schedule-grid { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 18px; }
   .azia-cal-panel, .azia-slot-panel {
