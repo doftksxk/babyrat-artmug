@@ -661,13 +661,13 @@
   document.getElementById("azia-at-title").textContent = cfg.atelierTitle;
   document.getElementById("azia-at-sub").textContent = cfg.atelierSub;
   var cats = cfg.categories || [];
+  // 코드 연금술 도감 페이지 넘기기(높이 고정) 시작
   var activeCatId = cats.length ? cats[0].id : "";
-  var visibleCount = 9;
+  var currentPage = 1;
   var tabBar = document.getElementById("azia-tab-bar");
   var pricePanel = document.getElementById("azia-price-panel");
   var cardGrid = document.getElementById("azia-card-grid");
   var moreWrap = document.getElementById("azia-more-wrap");
-  var moreBtn = document.getElementById("azia-more-btn");
 
   var modal = document.getElementById("azia-modal");
   var modalImg = document.getElementById("azia-modal-img");
@@ -704,7 +704,12 @@
       btn.type = "button";
       btn.className = "azia-tab-btn" + (cat.id === activeCatId ? " active" : "");
       btn.textContent = cat.tab;
-      btn.onclick = function() { activeCatId = cat.id; visibleCount = 9; renderTabs(); renderCategory(); };
+      btn.onclick = function() {
+        activeCatId = cat.id;
+        currentPage = 1;
+        renderTabs();
+        renderCategory();
+      };
       tabBar.appendChild(btn);
     });
   }
@@ -712,6 +717,7 @@
   function renderCategory() {
     var cat = cats.filter(function(c) { return c.id === activeCatId; })[0];
     if (!cat) return;
+
     var pricesHtml = (cat.prices || []).map(function(p) {
       return '<div class="azia-price-item' + (p.best ? ' best' : '') + '">' +
         '<div><div class="azia-pi-name">' + p.name + '</div><div class="azia-pi-desc">' + p.desc + '</div></div>' +
@@ -724,9 +730,16 @@
 
     cardGrid.className = "azia-card-grid" + (cat.cols === 4 ? " cols-4" : cat.cols === 2 ? " cols-2" : "");
     cardGrid.innerHTML = "";
+
     var works = cat.works || [];
-    works.slice(0, visibleCount).forEach(function(work, idx) {
-      var num = (idx + 1) < 10 ? "0" + (idx + 1) : "" + (idx + 1);
+    var perPage = (cat.cols || 3) * 2; // 항상 2줄 고정 (2열=4개, 3열=6개, 4열=8개)
+    var totalPages = Math.max(1, Math.ceil(works.length / perPage));
+    if (currentPage > totalPages) currentPage = totalPages;
+    var startIdx = (currentPage - 1) * perPage;
+
+    works.slice(startIdx, startIdx + perPage).forEach(function(work, i) {
+      var realIdx = startIdx + i;
+      var num = (realIdx + 1) < 10 ? "0" + (realIdx + 1) : "" + (realIdx + 1);
       var card = document.createElement("div");
       card.className = "azia-pf-card";
       var ytId = work.video ? getYouTubeId(work.video) : "";
@@ -743,15 +756,30 @@
       card.onclick = function() { openMediaModal(work); };
       cardGrid.appendChild(card);
     });
-    if (works.length > visibleCount) {
-      moreWrap.style.display = "block";
-      moreBtn.textContent = "+ 작품 더보기 (" + visibleCount + " / " + works.length + ")";
+
+    if (totalPages > 1) {
+      moreWrap.style.display = "flex";
+      moreWrap.style.justifyContent = "center";
+      moreWrap.style.alignItems = "center";
+      moreWrap.style.gap = "12px";
+      moreWrap.innerHTML =
+        '<button type="button" class="azia-more-btn" id="azia-prev-page"' + (currentPage === 1 ? ' style="opacity:0.4;cursor:default;"' : '') + '>◀ 이전</button>' +
+        '<span style="color:#F7C892;font-weight:800;font-size:14px;">' + currentPage + ' / ' + totalPages + '</span>' +
+        '<button type="button" class="azia-more-btn" id="azia-next-page"' + (currentPage === totalPages ? ' style="opacity:0.4;cursor:default;"' : '') + '>다음 ▶</button>';
+
+      document.getElementById("azia-prev-page").onclick = function() {
+        if (currentPage > 1) { currentPage--; renderCategory(); }
+      };
+      document.getElementById("azia-next-page").onclick = function() {
+        if (currentPage < totalPages) { currentPage++; renderCategory(); }
+      };
     } else {
       moreWrap.style.display = "none";
+      moreWrap.innerHTML = "";
     }
   }
-  moreBtn.onclick = function() { visibleCount += 9; renderCategory(); };
   if (cats.length) { renderTabs(); renderCategory(); }
+  // 코드 연금술 도감 페이지 넘기기(높이 고정) 끝
 
   // 6. 진행 방식 · 공지사항 · 신청 양식
   var procList = document.getElementById("azia-process-list");
