@@ -661,9 +661,8 @@
   document.getElementById("azia-at-title").textContent = cfg.atelierTitle;
   document.getElementById("azia-at-sub").textContent = cfg.atelierSub;
   var cats = cfg.categories || [];
-  // 코드 연금술 도감 페이지 넘기기(높이 고정) 시작
+  // 코드 연금술 도감 전체 펼치기(페이지 넘기기 없음) 시작
   var activeCatId = cats.length ? cats[0].id : "";
-  var currentPage = 1;
   var tabBar = document.getElementById("azia-tab-bar");
   var pricePanel = document.getElementById("azia-price-panel");
   var cardGrid = document.getElementById("azia-card-grid");
@@ -706,7 +705,6 @@
       btn.textContent = cat.tab;
       btn.onclick = function() {
         activeCatId = cat.id;
-        currentPage = 1;
         renderTabs();
         renderCategory();
       };
@@ -732,14 +730,8 @@
     cardGrid.innerHTML = "";
 
     var works = cat.works || [];
-    var perPage = (cat.cols || 3) * 2; // 항상 2줄 고정 (2열=4개, 3열=6개, 4열=8개)
-    var totalPages = Math.max(1, Math.ceil(works.length / perPage));
-    if (currentPage > totalPages) currentPage = totalPages;
-    var startIdx = (currentPage - 1) * perPage;
-
-    works.slice(startIdx, startIdx + perPage).forEach(function(work, i) {
-      var realIdx = startIdx + i;
-      var num = (realIdx + 1) < 10 ? "0" + (realIdx + 1) : "" + (realIdx + 1);
+    works.forEach(function(work, idx) {
+      var num = (idx + 1) < 10 ? "0" + (idx + 1) : "" + (idx + 1);
       var card = document.createElement("div");
       card.className = "azia-pf-card";
       var ytId = work.video ? getYouTubeId(work.video) : "";
@@ -757,29 +749,11 @@
       cardGrid.appendChild(card);
     });
 
-    if (totalPages > 1) {
-      moreWrap.style.display = "flex";
-      moreWrap.style.justifyContent = "center";
-      moreWrap.style.alignItems = "center";
-      moreWrap.style.gap = "12px";
-      moreWrap.innerHTML =
-        '<button type="button" class="azia-more-btn" id="azia-prev-page"' + (currentPage === 1 ? ' style="opacity:0.4;cursor:default;"' : '') + '>◀ 이전</button>' +
-        '<span style="color:#F7C892;font-weight:800;font-size:14px;">' + currentPage + ' / ' + totalPages + '</span>' +
-        '<button type="button" class="azia-more-btn" id="azia-next-page"' + (currentPage === totalPages ? ' style="opacity:0.4;cursor:default;"' : '') + '>다음 ▶</button>';
-
-      document.getElementById("azia-prev-page").onclick = function() {
-        if (currentPage > 1) { currentPage--; renderCategory(); }
-      };
-      document.getElementById("azia-next-page").onclick = function() {
-        if (currentPage < totalPages) { currentPage++; renderCategory(); }
-      };
-    } else {
-      moreWrap.style.display = "none";
-      moreWrap.innerHTML = "";
-    }
+    moreWrap.style.display = "none";
+    moreWrap.innerHTML = "";
   }
   if (cats.length) { renderTabs(); renderCategory(); }
-  // 코드 연금술 도감 페이지 넘기기(높이 고정) 끝
+  // 코드 연금술 도감 전체 펼치기(페이지 넘기기 없음) 끝
 
   // 6. 진행 방식 · 공지사항 · 신청 양식
   var procList = document.getElementById("azia-process-list");
