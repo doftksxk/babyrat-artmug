@@ -28,7 +28,66 @@
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
+  /* 코드 스크롤바 숨김 및 로고·영상 플레이어 스타일 시작 */
+  html {
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+  }
+  .azia-company-logo-wrap {
+    margin: 0 auto 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .azia-company-logo-wrap img {
+    max-width: 120px;
+    max-height: 120px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 4px 10px rgba(74, 46, 27, 0.16));
+  }
+  .azia-pf-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: rgba(59, 36, 22, 0.78);
+    border: 2.5px solid #FBF4E4;
+    color: #FFFBF0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    padding-left: 3px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    pointer-events: none;
+  }
+  .azia-modal-video-wrap {
+    display: none;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #1A110C;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .azia-modal-video-wrap iframe,
+  .azia-modal-video-wrap video {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+  }
+  /* 코드 스크롤바 숨김 및 로고·영상 플레이어 스타일 끝 */
   body {
     font-family: 'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
     background-color: var(--parchment-bg);
@@ -770,7 +829,10 @@
   <!-- 코드 2. [아기쥐작업소] 공방(회사) 소개 간판 시작 -->
   <div class="azia-company-card">
     <div class="azia-company-eyebrow">✦ BABYRAT ALCHEMY STUDIO · SINCE 2016 ✦</div>
-    <h1 class="azia-company-title">🐭 아기쥐작업소</h1>
+    <!-- 코드 아기쥐작업소 전용 로고 심볼 시작 -->
+    <div class="azia-company-logo-wrap" id="azia-company-logo-box" style="display:none;"></div>
+    <h1 class="azia-company-title" id="azia-company-title">🐭 아기쥐작업소</h1>
+    <!-- 코드 아기쥐작업소 전용 로고 심볼 끝 -->
     <p class="azia-company-desc">
       치지직 · 숲 · 유튜브 스트리머를 위한 <b>방송용 SD 일러스트 · 구독티콘 · 구독뱃지 · SD 애니메이션</b> 전문 공방입니다.<br>
       10년 동안 쌓아온 노하우로 귀여운 도안에 쫀득한 생명을 불어넣어, 방송을 빛내줄 나만의 마법 골렘을 연성해 드립니다!
@@ -952,6 +1014,7 @@
   <div class="azia-modal-card">
     <button type="button" class="azia-modal-close" id="azia-modal-close">×</button>
     <img id="azia-modal-img" src="" alt="포트폴리오 확대">
+    <div class="azia-modal-video-wrap" id="azia-modal-video-wrap"></div>
     <div class="azia-modal-title" id="azia-modal-title"></div>
   </div>
 </div>
@@ -963,10 +1026,14 @@
 (function() {
   /* =====================================================================
      ★ 작가님이 앞으로 수정하실 곳은 바로 이 [AZIA_CONFIG] 영역뿐입니다!
-     이미지 주소는 깃허브에 이미지를 올린 뒤 경로(예: "images/sd01.png")나
-     외부 이미지 URL을 따옴표("") 안에 넣어주시면 자동으로 뜹니다.
+     - 이미지 주소: 깃허브에 올린 경로(예: "images/logo.png") 또는 이미지 URL
+     - 영상 주소: 유튜브 링크(일반/쇼츠 모두 가능) 또는 MP4 경로(예: "videos/intro01.mp4")
+       ※ 유튜브 링크를 넣으면 썸네일이 자동으로 뜹니다! (따로 img를 넣으면 그 이미지가 우선 표시됨)
      ===================================================================== */
   var AZIA_CONFIG = {
+    // 0) 아기쥐작업소 전용 로고 심볼 이미지 주소 (예: "images/logo.png")
+    companyLogoUrl: "",
+
     // 1) 상단 종업원(조수) 아지아 프로필 이미지 주소
     avatarUrl: "",
 
@@ -1088,12 +1155,12 @@
           { name: "영상용 사이즈 변경", desc: "유튜브 투고 · 인/아웃트로 소재 활용", cost: "+55,000원" }
         ],
         works: [
-          { title: "간단 부분액팅 01", img: "" },
-          { title: "고퀄 풀액팅 02", img: "" },
-          { title: "후원 움짤 03", img: "" },
-          { title: "짚톡 모션 04", img: "" },
-          { title: "SD 루프 애니 05", img: "" },
-          { title: "SD 이펙트 움짤 06", img: "" }
+          { title: "간단 부분액팅 01", img: "", video: "" },
+          { title: "고퀄 풀액팅 02", img: "", video: "" },
+          { title: "후원 움짤 03", img: "", video: "" },
+          { title: "짚톡 모션 04", img: "", video: "" },
+          { title: "SD 루프 애니 05", img: "", video: "" },
+          { title: "SD 이펙트 움짤 06", img: "", video: "" }
         ]
       },
       {
@@ -1114,10 +1181,10 @@
           { name: "스토리텔링 인트로 (7초)", desc: "기승전결 시네마틱 인트로 + BGM", cost: "600,000원" }
         ],
         works: [
-          { title: "스토리텔링 인트로 01", img: "" },
-          { title: "포즈 트랜지션 02", img: "" },
-          { title: "아웃트로 모먼트 03", img: "" },
-          { title: "후원 애니메이션 04", img: "" }
+          { title: "스토리텔링 인트로 01", img: "", video: "" },
+          { title: "포즈 트랜지션 02", img: "", video: "" },
+          { title: "아웃트로 모먼트 03", img: "", video: "" },
+          { title: "후원 애니메이션 04", img: "", video: "" }
         ]
       },
       {
@@ -1146,6 +1213,21 @@
   };
 
   /* ================= 아래부터는 자동 작동 코드 (수정 X) ================= */
+
+  // 유튜브 ID 자동 추출 헬퍼
+  function getYouTubeId(url) {
+    if (!url) return "";
+    var match = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([a-zA-Z0-9_-]{11})/);
+    return match ? match[1] : "";
+  }
+
+  // 0. 아기쥐작업소 전용 로고 심볼 적용
+  if (AZIA_CONFIG.companyLogoUrl) {
+    var logoBox = document.getElementById("azia-company-logo-box");
+    logoBox.innerHTML = '<img src="' + AZIA_CONFIG.companyLogoUrl + '" alt="아기쥐작업소 로고">';
+    logoBox.style.display = "flex";
+    document.getElementById("azia-company-title").textContent = "아기쥐작업소";
+  }
 
   // 1. 프로필 이미지 적용
   if (AZIA_CONFIG.avatarUrl) {
@@ -1210,7 +1292,7 @@
     slotTbody.appendChild(tr);
   });
 
-  // 5. 연금술 도감(탭 + 가격표 + 양피지 카드 + 더보기)
+  // 5. 연금술 도감(탭 + 가격표 + 양피지 카드 + 영상 재생 + 더보기)
   var activeCatId = AZIA_CONFIG.categories[0].id;
   var visibleCount = 9;
   var tabBar = document.getElementById("azia-tab-bar");
@@ -1218,6 +1300,42 @@
   var cardGrid = document.getElementById("azia-card-grid");
   var moreWrap = document.getElementById("azia-more-wrap");
   var moreBtn = document.getElementById("azia-more-btn");
+
+  var modal = document.getElementById("azia-modal");
+  var modalImg = document.getElementById("azia-modal-img");
+  var modalVideoWrap = document.getElementById("azia-modal-video-wrap");
+  var modalTitle = document.getElementById("azia-modal-title");
+
+  function openMediaModal(work) {
+    modalTitle.textContent = work.title;
+    if (work.video) {
+      modalImg.style.display = "none";
+      modalImg.src = "";
+      modalVideoWrap.style.display = "block";
+      var ytId = getYouTubeId(work.video);
+      if (ytId) {
+        modalVideoWrap.innerHTML =
+          '<iframe src="https://www.youtube.com/embed/' + ytId + '?autoplay=1&rel=0" ' +
+          'allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+      } else {
+        modalVideoWrap.innerHTML =
+          '<video src="' + work.video + '" controls autoplay playsinline></video>';
+      }
+      modal.classList.add("open");
+    } else if (work.img) {
+      modalVideoWrap.style.display = "none";
+      modalVideoWrap.innerHTML = "";
+      modalImg.style.display = "block";
+      modalImg.src = work.img;
+      modal.classList.add("open");
+    }
+  }
+
+  function closeMediaModal() {
+    modal.classList.remove("open");
+    modalVideoWrap.innerHTML = "";
+    modalImg.src = "";
+  }
 
   function renderTabs() {
     tabBar.innerHTML = "";
@@ -1262,14 +1380,21 @@
       var card = document.createElement("div");
       card.className = "azia-pf-card";
 
-      var thumbContent = work.img
-        ? '<img src="' + work.img + '" alt="' + work.title + '" loading="lazy">'
-        : '<span>' + work.title + '<br>(이미지 추가 자리)</span>';
+      var ytId = work.video ? getYouTubeId(work.video) : "";
+      var thumbUrl = work.img || (ytId ? "https://img.youtube.com/vi/" + ytId + "/hqdefault.jpg" : "");
+      var isVideo = !!work.video;
+
+      var thumbContent = thumbUrl
+        ? '<img src="' + thumbUrl + '" alt="' + work.title + '" loading="lazy">'
+        : '<span>' + work.title + '<br>(' + (isVideo ? '영상 링크 연결됨' : '이미지/영상 추가 자리') + ')</span>';
+
+      var playBadge = isVideo ? '<span class="azia-pf-play">▶</span>' : '';
 
       card.innerHTML =
         '<div class="azia-pf-thumb' + (cat.wide ? ' wide' : '') + '">' +
           thumbContent +
-          '<span class="azia-pf-zoom">↗</span>' +
+          playBadge +
+          '<span class="azia-pf-zoom">' + (isVideo ? '▶' : '↗') + '</span>' +
         '</div>' +
         '<div class="azia-pf-foot">' +
           '<span class="azia-pf-title">' + work.title + '</span>' +
@@ -1277,10 +1402,7 @@
         '</div>';
 
       card.onclick = function() {
-        if (!work.img) return;
-        document.getElementById("azia-modal-img").src = work.img;
-        document.getElementById("azia-modal-title").textContent = work.title;
-        document.getElementById("azia-modal").classList.add("open");
+        openMediaModal(work);
       };
       cardGrid.appendChild(card);
     });
@@ -1299,9 +1421,8 @@
   };
 
   // 6. 라이트박스 닫기
-  var modal = document.getElementById("azia-modal");
-  document.getElementById("azia-modal-close").onclick = function() { modal.classList.remove("open"); };
-  modal.onclick = function(e) { if (e.target === modal) modal.classList.remove("open"); };
+  document.getElementById("azia-modal-close").onclick = closeMediaModal;
+  modal.onclick = function(e) { if (e.target === modal) closeMediaModal(); };
 
   // 7. 신청 양식 원클릭 복사
   var copyBtn = document.getElementById("azia-copy-btn");
@@ -1329,6 +1450,7 @@
 })();
 </script>
 <!-- 코드 작가님 전용 초간단 수정 영역 & 작동 스크립트 끝 -->
+
 </body>
 </html>
 <!-- ====== [PART 2/2 끝 — 전체 파일 완성] ====== -->
