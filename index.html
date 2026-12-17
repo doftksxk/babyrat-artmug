@@ -343,6 +343,43 @@
   .azia-modal-card img { width: 100%; max-height: 72vh; object-fit: contain; border-radius: 12px; background: #EFE2CC; }
   .azia-modal-video-wrap { display: none; width: 100%; aspect-ratio: 16 / 9; background: #1A110C; border-radius: 12px; overflow: hidden; }
   .azia-modal-video-wrap iframe, .azia-modal-video-wrap video { width: 100%; height: 100%; border: none; display: block; }
+    /* 코드 GIF 묶음 뱃지 및 팝업 격자 스타일 시작 */
+  .azia-pf-gif-badge {
+    position: absolute; top: 8px; left: 8px;
+    background: rgba(59, 36, 22, 0.86); color: #FFFBF0;
+    border: 1.5px solid #DFB584; border-radius: 999px;
+    padding: 3px 9px; font-size: 11px; font-weight: 800;
+    letter-spacing: 0.4px; pointer-events: none;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.28);
+  }
+  .azia-modal-gif-grid {
+    display: none;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-height: 70vh;
+    overflow-y: auto;
+    padding: 10px;
+    background: #231812;
+    border-radius: 12px;
+  }
+  .azia-modal-gif-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+  .azia-modal-gif-item {
+    background: #2F2119;
+    border: 1.5px solid #6B4B37;
+    border-radius: 10px;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    display: flex; align-items: center; justify-content: center;
+    padding: 6px;
+  }
+  .azia-modal-gif-item img {
+    width: 100%; height: 100%;
+    max-height: none;
+    object-fit: contain;
+    background: transparent;
+    border-radius: 6px;
+  }
+  /* 코드 GIF 묶음 뱃지 및 팝업 격자 스타일 끝 */
   .azia-modal-title { margin-top: 10px; font-size: 15px; font-weight: 800; color: #3B2416; }
   .azia-modal-close {
     position: absolute; top: -14px; right: -14px; width: 36px; height: 36px; border-radius: 50%;
@@ -505,6 +542,11 @@
     <button type="button" class="azia-modal-close" id="azia-modal-close">×</button>
     <img id="azia-modal-img" src="" alt="포트폴리오 확대">
     <div class="azia-modal-video-wrap" id="azia-modal-video-wrap"></div>
+    
+    <!-- 코드 팝업 GIF 묶음 재생 영역 시작 -->
+    <div class="azia-modal-gif-grid" id="azia-modal-gif-grid"></div>
+    <!-- 코드 팝업 GIF 묶음 재생 영역 끝 -->
+    
     <div class="azia-modal-title" id="azia-modal-title"></div>
   </div>
 </div>
@@ -661,7 +703,7 @@
   document.getElementById("azia-at-title").textContent = cfg.atelierTitle;
   document.getElementById("azia-at-sub").textContent = cfg.atelierSub;
   var cats = cfg.categories || [];
-  // 코드 연금술 도감 전체 펼치기(페이지 넘기기 없음) 시작
+  // 코드 연금술 도감 전체 펼치기 및 GIF 묶음 팝업 재생 시작
   var activeCatId = cats.length ? cats[0].id : "";
   var tabBar = document.getElementById("azia-tab-bar");
   var pricePanel = document.getElementById("azia-price-panel");
@@ -671,12 +713,23 @@
   var modal = document.getElementById("azia-modal");
   var modalImg = document.getElementById("azia-modal-img");
   var modalVideoWrap = document.getElementById("azia-modal-video-wrap");
+  var modalGifGrid = document.getElementById("azia-modal-gif-grid");
   var modalTitle = document.getElementById("azia-modal-title");
 
   function openMediaModal(work) {
     modalTitle.textContent = work.title || "";
-    if (work.video) {
-      modalImg.style.display = "none"; modalImg.src = "";
+    modalImg.style.display = "none"; modalImg.src = "";
+    modalVideoWrap.style.display = "none"; modalVideoWrap.innerHTML = "";
+    modalGifGrid.style.display = "none"; modalGifGrid.innerHTML = "";
+
+    if (work.gifs && work.gifs.length) {
+      modalGifGrid.className = "azia-modal-gif-grid" + (work.gifs.length <= 4 ? " cols-2" : "");
+      modalGifGrid.innerHTML = work.gifs.map(function(gSrc) {
+        return '<div class="azia-modal-gif-item"><img src="' + gSrc + '" alt="GIF 샘플"></div>';
+      }).join("");
+      modalGifGrid.style.display = "grid";
+      modal.classList.add("open");
+    } else if (work.video) {
       modalVideoWrap.style.display = "block";
       var ytId = getYouTubeId(work.video);
       modalVideoWrap.innerHTML = ytId
@@ -684,14 +737,15 @@
         : '<video src="' + work.video + '" controls autoplay playsinline></video>';
       modal.classList.add("open");
     } else if (work.img) {
-      modalVideoWrap.style.display = "none"; modalVideoWrap.innerHTML = "";
       modalImg.style.display = "block"; modalImg.src = work.img;
       modal.classList.add("open");
     }
   }
   function closeMediaModal() {
     modal.classList.remove("open");
-    modalVideoWrap.innerHTML = ""; modalImg.src = "";
+    modalVideoWrap.innerHTML = "";
+    modalGifGrid.innerHTML = "";
+    modalImg.src = "";
   }
   document.getElementById("azia-modal-close").onclick = closeMediaModal;
   modal.onclick = function(e) { if (e.target === modal) closeMediaModal(); };
@@ -737,13 +791,15 @@
       var ytId = work.video ? getYouTubeId(work.video) : "";
       var thumbUrl = work.img || (ytId ? "https://img.youtube.com/vi/" + ytId + "/hqdefault.jpg" : "");
       var isVideo = !!work.video;
+      var hasGifs = !!(work.gifs && work.gifs.length);
       var thumbContent = thumbUrl
         ? '<img src="' + thumbUrl + '" alt="' + work.title + '" loading="lazy">'
         : '<span>' + work.title + '<br>(편집기에서 이미지/영상 추가)</span>';
       card.innerHTML =
         '<div class="azia-pf-thumb' + (cat.wide ? ' wide' : '') + '">' + thumbContent +
-        (isVideo ? '<span class="azia-pf-play">▶</span>' : '') +
-        '<span class="azia-pf-zoom">' + (isVideo ? '▶' : '↗') + '</span></div>' +
+        (hasGifs ? '<span class="azia-pf-gif-badge">GIF ×' + work.gifs.length + '</span>' : '') +
+        (isVideo && !hasGifs ? '<span class="azia-pf-play">▶</span>' : '') +
+        '<span class="azia-pf-zoom">' + (hasGifs ? '🎞️' : (isVideo ? '▶' : '↗')) + '</span></div>' +
         '<div class="azia-pf-foot"><span class="azia-pf-title">' + work.title + '</span><span class="azia-pf-num">' + num + '</span></div>';
       card.onclick = function() { openMediaModal(work); };
       cardGrid.appendChild(card);
@@ -753,7 +809,7 @@
     moreWrap.innerHTML = "";
   }
   if (cats.length) { renderTabs(); renderCategory(); }
-  // 코드 연금술 도감 전체 펼치기(페이지 넘기기 없음) 끝
+  // 코드 연금술 도감 전체 펼치기 및 GIF 묶음 팝업 재생 끝
 
   // 6. 진행 방식 · 공지사항 · 신청 양식
   var procList = document.getElementById("azia-process-list");
