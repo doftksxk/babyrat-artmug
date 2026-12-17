@@ -1,0 +1,776 @@
+<!-- 코드 전체 스타일(CSS) 시작 -->
+<style>
+  @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+  @import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&display=swap');
+
+  :root {
+    --parchment-bg: #F3E7D3;
+    --parchment-paper: #FBF4E4;
+    --parchment-card: #FFFBF0;
+    --parchment-edge: #D9C09C;
+    --gold-line: #C69C6D;
+    --ink-deep: #3B2416;
+    --ink-main: #6E4327;
+    --ink-soft: #8F684A;
+    --leather-dark: #2D1C14;
+    --leather-card: #3B261C;
+    --leather-line: #6B4B37;
+    --wax-red: #C8523E;
+    --herb-green: #5B8247;
+    --white: #FFFFFF;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+    /* 양피지 배경: 은은한 종이 결 + 가장자리 구워진 종이 비네팅 */
+    background-color: var(--parchment-bg);
+    background-image:
+      radial-gradient(ellipse at center, rgba(255, 250, 238, 0.72) 0%, rgba(226, 202, 168, 0.48) 100%),
+      repeating-linear-gradient(0deg, rgba(141, 91, 60, 0.025) 0px, rgba(141, 91, 60, 0.025) 1px, transparent 1px, transparent 4px);
+    color: var(--ink-deep);
+    line-height: 1.65;
+    padding: 0 12px 64px;
+  }
+
+  .azia-wrap {
+    max-width: 980px;
+    margin: 0 auto;
+  }
+
+  /* ==================== 1. 상단 어닝 (양피지 & 가죽 공방 천막) ==================== */
+  .azia-awning-wrap {
+    margin: 14px auto 34px;
+    max-width: 940px;
+  }
+  .azia-awning-top {
+    height: 36px;
+    border-radius: 16px 16px 4px 4px;
+    background-color: #E3CBA9;
+    background-image: radial-gradient(rgba(255, 250, 238, 0.65) 2px, transparent 2px);
+    background-size: 14px 14px;
+    border: 2px solid #B58C60;
+    margin-bottom: 6px;
+    box-shadow: inset 0 -3px 8px rgba(110, 67, 39, 0.12);
+  }
+  .azia-awning-scallops {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+  }
+  .azia-scallop {
+    height: 46px;
+    border-radius: 0 0 999px 999px;
+    border: 2px solid #B58C60;
+    border-top: none;
+    box-shadow: 0 4px 8px rgba(84, 52, 30, 0.12);
+  }
+  .azia-scallop:nth-child(odd) { background: #F7ECDA; }
+  .azia-scallop:nth-child(even) { background: #B8835B; }
+
+  /* ==================== 2. 프로필 & 소개 ==================== */
+  .azia-profile-sec {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .azia-profile-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 28px;
+    text-align: left;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 22px;
+  }
+  .azia-avatar-ring {
+    width: 162px;
+    height: 162px;
+    border-radius: 50%;
+    padding: 7px;
+    background: linear-gradient(135deg, #FBF3E2, #D5B082);
+    border: 2px solid #9E7248;
+    box-shadow: 0 10px 26px rgba(74, 46, 27, 0.16);
+    position: relative;
+    flex-shrink: 0;
+  }
+  .azia-avatar-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #F6E9D3;
+    border: 1.5px dashed #B58C60;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8F684A;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    padding: 10px;
+  }
+  .azia-avatar-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  /* 밀랍 인장 느낌 10년차 뱃지 */
+  .azia-avatar-badge {
+    position: absolute;
+    bottom: 2px;
+    right: -4px;
+    background: radial-gradient(circle at 35% 35%, #DF6A55, #B53E2C);
+    color: #FFF9F0;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 5px 11px;
+    border-radius: 999px;
+    border: 2px solid #FBF4E4;
+    box-shadow: 0 4px 10px rgba(181, 62, 44, 0.4);
+  }
+
+  .azia-name-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .azia-name-ko {
+    font-family: 'Gowun Batang', 'Pretendard', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--ink-deep);
+    letter-spacing: -0.5px;
+  }
+  .azia-name-en {
+    font-size: 13px;
+    font-weight: 800;
+    color: #A0744D;
+    letter-spacing: 1px;
+  }
+  .azia-bio {
+    font-size: 14.5px;
+    color: #5C3D28;
+    margin-bottom: 12px;
+    line-height: 1.75;
+  }
+  .azia-hash-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .azia-hash {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #6E4327;
+    background: #FBF4E4;
+    border: 1.5px dashed #C69C6D;
+    padding: 4px 11px;
+    border-radius: 8px;
+  }
+  .azia-hash.accent {
+    background: #FBE9E4;
+    border: 1.5px solid #D97E6E;
+    color: #B53E2C;
+  }
+
+  .azia-dots {
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+    margin: 10px 0 24px;
+  }
+  .azia-dots span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #C69C6D;
+    opacity: 0.7;
+  }
+
+  /* 빠른 이동 양피지 안내판 */
+  .azia-quick-box {
+    position: relative;
+    background: var(--parchment-paper);
+    border: 2px solid var(--parchment-edge);
+    outline: 1.5px dashed rgba(181, 140, 96, 0.55);
+    outline-offset: -7px;
+    border-radius: 18px;
+    padding: 30px 20px 24px;
+    margin-top: 16px;
+    box-shadow: 0 8px 22px rgba(74, 46, 27, 0.08), inset 0 0 28px rgba(198, 156, 109, 0.16);
+  }
+  .azia-quick-pill {
+    position: absolute;
+    top: -17px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--parchment-card);
+    border: 2px solid #B58C60;
+    border-radius: 10px;
+    padding: 5px 18px;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--ink-main);
+    white-space: nowrap;
+    box-shadow: 0 3px 10px rgba(74, 46, 27, 0.1);
+  }
+  .azia-quick-btns {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .azia-qbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 11px 22px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #8F5B3A, #6B4025);
+    color: #FFFBF0;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+    border: 1.5px solid #59341D;
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+    box-shadow: 0 4px 12px rgba(107, 64, 37, 0.25);
+  }
+  .azia-qbtn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(107, 64, 37, 0.35); }
+  .azia-qbtn.sub {
+    background: var(--parchment-card);
+    color: var(--ink-main);
+    border: 1.5px solid #C69C6D;
+    box-shadow: 0 2px 6px rgba(74, 46, 27, 0.06);
+  }
+
+  /* ==================== 공통 양피지 두루마리 섹션 박스 ==================== */
+  .azia-section-box {
+    position: relative;
+    background: var(--parchment-paper);
+    border: 2px solid var(--parchment-edge);
+    outline: 1.5px dashed rgba(181, 140, 96, 0.55);
+    outline-offset: -8px;
+    border-radius: 22px;
+    padding: 44px 28px 30px;
+    margin-bottom: 44px;
+    box-shadow: 0 10px 26px rgba(74, 46, 27, 0.09), inset 0 0 36px rgba(198, 156, 109, 0.18);
+  }
+  .azia-box-header {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+  }
+  .azia-box-title {
+    font-family: 'Gowun Batang', 'Pretendard', serif;
+    background: var(--parchment-card);
+    border: 2px solid #B58C60;
+    border-radius: 10px;
+    padding: 6px 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink-deep);
+    box-shadow: 0 4px 12px rgba(74, 46, 27, 0.1);
+  }
+  .azia-box-subbadge {
+    background: var(--wax-red);
+    color: #FFFBF0;
+    border: 1.5px solid #9E3726;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 800;
+    box-shadow: 0 3px 8px rgba(181, 62, 44, 0.25);
+  }
+
+  /* ==================== 3. 대표 작업 내역 (양피지 명패 카드) ==================== */
+  .azia-career-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .azia-career-card {
+    background: var(--parchment-card);
+    border: 1.5px solid #D9C09C;
+    border-radius: 12px;
+    min-height: 92px;
+    padding: 14px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(74, 46, 27, 0.05);
+  }
+  .azia-career-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    filter: blur(4px);
+    opacity: 0.2;
+    transform: scale(1.08);
+  }
+  .azia-career-name {
+    position: relative;
+    z-index: 1;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--ink-deep);
+  }
+  .azia-career-role {
+    position: relative;
+    z-index: 1;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ink-main);
+    margin-top: 3px;
+  }
+
+  /* ==================== 4. 달력 · 예약 현황 (양피지 수첩) ==================== */
+  .azia-schedule-grid {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 18px;
+  }
+  .azia-cal-panel, .azia-slot-panel {
+    background: var(--parchment-card);
+    border: 1.5px solid #D9C09C;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: inset 0 0 18px rgba(198, 156, 109, 0.12);
+  }
+  .azia-cal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .azia-cal-ym {
+    font-family: 'Gowun Batang', 'Pretendard', serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--ink-main);
+  }
+  .azia-cal-legend { font-size: 12px; font-weight: 700; color: var(--ink-soft); }
+  .azia-cal-legend b {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    background: var(--wax-red);
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+  .azia-cal-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    text-align: center;
+  }
+  .azia-cal-dow {
+    background: #EFE0C7;
+    color: #5C3D28;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 6px 0;
+    border-radius: 6px;
+    margin-bottom: 4px;
+  }
+  .azia-cal-cell {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #5C3D28;
+    padding: 8px 0;
+    border-radius: 7px;
+    background: #FBF4E4;
+    border: 1px solid #E8D5B9;
+  }
+  .azia-cal-cell.empty { background: transparent; border-color: transparent; }
+  .azia-cal-cell.rest {
+    background: var(--wax-red);
+    color: #FFFBF0;
+    border-color: #A83E2D;
+    font-weight: 900;
+  }
+
+  .azia-heart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .azia-heart-title { font-size: 14px; font-weight: 900; color: var(--ink-deep); }
+  .azia-heart-legend { font-size: 12px; font-weight: 700; color: var(--ink-soft); }
+  .azia-slot-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 6px;
+    font-size: 13px;
+    text-align: center;
+  }
+  .azia-slot-table th {
+    background: #EFE0C7;
+    color: #5C3D28;
+    padding: 7px 4px;
+    font-weight: 800;
+  }
+  .azia-slot-table th:first-child { border-radius: 8px 0 0 8px; }
+  .azia-slot-table th:last-child { border-radius: 0 8px 8px 0; }
+  .azia-slot-table td {
+    background: #FBF4E4;
+    padding: 9px 4px;
+    font-weight: 700;
+    color: #5C3D28;
+    border-top: 1px solid #E8D5B9;
+    border-bottom: 1px solid #E8D5B9;
+  }
+  .azia-slot-table td:first-child { border-left: 1px solid #E8D5B9; border-radius: 8px 0 0 8px; }
+  .azia-slot-table td:last-child { border-right: 1px solid #E8D5B9; border-radius: 0 8px 8px 0; }
+  .azia-heart-closed { color: var(--wax-red); font-size: 16px; }
+  .azia-heart-open { color: #C29E79; font-size: 16px; }
+
+  .azia-limit-banner {
+    margin-top: 12px;
+    background: #FBECE6;
+    border: 1.5px dashed #D98B7C;
+    border-radius: 12px;
+    padding: 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    color: #7A3226;
+  }
+  .azia-limit-pill {
+    background: var(--wax-red);
+    color: #FFFBF0;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+
+  /* ==================== 5. 가죽 마도서 포트폴리오 & 가격표 ==================== */
+  .azia-atelier-box {
+    background: var(--leather-dark);
+    background-image: radial-gradient(circle at top right, #422B1F 0%, #2B1A12 68%);
+    color: #FFF8EC;
+    border: 2.5px solid #8A6242;
+    outline: 1.5px dashed rgba(214, 174, 123, 0.45);
+    outline-offset: -9px;
+    border-radius: 26px;
+    padding: 44px 32px 40px;
+    margin-bottom: 44px;
+    box-shadow: 0 18px 42px rgba(45, 28, 20, 0.28);
+  }
+  .azia-at-eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 1.8px; color: #DFB584; margin-bottom: 6px; }
+  .azia-at-title {
+    font-family: 'Gowun Batang', 'Pretendard', serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #FFF6E5;
+  }
+  .azia-at-sub { font-size: 13.5px; color: #CDB6A0; margin-bottom: 22px; }
+
+  .azia-tab-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  .azia-tab-btn {
+    padding: 9px 17px;
+    border-radius: 999px;
+    border: 1.5px solid var(--leather-line);
+    background: var(--leather-card);
+    color: #E3CEB8;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+  .azia-tab-btn:hover { background: #4E3426; color: #FFFFFF; }
+  .azia-tab-btn.active {
+    background: linear-gradient(135deg, #D9A773, #A36B3F);
+    color: #FFFDF7;
+    border-color: #F2CFA2;
+    box-shadow: 0 5px 14px rgba(217, 167, 115, 0.35);
+  }
+
+  .azia-price-panel {
+    background: rgba(59, 38, 28, 0.85);
+    border: 1.5px solid var(--leather-line);
+    border-radius: 18px;
+    padding: 18px 20px;
+    margin-bottom: 24px;
+  }
+  .azia-price-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .azia-price-top h3 { font-size: 17px; font-weight: 800; color: #FFF5E4; }
+  .azia-cat-badge {
+    font-size: 12px;
+    font-weight: 800;
+    padding: 4px 11px;
+    border-radius: 999px;
+  }
+  .azia-cat-badge.open { background: #3D5E2F; color: #E8F8DE; border: 1px solid #6E9E58; }
+  .azia-cat-badge.limit { background: #7D3329; color: #FFE3DF; border: 1px solid #C8523E; }
+
+  .azia-price-note {
+    font-size: 13px;
+    color: #F0D9C0;
+    background: rgba(217, 167, 115, 0.14);
+    border-left: 3px solid #D9A773;
+    padding: 9px 13px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+  }
+  .azia-price-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .azia-price-item {
+    background: rgba(255, 248, 236, 0.05);
+    border: 1px solid rgba(223, 181, 132, 0.18);
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .azia-price-item.best {
+    border-color: #DFB584;
+    background: rgba(223, 181, 132, 0.15);
+  }
+  .azia-pi-name { font-size: 13.5px; font-weight: 800; color: #FFF8EC; }
+  .azia-pi-desc { font-size: 12px; color: #C9B19B; margin-top: 2px; }
+  .azia-pi-val { font-size: 14.5px; font-weight: 900; color: #F7C892; white-space: nowrap; }
+
+  /* 양피지 엽서 스타일 포트폴리오 카드 */
+  .azia-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  .azia-card-grid.cols-4 { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .azia-card-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+
+  .azia-pf-card {
+    background: #FBF4E4;
+    border: 2px solid #C69C6D;
+    border-radius: 16px;
+    padding: 10px 10px 12px;
+    color: var(--ink-deep);
+    cursor: pointer;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+  }
+  .azia-pf-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.42);
+  }
+  .azia-pf-thumb {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 10px;
+    background: #EFE2CC;
+    border: 1px solid #DCC2A0;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8F684A;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-align: center;
+    padding: 10px;
+  }
+  .azia-pf-thumb.wide { aspect-ratio: 16 / 9; }
+  .azia-pf-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .azia-pf-zoom {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: rgba(251, 244, 228, 0.94);
+    border: 1px solid #C69C6D;
+    color: #3B2416;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 900;
+  }
+  .azia-pf-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 9px;
+    padding: 0 4px;
+  }
+  .azia-pf-title { font-size: 13px; font-weight: 800; color: var(--ink-deep); }
+  .azia-pf-num { font-size: 11.5px; font-weight: 800; color: #A0744D; }
+
+  .azia-more-wrap { text-align: center; margin-top: 22px; }
+  .azia-more-btn {
+    padding: 10px 26px;
+    border-radius: 999px;
+    border: 1.5px solid #DFB584;
+    background: transparent;
+    color: #F7C892;
+    font-size: 13.5px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .azia-more-btn:hover { background: rgba(223, 181, 132, 0.16); }
+
+  /* ==================== 6. 진행 방식 · 공지사항 · 신청 양식 ==================== */
+  .azia-stack-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .azia-stack-card {
+    background: var(--parchment-card);
+    border: 1.5px solid #D9C09C;
+    border-radius: 12px;
+    padding: 15px 18px;
+    font-size: 14px;
+    color: #5C3D28;
+  }
+  .azia-stack-card h4 {
+    font-size: 15px;
+    font-weight: 900;
+    color: var(--ink-main);
+    margin-bottom: 5px;
+  }
+  .azia-sub-callout {
+    margin-top: 8px;
+    background: #F4E8D3;
+    border: 1px dashed #C69C6D;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12.5px;
+    color: #6E4327;
+  }
+  .azia-notice-item {
+    background: var(--parchment-card);
+    border: 1.5px solid #D9C09C;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 13.5px;
+    color: #5C3D28;
+    font-weight: 600;
+  }
+  .azia-notice-item::before {
+    content: "✦ ";
+    color: var(--wax-red);
+    font-weight: 900;
+  }
+
+  .azia-form-box {
+    background: var(--parchment-card);
+    border: 1.5px dashed #B58C60;
+    border-radius: 14px;
+    padding: 18px;
+    font-size: 13.5px;
+    white-space: pre-line;
+    color: #4A2E1B;
+    margin-bottom: 14px;
+    box-shadow: inset 0 0 18px rgba(198, 156, 109, 0.12);
+  }
+  .azia-copy-btn {
+    padding: 12px 26px;
+    border-radius: 10px;
+    border: 1.5px solid #59341D;
+    background: linear-gradient(135deg, #8F5B3A, #6B4025);
+    color: #FFFBF0;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(107, 64, 37, 0.25);
+  }
+  .azia-copy-btn:hover { background: #5C341C; }
+
+  /* 클릭 확대 라이트박스 */
+  .azia-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(25, 16, 11, 0.86);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .azia-modal.open { display: flex; }
+  .azia-modal-card {
+    background: #FBF4E4;
+    border: 2.5px solid #B58C60;
+    border-radius: 20px;
+    max-width: 680px;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    position: relative;
+  }
+  .azia-modal-card img {
+    width: 100%;
+    max-height: 72vh;
+    object-fit: contain;
+    border-radius: 12px;
+    background: #EFE2CC;
+  }
+  .azia-modal-title { margin-top: 10px; font-size: 15px; font-weight: 800; color: #3B2416; }
+  .azia-modal-close {
+    position: absolute;
+    top: -14px;
+    right: -14px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid #FBF4E4;
+    background: var(--wax-red);
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 900;
+    cursor: pointer;
+  }
+
+  /* 모바일 대응 */
+  @media (max-width: 780px) {
+    .azia-awning-scallops { grid-template-columns: repeat(8, 1fr); }
+    .azia-scallop:nth-child(n+9) { display: none; }
+    .azia-profile-top { text-align: center; }
+    .azia-name-row, .azia-hash-row { justify-content: center; }
+    .azia-career-grid { grid-template-columns: repeat(2, 1fr); }
+    .azia-schedule-grid { grid-template-columns: 1fr; }
+    .azia-atelier-box { padding: 32px 16px; }
+    .azia-price-grid { grid-template-columns: 1fr; }
+    .azia-card-grid, .azia-card-grid.cols-4 { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .azia-card-grid.cols-2 { grid-template-columns: 1fr; }
+    .azia-section-box { padding: 38px 16px 22px; }
+  }
+</style>
+<!-- 코드 전체 스타일(CSS) 끝 -->
