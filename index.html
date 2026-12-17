@@ -1,1 +1,846 @@
-안녕! 아지아!
+<!-- ====== [PART 1/2 시작 — index.html 맨 위에 붙여넣으세요] ====== -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>아기쥐작업소 아지아 | 방송용 SD · 티콘 · 뱃지 · 애니메이션 연금술소</title>
+
+<!-- 코드 전체 스타일(CSS) 시작 -->
+<style>
+  @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+  :root {
+    --bg-cream: #FFFBF6;
+    --bg-soft: #F7EFE6;
+    --bg-box: #FBF4EC;
+    --line-soft: #EAD9C7;
+    --brown-deep: #3A2316;
+    --brown-main: #8D5B3C;
+    --brown-mid: #B78462;
+    --brown-light: #DFC3AA;
+    --choco-dark: #2B1D16;
+    --choco-card: #38271E;
+    --choco-line: #523B2F;
+    --coral: #E06753;
+    --green: #6D9B58;
+    --white: #FFFFFF;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--brown-deep);
+    line-height: 1.6;
+    padding: 0 12px 60px;
+  }
+
+  .azia-wrap {
+    max-width: 980px;
+    margin: 0 auto;
+  }
+
+  /* ==================== 1. 상단 어닝 (아기쥐 연금술 공방 천막) ==================== */
+  .azia-awning-wrap {
+    margin: 14px auto 34px;
+    max-width: 940px;
+  }
+  .azia-awning-top {
+    height: 36px;
+    border-radius: 16px 16px 4px 4px;
+    background-color: #EBD8C5;
+    background-image: radial-gradient(rgba(255,255,255,0.65) 2px, transparent 2px);
+    background-size: 14px 14px;
+    border: 1.5px solid #D9BE9F;
+    margin-bottom: 6px;
+  }
+  .azia-awning-scallops {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 0;
+  }
+  .azia-scallop {
+    height: 46px;
+    border-radius: 0 0 999px 999px;
+    border: 1.5px solid #C8A688;
+    border-top: none;
+  }
+  .azia-scallop:nth-child(odd) { background: #F2E2D2; }
+  .azia-scallop:nth-child(even) { background: #C89672; }
+
+  /* ==================== 2. 프로필 & 소개 (시월님 스타일) ==================== */
+  .azia-profile-sec {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+  .azia-profile-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 28px;
+    text-align: left;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 22px;
+  }
+  .azia-avatar-ring {
+    width: 158px;
+    height: 158px;
+    border-radius: 50%;
+    padding: 6px;
+    background: #FFFFFF;
+    border: 2px solid #E5CEB8;
+    box-shadow: 0 10px 26px rgba(92, 58, 33, 0.1);
+    position: relative;
+    flex-shrink: 0;
+  }
+  .azia-avatar-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #F6E9DB;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9A7053;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    padding: 10px;
+  }
+  .azia-avatar-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .azia-avatar-badge {
+    position: absolute;
+    bottom: 2px;
+    right: -4px;
+    background: #E06753;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 2px solid #FFFFFF;
+    box-shadow: 0 4px 10px rgba(224, 103, 83, 0.35);
+  }
+
+  .azia-name-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .azia-name-ko { font-size: 28px; font-weight: 900; color: var(--brown-main); letter-spacing: -0.5px; }
+  .azia-name-en { font-size: 14px; font-weight: 700; color: var(--brown-mid); letter-spacing: 0.8px; }
+  .azia-bio {
+    font-size: 14.5px;
+    color: #6B4E3B;
+    margin-bottom: 12px;
+    line-height: 1.7;
+  }
+  .azia-hash-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .azia-hash {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #7D553B;
+    background: #F7ECE0;
+    border: 1px solid #E7D1BC;
+    padding: 4px 11px;
+    border-radius: 8px;
+  }
+  .azia-hash.accent {
+    background: #FFF1EE;
+    border-color: #F2B8AD;
+    color: #C94632;
+  }
+
+  .azia-dots {
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+    margin: 10px 0 22px;
+  }
+  .azia-dots span {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #DCC2AA;
+  }
+
+  /* 빠른 이동 바 */
+  .azia-quick-box {
+    position: relative;
+    background: var(--bg-box);
+    border: 1.5px solid var(--line-soft);
+    border-radius: 18px;
+    padding: 28px 20px 22px;
+    margin-top: 16px;
+  }
+  .azia-quick-pill {
+    position: absolute;
+    top: -17px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #FFFFFF;
+    border: 1.5px solid var(--line-soft);
+    border-radius: 10px;
+    padding: 5px 18px;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--brown-main);
+    white-space: nowrap;
+    box-shadow: 0 3px 10px rgba(92, 58, 33, 0.06);
+  }
+  .azia-quick-btns {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .azia-qbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 11px 22px;
+    border-radius: 10px;
+    background: var(--brown-main);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: transform 0.16s ease, background 0.16s ease;
+    box-shadow: 0 4px 12px rgba(141, 91, 60, 0.25);
+  }
+  .azia-qbtn:hover { transform: translateY(-2px); background: #75492E; }
+  .azia-qbtn.sub {
+    background: #FFFFFF;
+    color: var(--brown-main);
+    border: 1.5px solid #D9BE9F;
+    box-shadow: none;
+  }
+
+  /* ==================== 공통 섹션 박스 (시월님 스타일 상단 꼬리표) ==================== */
+  .azia-section-box {
+    position: relative;
+    background: var(--bg-box);
+    border: 1.5px solid var(--line-soft);
+    border-radius: 22px;
+    padding: 40px 26px 28px;
+    margin-bottom: 42px;
+  }
+  .azia-box-header {
+    position: absolute;
+    top: -19px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+  }
+  .azia-box-title {
+    background: #FFFFFF;
+    border: 1.5px solid var(--line-soft);
+    border-radius: 10px;
+    padding: 6px 22px;
+    font-size: 15px;
+    font-weight: 900;
+    color: var(--brown-main);
+    box-shadow: 0 4px 12px rgba(92, 58, 33, 0.06);
+  }
+  .azia-box-subbadge {
+    background: var(--brown-main);
+    color: #FFFFFF;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 800;
+  }
+
+  /* ==================== 3. 대표 작업 내역 (4단 카드) ==================== */
+  .azia-career-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .azia-career-card {
+    background: #FFFFFF;
+    border: 1.5px solid #EAD8C5;
+    border-radius: 12px;
+    min-height: 92px;
+    padding: 14px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .azia-career-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    filter: blur(4px);
+    opacity: 0.22;
+    transform: scale(1.08);
+  }
+  .azia-career-name {
+    position: relative;
+    z-index: 1;
+    font-size: 14px;
+    font-weight: 800;
+    color: #3A2316;
+  }
+  .azia-career-role {
+    position: relative;
+    z-index: 1;
+    font-size: 12px;
+    font-weight: 600;
+    color: #8D5B3C;
+    margin-top: 3px;
+  }
+
+  /* ==================== 4. 달력 · 예약 현황 (시월님 스타일) ==================== */
+  .azia-schedule-grid {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 18px;
+  }
+  .azia-cal-panel, .azia-slot-panel {
+    background: #FFFFFF;
+    border: 1.5px solid #EAD8C5;
+    border-radius: 16px;
+    padding: 18px;
+  }
+  .azia-cal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .azia-cal-ym { font-size: 18px; font-weight: 900; color: var(--brown-main); }
+  .azia-cal-legend { font-size: 12px; font-weight: 700; color: #8C684E; }
+  .azia-cal-legend b {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    background: var(--brown-main);
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+  .azia-cal-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    text-align: center;
+  }
+  .azia-cal-dow {
+    background: #F4E6D8;
+    color: #6B4B35;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 6px 0;
+    border-radius: 6px;
+    margin-bottom: 4px;
+  }
+  .azia-cal-cell {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #5C3D28;
+    padding: 8px 0;
+    border-radius: 7px;
+    background: #FFFBF7;
+    border: 1px solid #F3E6D8;
+  }
+  .azia-cal-cell.empty { background: transparent; border-color: transparent; }
+  .azia-cal-cell.rest {
+    background: var(--brown-main);
+    color: #FFFFFF;
+    border-color: var(--brown-main);
+    font-weight: 900;
+  }
+
+  /* 우측 하트 슬롯 테이블 */
+  .azia-heart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .azia-heart-title { font-size: 14px; font-weight: 900; color: #3A2316; }
+  .azia-heart-legend { font-size: 12px; font-weight: 700; color: #8C684E; }
+  .azia-slot-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 6px;
+    font-size: 13px;
+    text-align: center;
+  }
+  .azia-slot-table th {
+    background: #F4E6D8;
+    color: #5C3D28;
+    padding: 7px 4px;
+    font-weight: 800;
+  }
+  .azia-slot-table th:first-child { border-radius: 8px 0 0 8px; }
+  .azia-slot-table th:last-child { border-radius: 0 8px 8px 0; }
+  .azia-slot-table td {
+    background: #FFFBF7;
+    padding: 9px 4px;
+    font-weight: 700;
+    color: #5C3D28;
+    border-top: 1px solid #F2E5D7;
+    border-bottom: 1px solid #F2E5D7;
+  }
+  .azia-slot-table td:first-child { border-left: 1px solid #F2E5D7; border-radius: 8px 0 0 8px; }
+  .azia-slot-table td:last-child { border-right: 1px solid #F2E5D7; border-radius: 0 8px 8px 0; }
+  .azia-heart-closed { color: #E06753; font-size: 16px; }
+  .azia-heart-open { color: #C5A68E; font-size: 16px; }
+
+  .azia-limit-banner {
+    margin-top: 12px;
+    background: #FFF4F1;
+    border: 1.5px dashed #E7A195;
+    border-radius: 12px;
+    padding: 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    color: #7A3226;
+  }
+  .azia-limit-pill {
+    background: #E06753;
+    color: #FFFFFF;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+
+  /* ==================== 5. 딥 초코 연금술 포트폴리오 & 가격 (에린님 스타일) ==================== */
+  .azia-atelier-box {
+    background: var(--choco-dark);
+    color: #FFFFFF;
+    border-radius: 26px;
+    padding: 42px 30px 38px;
+    margin-bottom: 42px;
+    box-shadow: 0 16px 40px rgba(43, 29, 22, 0.22);
+  }
+  .azia-at-eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 1.5px; color: #D5A37E; margin-bottom: 6px; }
+  .azia-at-title { font-size: 28px; font-weight: 900; margin-bottom: 6px; letter-spacing: -0.5px; }
+  .azia-at-sub { font-size: 13.5px; color: #C4AEA0; margin-bottom: 22px; }
+
+  /* 카테고리 알약 탭 */
+  .azia-tab-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  .azia-tab-btn {
+    padding: 9px 17px;
+    border-radius: 999px;
+    border: 1px solid var(--choco-line);
+    background: var(--choco-card);
+    color: #DEC8B8;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+  .azia-tab-btn:hover { background: #4A3429; color: #FFFFFF; }
+  .azia-tab-btn.active {
+    background: linear-gradient(135deg, #D39B73, #9D6441);
+    color: #FFFFFF;
+    border-color: transparent;
+    box-shadow: 0 5px 14px rgba(211, 155, 115, 0.35);
+  }
+
+  /* 가격표 패널 */
+  .azia-price-panel {
+    background: var(--choco-card);
+    border: 1px solid var(--choco-line);
+    border-radius: 18px;
+    padding: 18px 20px;
+    margin-bottom: 24px;
+  }
+  .azia-price-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .azia-price-top h3 { font-size: 17px; font-weight: 800; color: #FFF5EC; }
+  .azia-cat-badge {
+    font-size: 12px;
+    font-weight: 800;
+    padding: 4px 11px;
+    border-radius: 999px;
+  }
+  .azia-cat-badge.open { background: #3D5E2F; color: #E4F7D9; }
+  .azia-cat-badge.limit { background: #7D3329; color: #FFE3DF; }
+
+  .azia-price-note {
+    font-size: 13px;
+    color: #EAD2C0;
+    background: rgba(211, 155, 115, 0.15);
+    border-left: 3px solid #D39B73;
+    padding: 9px 13px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+  }
+  .azia-price-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .azia-price-item {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .azia-price-item.best {
+    border-color: #D39B73;
+    background: rgba(211, 155, 115, 0.14);
+  }
+  .azia-pi-name { font-size: 13.5px; font-weight: 800; color: #FFFFFF; }
+  .azia-pi-desc { font-size: 12px; color: #BFA899; margin-top: 2px; }
+  .azia-pi-val { font-size: 14.5px; font-weight: 900; color: #F7BE97; white-space: nowrap; }
+
+  /* 3단 화이트 라운드 카드 갤러리 */
+  .azia-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  .azia-card-grid.cols-4 { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .azia-card-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+
+  .azia-pf-card {
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 10px 10px 12px;
+    color: var(--brown-deep);
+    cursor: pointer;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .azia-pf-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+  }
+  .azia-pf-thumb {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    background: #F6ECE2;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9A7053;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-align: center;
+    padding: 10px;
+  }
+  .azia-pf-thumb.wide { aspect-ratio: 16 / 9; }
+  .azia-pf-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .azia-pf-zoom {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.92);
+    color: #3A2316;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 900;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  }
+  .azia-pf-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 9px;
+    padding: 0 4px;
+  }
+  .azia-pf-title { font-size: 13px; font-weight: 800; color: #3A2316; }
+  .azia-pf-num { font-size: 11.5px; font-weight: 800; color: #B48E72; }
+
+  .azia-more-wrap { text-align: center; margin-top: 22px; }
+  .azia-more-btn {
+    padding: 10px 26px;
+    border-radius: 999px;
+    border: 1.5px solid #D39B73;
+    background: transparent;
+    color: #F7BE97;
+    font-size: 13.5px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .azia-more-btn:hover { background: rgba(211, 155, 115, 0.16); }
+
+  /* ==================== 6. 진행 방식 · 공지사항 · 신청 양식 (시월님 스타일) ==================== */
+  .azia-stack-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .azia-stack-card {
+    background: #FFFFFF;
+    border: 1.5px solid #EAD8C5;
+    border-radius: 12px;
+    padding: 15px 18px;
+    font-size: 14px;
+    color: #5C3D28;
+  }
+  .azia-stack-card h4 {
+    font-size: 15px;
+    font-weight: 900;
+    color: var(--brown-main);
+    margin-bottom: 5px;
+  }
+  .azia-sub-callout {
+    margin-top: 8px;
+    background: #FBF4EC;
+    border: 1px solid #EAD8C5;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12.5px;
+    color: #7D553B;
+  }
+  .azia-notice-item {
+    background: #FFFFFF;
+    border: 1.5px solid #EAD8C5;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 13.5px;
+    color: #5C3D28;
+    font-weight: 600;
+  }
+  .azia-notice-item::before {
+    content: "✦ ";
+    color: var(--brown-main);
+    font-weight: 900;
+  }
+
+  .azia-form-box {
+    background: #FFFFFF;
+    border: 1.5px dashed #C89672;
+    border-radius: 14px;
+    padding: 18px;
+    font-size: 13.5px;
+    white-space: pre-line;
+    color: #4A2E1B;
+    margin-bottom: 14px;
+  }
+  .azia-copy-btn {
+    padding: 12px 24px;
+    border-radius: 10px;
+    border: none;
+    background: var(--brown-main);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .azia-copy-btn:hover { background: #75492E; }
+
+  /* 클릭 확대 라이트박스 */
+  .azia-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(25, 16, 11, 0.86);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .azia-modal.open { display: flex; }
+  .azia-modal-card {
+    background: #FFFFFF;
+    border-radius: 20px;
+    max-width: 680px;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    position: relative;
+  }
+  .azia-modal-card img {
+    width: 100%;
+    max-height: 72vh;
+    object-fit: contain;
+    border-radius: 12px;
+    background: #F6ECE2;
+  }
+  .azia-modal-title { margin-top: 10px; font-size: 15px; font-weight: 800; color: #3A2316; }
+  .azia-modal-close {
+    position: absolute;
+    top: -14px;
+    right: -14px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background: #E06753;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 900;
+    cursor: pointer;
+  }
+
+  /* 모바일 대응 */
+  @media (max-width: 780px) {
+    .azia-awning-scallops { grid-template-columns: repeat(8, 1fr); }
+    .azia-scallop:nth-child(n+9) { display: none; }
+    .azia-profile-top { text-align: center; }
+    .azia-name-row, .azia-hash-row { justify-content: center; }
+    .azia-career-grid { grid-template-columns: repeat(2, 1fr); }
+    .azia-schedule-grid { grid-template-columns: 1fr; }
+    .azia-atelier-box { padding: 30px 16px; }
+    .azia-price-grid { grid-template-columns: 1fr; }
+    .azia-card-grid, .azia-card-grid.cols-4 { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .azia-card-grid.cols-2 { grid-template-columns: 1fr; }
+    .azia-section-box { padding: 36px 16px 22px; }
+  }
+</style>
+<!-- 코드 전체 스타일(CSS) 끝 -->
+</head>
+<body>
+<div class="azia-wrap" id="top">
+
+  <!-- 코드 1. 상단 어닝 (아기쥐 연금술 공방 천막) 시작 -->
+  <div class="azia-awning-wrap">
+    <div class="azia-awning-top"></div>
+    <div class="azia-awning-scallops">
+      <div class="azia-scallop"></div><div class="azia-scallop"></div>
+      <div class="azia-scallop"></div><div class="azia-scallop"></div>
+      <div class="azia-scallop"></div><div class="azia-scallop"></div>
+      <div class="azia-scallop"></div><div class="azia-scallop"></div>
+      <div class="azia-scallop"></div><div class="azia-scallop"></div>
+      <div class="azia-scallop"></div><div class="azia-scallop"></div>
+    </div>
+  </div>
+  <!-- 코드 1. 상단 어닝 끝 -->
+
+  <!-- 코드 2. 작가 프로필 & 빠른 이동 시작 -->
+  <div class="azia-profile-sec">
+    <div class="azia-profile-top">
+      <div class="azia-avatar-ring">
+        <div class="azia-avatar-inner" id="azia-avatar-box">
+          대표 캐릭터<br>프로필 자리
+        </div>
+        <span class="azia-avatar-badge">⚗️ 10년차</span>
+      </div>
+      <div>
+        <div class="azia-name-row">
+          <span class="azia-name-ko">아기쥐작업소 아지아</span>
+          <span class="azia-name-en">AZIA · ALCHEMIST STUDIO</span>
+        </div>
+        <p class="azia-bio">
+          안녕하세요! 10년 차 도안·모션 연금술사 <b>아지아(아지아지 아지아)</b>입니다.<br>
+          귀여운 도안(SD)에 쫀득한 생명을 불어넣어 방송용 골렘(애니메이션·움짤)을 연성합니다!<br>
+          편하게 문의 주시면 친절하고 자세하게 안내해 드릴게요 🐭✨
+        </p>
+        <div class="azia-hash-row">
+          <span class="azia-hash accent">★ 후기 500+</span>
+          <span class="azia-hash">#방송용SD</span>
+          <span class="azia-hash">#구독티콘·뱃지</span>
+          <span class="azia-hash">#SD움짤·애니</span>
+          <span class="azia-hash">#모션연금술사</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="azia-dots">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="azia-quick-box">
+      <div class="azia-quick-pill">⚗️ 아기쥐작업소 안내판 · 상시 문의 가능</div>
+      <div class="azia-quick-btns">
+        <a href="#azia-atelier" class="azia-qbtn">✨ 가격표 &amp; 포트폴리오 보기</a>
+        <a href="#azia-schedule" class="azia-qbtn sub">📅 달력 · 예약 현황</a>
+        <a href="#azia-notice" class="azia-qbtn sub">📜 공지사항</a>
+        <a href="#azia-form" class="azia-qbtn sub">📝 신청 양식</a>
+      </div>
+    </div>
+  </div>
+  <!-- 코드 2. 작가 프로필 & 빠른 이동 끝 -->
+
+  <!-- 코드 3. 대표 작업 내역 시작 -->
+  <div class="azia-section-box" id="azia-career">
+    <div class="azia-box-header">
+      <span class="azia-box-title">• 대표 작업 내역 •</span>
+      <span class="azia-box-subbadge">경력 10년 · 후기 500+</span>
+    </div>
+    <div class="azia-career-grid" id="azia-career-grid"></div>
+  </div>
+  <!-- 코드 3. 대표 작업 내역 끝 -->
+
+  <!-- 코드 4. 달력 · 예약 현황 시작 -->
+  <div class="azia-section-box" id="azia-schedule">
+    <div class="azia-box-header">
+      <span class="azia-box-title">• 달력 · 예약 현황 •</span>
+    </div>
+    <div class="azia-schedule-grid">
+      <div class="azia-cal-panel">
+        <div class="azia-cal-head">
+          <span class="azia-cal-ym" id="azia-cal-ym">2026. 12</span>
+          <span class="azia-cal-legend"><b></b>휴무일 표시</span>
+        </div>
+        <div class="azia-cal-days" id="azia-cal-grid"></div>
+      </div>
+
+      <div class="azia-slot-panel">
+        <div class="azia-heart-head">
+          <span class="azia-heart-title">🌱 SD · 티콘 · 뱃지 · SD애니 슬롯</span>
+          <span class="azia-heart-legend">♡ OPEN &nbsp; <span style="color:#E06753;">♥</span> CLOSED</span>
+        </div>
+        <table class="azia-slot-table">
+          <thead>
+            <tr>
+              <th>월</th><th>주차</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th>
+            </tr>
+          </thead>
+          <tbody id="azia-slot-tbody"></tbody>
+        </table>
+        <div class="azia-limit-banner">
+          <span>🎬 <b>인트로/아웃트로 영상 · LD 일러스트</b>는 고난도 작업으로 월 소수 슬롯만 진행합니다.</span>
+          <span class="azia-limit-pill">월 한정 / 협의</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- 코드 4. 달력 · 예약 현황 끝 -->
+
+<!-- ====== [PART 1/2 끝 — 바로 아래에 PART 2/2를 이어 붙여주세요] ====== -->
+  <iframe src="https://doftksxk.github.io/babyrat-artmug/" width="100%" height="3600" frameborder="0" style="border:none; width:100%;"></iframe>
