@@ -791,5 +791,30 @@
 })();
 </script>
 <!-- 코드 외부 데이터(data.js) 연결 및 자동 렌더링 끝 -->
+<!-- 코드 iframe 자동 높이 전송 시작 -->
+<script>
+(function() {
+  function sendHeight() {
+    var wrap = document.querySelector(".azia-wrap");
+    var h = wrap
+      ? Math.ceil(wrap.getBoundingClientRect().height + 90)
+      : document.documentElement.scrollHeight;
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "azia-resize", height: h }, "*");
+    }
+  }
+  window.addEventListener("load", sendHeight);
+  window.addEventListener("resize", sendHeight);
+  if (typeof ResizeObserver !== "undefined") {
+    var ro = new ResizeObserver(function() { sendHeight(); });
+    ro.observe(document.body);
+  } else {
+    setInterval(sendHeight, 500);
+  }
+  setTimeout(sendHeight, 300);
+  setTimeout(sendHeight, 1000);
+})();
+</script>
+<!-- 코드 iframe 자동 높이 전송 끝 -->
 </body>
 </html>
