@@ -30,7 +30,7 @@ window.AZIA_CONFIG = {
     "#SD움짤·애니메이션",
     "#빻체·햄찌체"
   ],
-  "careerBadge": "경력 10년+ · 후기 500+ · 트위치 시절부터 이어져 온 시간들!",
+  "careerBadge": "경력 10년+ · 후기 500+",
   "careers": [
     {
       "name": "트위치 시절부터 이어져 온 시간들!",
@@ -259,8 +259,33 @@ window.AZIA_CONFIG = {
       ],
       "works": [
         {
-          "title": "구독티콘 샘플 01",
-          "img": "",
+          "title": "메이님 저화질콘 모음",
+          "img": "emote_set_01.png",
+          "video": ""
+        },
+        {
+          "title": "네코케노님 고화질콘모음",
+          "img": "emote_set_02.png",
+          "video": ""
+        },
+        {
+          "title": "핀추님 고화질콘모음",
+          "img": "emote_set_03.png",
+          "video": ""
+        },
+        {
+          "title": "세아님 고화질콘모음",
+          "img": "emote_set_04.png",
+          "video": ""
+        },
+        {
+          "title": "연율님 고화질콘 모음",
+          "img": "emote_set_05.png",
+          "video": ""
+        },
+        {
+          "title": "밤뇽님 고화질콘 모음",
+          "img": "emote_set_06.png",
           "video": ""
         }
       ]
