@@ -295,7 +295,9 @@
     color: #8F684A; font-size: 12.5px; font-weight: 700; text-align: center; padding: 10px;
   }
   .azia-pf-thumb.wide { aspect-ratio: 16 / 9; }
-  .azia-pf-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+ /* 코드 포폴 썸네일 맨 위 첫 번째 그림 기준 정렬 시작 */
+ .azia-pf-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+ /* 코드 포폴 썸네일 맨 위 첫 번째 그림 기준 정렬 끝 */
   .azia-pf-play {
     position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
     width: 52px; height: 52px; border-radius: 50%; background: rgba(59, 36, 22, 0.78);
@@ -824,7 +826,11 @@
       var card = document.createElement("div");
       card.className = "azia-pf-card";
       var ytId = work.video ? getYouTubeId(work.video) : "";
-      var thumbUrl = work.img || (ytId ? "https://img.youtube.com/vi/" + ytId + "/hqdefault.jpg" : "");
+   // 코드 포폴 썸네일 첫 번째 사진 추적 시작
+   var thumbUrl = (work.gifs && work.gifs.length && work.gifs[0])
+    ? work.gifs[0]
+    : (work.img || (ytId ? "https://img.youtube.com/vi/" + ytId + "/hqdefault.jpg" : ""));
+   // 코드 포폴 썸네일 첫 번째 사진 추적 끝
       var isVideo = !!work.video;
       var hasGifs = !!(work.gifs && work.gifs.length);
       var thumbContent = thumbUrl
