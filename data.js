@@ -259,33 +259,38 @@ window.AZIA_CONFIG = {
       ],
       "works": [
         {
-          "title": "메이님 저화질콘 모음",
+          "title": "밤뇽님 고화질콘 모음",
           "img": "emote_set_01.png",
           "video": ""
         },
         {
-          "title": "네코케노님 고화질콘모음",
+          "title": "메이님 저화질 콘 모음",
           "img": "emote_set_02.png",
           "video": ""
         },
         {
-          "title": "핀추님 고화질콘모음",
+          "title": "연율님 고화질 콘 모음",
           "img": "emote_set_03.png",
           "video": ""
         },
         {
-          "title": "세아님 고화질콘모음",
+          "title": "핀추님 고화질 콘 모음",
           "img": "emote_set_04.png",
           "video": ""
         },
         {
-          "title": "연율님 고화질콘 모음",
+          "title": "세아님 고화질 콘 모음",
           "img": "emote_set_05.png",
           "video": ""
         },
         {
-          "title": "밤뇽님 고화질콘 모음",
+          "title": "빵룽님 고화질 콘 모음",
           "img": "emote_set_06.png",
+          "video": ""
+        },
+        {
+          "title": "네코케노님 고화질 콘 모음",
+          "img": "emote_set_07.png",
           "video": ""
         }
       ]
