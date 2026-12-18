@@ -1654,6 +1654,24 @@ window.AZIA_CONFIG = {
       ],
       "works": [
         {
+          "title": "니지산지 EN 바르버벨리온 후원 애니메이션",
+          "img": "images/gif/16754442071.gif",
+          "video": "",
+          "tags": [
+            "#후원콘"
+          ],
+          "featured": true
+        },
+        {
+          "title": "니지산지 EN 바르버벨리온 후원 애니메이션",
+          "img": "images/gif/16754442070.gif",
+          "video": "",
+          "tags": [
+            "#후원콘"
+          ],
+          "featured": true
+        },
+        {
           "title": "깐숙애니_02_아기쥐작업소_nill",
           "img": "images/gif/깐숙애니_02_아기쥐작업소_nill.gif",
           "video": "",
@@ -1676,7 +1694,9 @@ window.AZIA_CONFIG = {
           "title": "깐숙04 완",
           "img": "images/gif/깐숙04 완.gif",
           "video": "",
-          "tags": [],
+          "tags": [
+            "#후원콘"
+          ],
           "featured": true,
           "wide": true
         },
@@ -1693,13 +1713,9 @@ window.AZIA_CONFIG = {
           "title": "얼빡제발",
           "img": "images/gif/얼빡제발.gif",
           "video": "",
-          "tags": []
-        },
-        {
-          "title": "셈플__",
-          "img": "레아 치즈 냠냠_2차색상_아기쥐작업소_출처를명시해주세요.gif",
-          "video": "",
-          "tags": []
+          "tags": [
+            "#움짤콘"
+          ]
         },
         {
           "title": "비둘기두마리 흩날리는스피커_후원콘_380",
@@ -2301,7 +2317,9 @@ window.AZIA_CONFIG = {
           "title": "조이냥_빙글빙글",
           "img": "images/gif/조이냥_빙글빙글.GIF",
           "video": "",
-          "tags": [],
+          "tags": [
+            "#춤추기"
+          ],
           "featured": true
         },
         {
@@ -2607,7 +2625,9 @@ window.AZIA_CONFIG = {
           "title": "숙봉최종클롭",
           "img": "images/gif/숙봉최종클롭.gif",
           "video": "",
-          "tags": []
+          "tags": [
+            "#후원콘"
+          ]
         },
         {
           "title": "오리_트위치_아기쥐작업소_출처를명시해주세요 (6)",
@@ -3771,11 +3791,11 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "KakaoTalk_20251018_233424474",
-          "img": "images/ld/KakaoTalk_20251018_233424474.png",
+          "title": "아지아",
+          "img": "images/ld/아지아.png",
           "video": "",
           "tags": [],
-          "wide": true
+          "featured": false
         },
         {
           "title": "시루콩 장패드5",
@@ -3792,6 +3812,21 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
+          "title": "벚꽃잎에디션",
+          "img": "images/ld/벚꽃잎에디션.png",
+          "video": "",
+          "tags": [],
+          "featured": true,
+          "wide": true
+        },
+        {
+          "title": "KakaoTalk_20251018_233424474",
+          "img": "images/ld/KakaoTalk_20251018_233424474.png",
+          "video": "",
+          "tags": [],
+          "wide": true
+        },
+        {
           "title": "아즈린 메모리얼 삽화",
           "img": "images/ld/아즈린 메모리얼 삽화.png",
           "video": "",
@@ -3799,12 +3834,84 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "벚꽃잎에디션",
-          "img": "images/ld/벚꽃잎에디션.png",
+          "title": "16988692861_Re",
+          "img": "images/ld/16988692861_Re.jpg",
+          "video": "",
+          "tags": []
+        },
+        {
+          "title": "17007464120_Re",
+          "img": "images/ld/17007464120_Re.jpg",
+          "video": "",
+          "tags": []
+        },
+        {
+          "title": "17195767730_Re",
+          "img": "images/ld/17195767730_Re.jpg",
+          "video": "",
+          "tags": []
+        },
+        {
+          "title": "17266489750_Re",
+          "img": "images/ld/17266489750_Re.jpg",
+          "video": "",
+          "tags": [],
+          "wide": true
+        },
+        {
+          "title": "17348716130_Re",
+          "img": "images/ld/17348716130_Re.jpg",
           "video": "",
           "tags": [],
           "featured": true,
           "wide": true
+        },
+        {
+          "title": "17348716200_Re",
+          "img": "images/ld/17348716200_Re.jpg",
+          "video": "",
+          "tags": [],
+          "featured": true,
+          "wide": true
+        },
+        {
+          "title": "아기쥐 2025",
+          "img": "images/ld/아기쥐 2025.png",
+          "video": "",
+          "tags": [],
+          "featured": true
+        },
+        {
+          "title": "캡처",
+          "img": "images/ld/캡처.png",
+          "video": "",
+          "tags": [],
+          "wide": true
+        },
+        {
+          "title": "17297257450_Re",
+          "img": "images/ld/17297257450_Re.jpg",
+          "video": "",
+          "tags": [],
+          "featured": true
+        },
+        {
+          "title": "16871674851_Re",
+          "img": "images/ld/16871674851_Re.jpg",
+          "video": "",
+          "tags": []
+        },
+        {
+          "title": "16762844841_Re",
+          "img": "images/ld/16762844841_Re.jpg",
+          "video": "",
+          "tags": []
+        },
+        {
+          "title": "16776707840_Re",
+          "img": "images/ld/16776707840_Re.jpg",
+          "video": "",
+          "tags": []
         }
       ],
       "tags": []
