@@ -1074,7 +1074,8 @@ window.AZIA_CONFIG = {
           "tags": [
             "#팬캐릭터"
           ],
-          "featured": false
+          "featured": false,
+          "wide": true
         },
         {
           "title": "시루콩_ 돈통이_설정표2",
@@ -1083,7 +1084,8 @@ window.AZIA_CONFIG = {
           "tags": [
             "#팬캐릭터"
           ],
-          "featured": false
+          "featured": false,
+          "wide": true
         },
         {
           "title": "송사리님 팬캐릭터",
