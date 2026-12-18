@@ -279,15 +279,16 @@
   .azia-pi-name { font-size: 13.5px; font-weight: 800; color: #FFF8EC; }
   .azia-pi-desc { font-size: 12px; color: #C9B19B; margin-top: 2px; }
   .azia-pi-val { font-size: 14.5px; font-weight: 900; color: #F7C892; white-space: nowrap; }
- /* 코드 아담한 카드 그리드 및 책장 넘기기(페이지네이션) 스타일 시작 */
- .azia-card-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; animation: aziaPageFade 0.22s ease; }
- .azia-card-grid.cols-4 { grid-template-columns: repeat(4, 1fr); gap: 12px; }
- .azia-card-grid.cols-2 { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+ /* 코드 아담한 카드 그리드(크기 고정) 및 책장 넘기기 스타일 시작 */
+ .azia-card-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; animation: aziaPageFade 0.22s ease; }
+ .azia-card-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+ .azia-card-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
  @keyframes aziaPageFade {
   from { opacity: 0.35; transform: translateY(4px); }
   to { opacity: 1; transform: translateY(0); }
  }
  .azia-pf-card {
+  min-width: 0; overflow: hidden;
   background: #FBF4E4; border: 2px solid #C69C6D; border-radius: 14px; padding: 8px 8px 10px;
   color: var(--ink-deep); cursor: pointer; transition: transform 0.18s ease, box-shadow 0.18s ease;
   box-shadow: 0 5px 14px rgba(0, 0, 0, 0.26);
@@ -311,12 +312,14 @@
   background: rgba(251, 244, 228, 0.94); border: 1px solid #C69C6D; color: #3B2416;
   display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 900;
  }
- .azia-pf-foot { display: flex; justify-content: space-between; align-items: center; gap: 4px; margin-top: 7px; padding: 0 3px; }
+ .azia-pf-foot { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 7px; padding: 0 3px; min-width: 0; }
  .azia-pf-title {
+  flex: 1; min-width: 0;
   font-size: 12px; font-weight: 800; color: var(--ink-deep);
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
  }
  .azia-pf-num { font-size: 11px; font-weight: 800; color: #A0744D; flex-shrink: 0; }
+
 
  .azia-more-wrap { text-align: center; margin-top: 22px; }
  .azia-pager {
@@ -799,10 +802,25 @@
     ? '<iframe src="https://www.youtube.com/embed/' + ytId + '?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'
     : '<video src="' + work.video + '" controls autoplay playsinline></video>';
    modal.classList.add("open");
-  } else if (work.img) {
-   modalImg.style.display = "block"; modalImg.src = work.img;
-   modal.classList.add("open");
-  }
+
+   // 코드 팝업 이미지 폴더 양방향 자동 탐색 시작
+   } else if (work.img) {
+    modalImg.style.display = "block";
+    modalImg.dataset.tried = "";
+    modalImg.onerror = function() {
+     if (this.dataset.tried || !work.img || work.img.indexOf("http") === 0 || work.img.indexOf("data:") === 0) return;
+     this.dataset.tried = "1";
+     if (work.img.indexOf("/") === -1) {
+      this.src = "images/" + activeCatId + "/" + work.img;
+     } else {
+      this.src = work.img.split("/").pop();
+     }
+    };
+    modalImg.src = work.img;
+    modal.classList.add("open");
+   }
+   // 코드 팝업 이미지 폴더 양방향 자동 탐색 끝
+    
  }
  // 코드 클릭한 작품 위치에 팝업 표시 끝
 
@@ -889,9 +907,20 @@
     || (ytId ? "https://img.youtube.com/vi/" + ytId + "/hqdefault.jpg" : "");
    var isVideo = !!work.video;
    var hasGifs = !!(work.gifs && work.gifs.length);
+
+   // 코드 카드 썸네일 폴더 양방향 자동 탐색 시작
+   var fallbackSrc = "";
+   if (thumbUrl && thumbUrl.indexOf("http") !== 0 && thumbUrl.indexOf("data:") !== 0) {
+    fallbackSrc = (thumbUrl.indexOf("/") === -1)
+     ? ("images/" + cat.id + "/" + thumbUrl)
+     : thumbUrl.split("/").pop();
+   }
    var thumbContent = thumbUrl
-    ? '<img src="' + thumbUrl + '" alt="' + work.title + '" loading="lazy">'
+    ? '<img src="' + thumbUrl + '" alt="' + work.title + '" loading="lazy"' +
+      (fallbackSrc ? ' onerror="if(!this.dataset.tried){this.dataset.tried=\'1\';this.src=\'' + fallbackSrc.replace(/'/g, "\\'") + '\';}"' : '') + '>'
     : '<span>' + work.title + '<br>(편집기에서 이미지/영상 추가)</span>';
+   // 코드 카드 썸네일 폴더 양방향 자동 탐색 끝
+    
    card.innerHTML =
     '<div class="azia-pf-thumb' + (cat.wide ? ' wide' : '') + '">' + thumbContent +
     (hasGifs ? '<span class="azia-pf-gif-badge">GIF ×' + work.gifs.length + '</span>' : '') +
