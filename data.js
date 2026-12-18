@@ -1336,7 +1336,167 @@ window.AZIA_CONFIG = {
         {
           "title": "스토리텔링 인트로 01",
           "img": "",
-          "video": "<iframe width=\"1083\" height=\"719\" src=\"https://www.youtube.com/embed/__wm1aY-_YY?list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y\" title=\"슈파두파! 포폴용\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+          "video": "https://youtu.be/__wm1aY-_YY?list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y"
+        },
+        {
+          "title": "새 작품 2",
+          "img": "",
+          "video": "https://youtu.be/mObRb96H7E4?list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y"
+        },
+        {
+          "title": "새 작품 3",
+          "img": "",
+          "video": "https://youtu.be/hwJ_Jyi1yWU?list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y"
+        },
+        {
+          "title": "새 작품 4",
+          "img": "",
+          "video": "<iframe width=\"1083\" height=\"609\" src=\"https://www.youtube.com/embed/54dbVRQB4Tc?list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y\" title=\"해이 최종\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+        },
+        {
+          "title": "새 작품 5",
+          "img": "",
+          "video": "<iframe width=\"1083\" height=\"609\" src=\"https://www.youtube.com/embed/5W5WxNUlgr0?list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y\" title=\"[V]아멜_아웃트로\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+        },
+        {
+          "title": "새 작품 6",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=fshDgyiGDik&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=10"
+        },
+        {
+          "title": "새 작품 7",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=WrQm5kbG5ow&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=12"
+        },
+        {
+          "title": "새 작품 8",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=DHUN9pxvk-Y&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=15"
+        },
+        {
+          "title": "새 작품 9",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=vIhSOr_BLO8&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=20"
+        },
+        {
+          "title": "새 작품 10",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=GMEy5jTGUeE&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=19"
+        },
+        {
+          "title": "새 작품 11",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=nwg0UyJl1pQ&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=24"
+        },
+        {
+          "title": "새 작품 12",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=SAb_v0vyW70&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=22"
+        },
+        {
+          "title": "새 작품 13",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=aeMHX4TiAQc&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=23"
+        },
+        {
+          "title": "새 작품 14",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=0vPE7ntP8yw&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=26"
+        },
+        {
+          "title": "새 작품 15",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=qX367S-RdAI&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=28"
+        },
+        {
+          "title": "새 작품 16",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=6w2MfPtfpxI&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=33"
+        },
+        {
+          "title": "새 작품 17",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=dbCfOQTch8k&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=31"
+        },
+        {
+          "title": "새 작품 18",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=I6_kc4w9oG8&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=34"
+        },
+        {
+          "title": "새 작품 19",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=g1gNaN3sgNY&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=35"
+        },
+        {
+          "title": "새 작품 20",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=s-Kvpjqh7-U&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=36"
+        },
+        {
+          "title": "새 작품 21",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=tQ_fuinKI7Y&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=37"
+        },
+        {
+          "title": "새 작품 22",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=ubufREvOYWo&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=38"
+        },
+        {
+          "title": "새 작품 23",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=u_M4nz1cv9E&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=44"
+        },
+        {
+          "title": "새 작품 24",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=U8t9LuqEJ-E&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=46"
+        },
+        {
+          "title": "새 작품 25",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=NQAm29sQoak&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=54"
+        },
+        {
+          "title": "새 작품 26",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=nKtFBXG5RZs&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=55"
+        },
+        {
+          "title": "새 작품 27",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=rkJGeSxOWbE&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=56"
+        },
+        {
+          "title": "새 작품 28",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=A0Ss1GvU9RA&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=59"
+        },
+        {
+          "title": "새 작품 29",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=wNvICXnZLGE&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=62"
+        },
+        {
+          "title": "새 작품 30",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=UPODcDGgudE&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=66"
+        },
+        {
+          "title": "새 작품 31",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=B96XYVSUN1g&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=67"
+        },
+        {
+          "title": "새 작품 32",
+          "img": "",
+          "video": "https://www.youtube.com/watch?v=mUXF9wp0B7k&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=68"
+        },
+        {
+          "title": "새 작품 33",
+          "img": "",
+          "video": ""
         }
       ]
     },
