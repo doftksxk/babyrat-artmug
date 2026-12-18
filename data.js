@@ -292,6 +292,16 @@ window.AZIA_CONFIG = {
           "title": "네코케노님 고화질 콘 모음",
           "img": "emote_set_07.png",
           "video": ""
+        },
+        {
+          "title": "리베님 고화질 콘 모음",
+          "img": "images/emote/emote_set_08.png",
+          "video": ""
+        },
+        {
+          "title": "대바오님 고화질 콘 모음",
+          "img": "images/emote/emote_set_09.png",
+          "video": ""
         }
       ]
     },
@@ -332,8 +342,18 @@ window.AZIA_CONFIG = {
       ],
       "works": [
         {
-          "title": "성장형 뱃지 01",
-          "img": "",
+          "title": "시엔코님 구독뱃지 모음",
+          "img": "images/badge/badge_set_01.png",
+          "video": ""
+        },
+        {
+          "title": "하해님 뱃지 모음",
+          "img": "images/badge/badge_set_02.png",
+          "video": ""
+        },
+        {
+          "title": "하해 특별한 뱃지 모음",
+          "img": "images/badge/badge_set_03.png",
           "video": ""
         }
       ]
