@@ -205,13 +205,24 @@
   }
   /* 코드 4. 대표 작업 내역 (호버 시 선명화 및 글자 숨김) 끝 */
 
-  /* 5. 달력 · 예약 현황 */
+  /* 5. 달력 · 예약 현황 · 주간 작업 루틴 */
   .azia-schedule-grid { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 18px; }
   .azia-cal-panel, .azia-slot-panel {
     background: var(--parchment-card); border: 1.5px solid #D9C09C; border-radius: 16px;
     padding: 20px; box-shadow: inset 0 0 18px rgba(198, 156, 109, 0.12);
   }
   .azia-cal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  /* 코드 다중 달력 월 전환 탭 스타일 시작 */
+  .azia-cal-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .azia-cal-tab {
+    padding: 5px 12px; border-radius: 999px; border: 1.5px solid #C69C6D;
+    background: #FBF4E4; color: #6E4327; font-size: 13px; font-weight: 800;
+    cursor: pointer; transition: all 0.15s ease;
+  }
+  .azia-cal-tab:hover { background: #EFE0C7; }
+  .azia-cal-tab.active { background: #8F5B3A; border-color: #59341D; color: #FFFBF0; }
+  /* 코드 다중 달력 월 전환 탭 스타일 끝 */
+
   .azia-cal-ym { font-family: 'Gowun Batang', 'Pretendard', serif; font-size: 21px; font-weight: 700; color: var(--ink-main); }
   .azia-cal-legend { font-size: 13.5px; font-weight: 700; color: var(--ink-soft); }
   .azia-cal-legend b {
@@ -243,6 +254,95 @@
   }
   .azia-limit-pill { background: var(--wax-red); color: #FFFBF0; padding: 4px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 800; white-space: nowrap; }
 
+  /* 코드 주간 작업 일정(월·화 / 수 / 목·금) 안내 박스 스타일 시작 */
+  .azia-routine-box {
+    margin-top: 18px;
+    background: var(--parchment-card);
+    border: 1.5px solid #D9C09C;
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: inset 0 0 18px rgba(198, 156, 109, 0.12);
+  }
+  .azia-routine-title {
+    font-size: 16px;
+    font-weight: 900;
+    color: var(--ink-deep);
+    margin-bottom: 12px;
+  }
+  .azia-routine-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 11px;
+  }
+  .azia-routine-card {
+    background: #FBF4E4;
+    border: 1.5px solid #DFC4A0;
+    border-radius: 12px;
+    padding: 13px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .azia-routine-card.main {
+    background: #FDF1EC;
+    border-color: #DC9A8B;
+  }
+  .azia-routine-card.light {
+    background: #F5F9EE;
+    border-color: #A9C298;
+  }
+  .azia-routine-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .azia-routine-day {
+    font-family: 'Gowun Batang', 'Pretendard', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--ink-deep);
+  }
+  .azia-routine-badge {
+    font-size: 12px;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #EFE0C7;
+    color: #5C3D28;
+    border: 1px solid #C69C6D;
+  }
+  .azia-routine-card.main .azia-routine-badge {
+    background: var(--wax-red);
+    color: #FFFBF0;
+    border-color: #9E3726;
+  }
+  .azia-routine-card.light .azia-routine-badge {
+    background: #5B8247;
+    color: #FFFBF0;
+    border-color: #466935;
+  }
+  .azia-routine-desc {
+    font-size: 13.8px;
+    color: #5C3D28;
+    font-weight: 600;
+    line-height: 1.6;
+    white-space: pre-line;
+  }
+  .azia-routine-note {
+    margin-top: 12px;
+    background: #F4E8D3;
+    border: 1.5px dashed #C69C6D;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 13.8px;
+    font-weight: 700;
+    color: #6E4327;
+    line-height: 1.6;
+  }
+  /* 코드 주간 작업 일정(월·화 / 수 / 목·금) 안내 박스 스타일 끝 */
+
   /* 코드 6. 가죽 마도서 포트폴리오 & 가격표 시작 */
   .azia-atelier-box {
     background: var(--leather-dark);
@@ -268,17 +368,9 @@
     display: inline-block; font-size: 22px; flex-shrink: 0;
     animation: aziaTabBounce 1.3s ease-in-out infinite;
   }
-  .azia-tab-guide-left {
-    display: inline-block; font-size: 22px; flex-shrink: 0;
-    animation: aziaTabPointLeft 1.3s ease-in-out infinite;
-  }
   @keyframes aziaTabBounce {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(4px); }
-  }
-  @keyframes aziaTabPointLeft {
-    0%, 100% { transform: translateX(0); }
-    50% { transform: translateX(-5px); }
   }
 
   .azia-book-top-layout {
@@ -400,34 +492,15 @@
   /* 코드 자신있는 메뉴 책갈피 발도장 마크 스타일 시작 */
   .azia-tab-label { min-width: 0; }
   .azia-tab-stamp {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    width: 26px;
-    height: 26px;
-    transform: rotate(-14deg);
-    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35));
-    pointer-events: none;
+    display: inline-flex; align-items: center; justify-content: center;
+    flex-shrink: 0; width: 26px; height: 26px; transform: rotate(-14deg);
+    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35)); pointer-events: none;
   }
-  .azia-tab-stamp img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-  }
+  .azia-tab-stamp img { width: 100%; height: 100%; object-fit: contain; display: block; }
   .azia-tab-stamp-emoji {
-    font-size: 17px;
-    line-height: 1;
-    background: rgba(200, 82, 62, 0.92);
-    color: #FFFBF0;
-    border: 1.5px solid #FFD9CE;
-    border-radius: 50%;
-    width: 25px;
-    height: 25px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    font-size: 17px; line-height: 1; background: rgba(200, 82, 62, 0.92); color: #FFFBF0;
+    border: 1.5px solid #FFD9CE; border-radius: 50%; width: 25px; height: 25px;
+    display: inline-flex; align-items: center; justify-content: center;
   }
   /* 코드 자신있는 메뉴 책갈피 발도장 마크 스타일 끝 */
   /* 코드 마도서 좌측·하단 리본 V자 책갈피 탭 및 큰 안내 배너 스타일 끝 */
@@ -453,72 +526,44 @@
 
   /* 코드 태그 단추(대표작품 · 항목별 필터) 바 스타일 시작 */
   .azia-folder-bar {
-    display: none;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 18px;
-    padding: 12px 15px;
-    background: rgba(255, 248, 236, 0.08);
-    border: 1.5px dashed rgba(223, 181, 132, 0.5);
-    border-radius: 14px;
+    display: none; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
+    padding: 12px 15px; background: rgba(255, 248, 236, 0.08);
+    border: 1.5px dashed rgba(223, 181, 132, 0.5); border-radius: 14px;
   }
   .azia-folder-bar.show { display: flex; }
   .azia-folder-label { font-size: 14px; font-weight: 800; color: #F7C892; margin-right: 4px; }
   .azia-folder-btn {
-    padding: 8px 15px; border-radius: 999px;
-    border: 1.5px solid #8A6242; background: #2D1C14; color: #EAD6C0;
-    font-size: 14px; font-weight: 800; cursor: pointer; transition: all 0.15s ease;
+    padding: 8px 15px; border-radius: 999px; border: 1.5px solid #8A6242;
+    background: #2D1C14; color: #EAD6C0; font-size: 14px; font-weight: 800; cursor: pointer; transition: all 0.15s ease;
   }
   .azia-folder-btn:hover { background: #4E3426; color: #FFFFFF; border-color: #DFB584; }
-  .azia-folder-btn.active {
-    background: #FBF4E4; color: #3B2416; border-color: #F7C892;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
-  }
-  .azia-folder-btn.featured {
-    border-color: #D97E6A; background: #4F261E; color: #FFE8DE;
-  }
-  .azia-folder-btn.featured:hover {
-    background: #6B3226; border-color: #F2B19E; color: #FFFFFF;
-  }
+  .azia-folder-btn.active { background: #FBF4E4; color: #3B2416; border-color: #F7C892; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3); }
+  .azia-folder-btn.featured { border-color: #D97E6A; background: #4F261E; color: #FFE8DE; }
+  .azia-folder-btn.featured:hover { background: #6B3226; border-color: #F2B19E; color: #FFFFFF; }
   .azia-folder-btn.featured.active {
     background: linear-gradient(135deg, #E26C56, #C8523E);
-    color: #FFFBF0; border-color: #FFD9CE;
-    box-shadow: 0 3px 12px rgba(200, 82, 62, 0.45);
+    color: #FFFBF0; border-color: #FFD9CE; box-shadow: 0 3px 12px rgba(200, 82, 62, 0.45);
   }
   /* 코드 태그 단추(대표작품 · 항목별 필터) 바 스타일 끝 */
 
   /* 코드 좌·우 대형 페이지 넘기기 스테이지 및 카드 그리드 스타일 시작 */
-  .azia-top-pager {
-    display: none;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 14px;
-  }
+  .azia-top-pager { display: none; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
   .azia-top-pager.show { display: flex; }
   .azia-top-page-status {
     font-size: 14.5px; font-weight: 800; color: #F7C892;
-    background: rgba(59, 38, 28, 0.9); border: 1.5px solid #6B4B37;
-    padding: 7px 16px; border-radius: 999px;
+    background: rgba(59, 38, 28, 0.9); border: 1.5px solid #6B4B37; padding: 7px 16px; border-radius: 999px;
   }
 
-  .azia-grid-stage {
-    display: grid;
-    grid-template-columns: 52px minmax(0, 1fr) 52px;
-    gap: 12px;
-    align-items: stretch;
-  }
+  .azia-grid-stage { display: grid; grid-template-columns: 52px minmax(0, 1fr) 52px; gap: 12px; align-items: stretch; }
   .azia-grid-stage.single-page { grid-template-columns: minmax(0, 1fr); }
   .azia-grid-stage.single-page .azia-side-nav { display: none; }
 
   .azia-side-nav {
-    width: 52px; min-height: 180px; border-radius: 16px;
-    border: 2px solid #9A714E; background: linear-gradient(180deg, #4A3022, #322016);
-    color: #FFE4BF; font-size: 26px; font-weight: 900; cursor: pointer;
+    width: 52px; min-height: 180px; border-radius: 16px; border: 2px solid #9A714E;
+    background: linear-gradient(180deg, #4A3022, #322016); color: #FFE4BF;
+    font-size: 26px; font-weight: 900; cursor: pointer;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    gap: 4px; transition: all 0.16s ease;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3); user-select: none;
+    gap: 4px; transition: all 0.16s ease; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3); user-select: none;
   }
   .azia-side-nav span { font-size: 12px; font-weight: 800; color: #DFB584; }
   .azia-side-nav:hover:not(:disabled) {
@@ -529,12 +574,8 @@
   .azia-side-nav:disabled { opacity: 0.25; cursor: default; }
 
   .azia-card-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-auto-flow: dense;
-    gap: 12px;
-    animation: aziaPageFade 0.22s ease;
-    min-width: 0;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-flow: dense; gap: 12px; animation: aziaPageFade 0.22s ease; min-width: 0;
   }
   .azia-card-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
   .azia-card-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
@@ -543,8 +584,7 @@
     to { opacity: 1; transform: translateY(0); }
   }
   .azia-pf-card {
-    min-width: 0; overflow: hidden;
-    display: flex; flex-direction: column; justify-content: space-between;
+    min-width: 0; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;
     background: #FBF4E4; border: 2px solid #C69C6D; border-radius: 14px; padding: 8px 8px 11px;
     color: var(--ink-deep); cursor: pointer; transition: transform 0.18s ease, box-shadow 0.18s ease;
     box-shadow: 0 5px 14px rgba(0, 0, 0, 0.26);
@@ -559,17 +599,12 @@
   .azia-pf-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: left top; display: block; }
 
   /* 코드 2칸(16:9) 와이드 일러스트 카드 스타일 시작 */
-  .azia-card-grid.cols-4 .azia-pf-card.is-wide {
-    grid-column: span 2 !important;
-  }
+  .azia-card-grid.cols-4 .azia-pf-card.is-wide { grid-column: span 2 !important; }
   .azia-card-grid .azia-pf-card.is-wide .azia-pf-thumb {
-    aspect-ratio: 16 / 9 !important;
-    padding: 0 !important;
-    background: #EFE2CC;
+    aspect-ratio: 16 / 9 !important; padding: 0 !important; background: #EFE2CC;
   }
   .azia-card-grid .azia-pf-card.is-wide .azia-pf-thumb img {
-    object-fit: contain !important;
-    object-position: center !important;
+    object-fit: contain !important; object-position: center !important;
   }
   /* 코드 2칸(16:9) 와이드 일러스트 카드 스타일 끝 */
 
@@ -585,23 +620,18 @@
     display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900;
   }
   .azia-pf-folder-tag {
-    position: absolute; left: 6px; bottom: 6px;
-    background: rgba(45, 28, 20, 0.86); color: #F7C892;
-    border: 1px solid #C69C6D; border-radius: 6px;
-    padding: 2px 7px; font-size: 11px; font-weight: 800; pointer-events: none;
-    max-width: calc(100% - 46px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    position: absolute; left: 6px; bottom: 6px; background: rgba(45, 28, 20, 0.86); color: #F7C892;
+    border: 1px solid #C69C6D; border-radius: 6px; padding: 2px 7px; font-size: 11px; font-weight: 800;
+    pointer-events: none; max-width: calc(100% - 46px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
   .azia-pf-star-badge {
-    position: absolute; top: 8px; right: 8px;
-    background: rgba(200, 82, 62, 0.92); color: #FFFBF0;
-    border: 1.5px solid #FFD9CE; border-radius: 999px;
-    padding: 2px 8px; font-size: 11px; font-weight: 800;
+    position: absolute; top: 8px; right: 8px; background: rgba(200, 82, 62, 0.92); color: #FFFBF0;
+    border: 1.5px solid #FFD9CE; border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 800;
     pointer-events: none; box-shadow: 0 3px 8px rgba(0, 0, 0, 0.28);
   }
   .azia-pf-foot { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 8px; padding: 0 3px; min-width: 0; }
   .azia-pf-title {
-    flex: 1; min-width: 0;
-    font-size: 13.5px; font-weight: 800; color: var(--ink-deep);
+    flex: 1; min-width: 0; font-size: 13.5px; font-weight: 800; color: var(--ink-deep);
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
   .azia-pf-num { font-size: 12px; font-weight: 800; color: #A0744D; flex-shrink: 0; }
@@ -614,10 +644,9 @@
 
   .azia-more-wrap { text-align: center; margin-top: 24px; }
   .azia-pager {
-    display: inline-flex; align-items: center; justify-content: center;
-    flex-wrap: wrap; gap: 8px; padding: 10px 16px; border-radius: 18px;
-    background: rgba(59, 38, 28, 0.92); border: 2px solid #8A6242;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+    display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px;
+    padding: 10px 16px; border-radius: 18px; background: rgba(59, 38, 28, 0.92);
+    border: 2px solid #8A6242; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
   }
   .azia-page-btn {
     min-width: 42px; height: 42px; padding: 0 12px; border-radius: 12px;
@@ -627,14 +656,10 @@
   }
   .azia-page-btn:hover:not(:disabled) { background: #573A2B; color: #FFF8EC; border-color: #F2C28B; }
   .azia-page-btn.active {
-    background: linear-gradient(135deg, #F2C28B, #C2834A);
-    color: #2B180E; border-color: #FFF0D4;
-    box-shadow: 0 3px 10px rgba(242, 194, 139, 0.4);
+    background: linear-gradient(135deg, #F2C28B, #C2834A); color: #2B180E;
+    border-color: #FFF0D4; box-shadow: 0 3px 10px rgba(242, 194, 139, 0.4);
   }
-  .azia-page-btn.nav {
-    padding: 0 20px; font-size: 15.5px; color: #FFE4BF;
-    background: #4A3022; border-color: #B58C60;
-  }
+  .azia-page-btn.nav { padding: 0 20px; font-size: 15.5px; color: #FFE4BF; background: #4A3022; border-color: #B58C60; }
   .azia-page-btn:disabled { opacity: 0.32; cursor: default; }
   .azia-page-dots { color: #C9A98A; font-size: 15px; font-weight: 800; padding: 0 4px; }
   .azia-page-info { margin-top: 10px; font-size: 14px; color: #DFC8B0; font-weight: 700; }
@@ -662,21 +687,15 @@
 
   /* 코드 팝업 라이트박스 (현재 클릭 위치 표시) 시작 */
   .azia-modal {
-    display: none; position: fixed; inset: 0;
-    background: rgba(25, 16, 11, 0.86); z-index: 9999;
-    align-items: flex-start; justify-content: center;
-    padding: 20px; overflow-y: auto;
+    display: none; position: fixed; inset: 0; background: rgba(25, 16, 11, 0.86); z-index: 9999;
+    align-items: flex-start; justify-content: center; padding: 20px; overflow-y: auto;
   }
   .azia-modal.open { display: flex; }
   .azia-modal-card {
     background: #FBF4E4; border: 2.5px solid #B58C60; border-radius: 20px;
-    max-width: 680px; width: 100%; padding: 16px; text-align: center;
-    position: relative; margin-bottom: 40px;
+    max-width: 680px; width: 100%; padding: 16px; text-align: center; position: relative; margin-bottom: 40px;
   }
-  .azia-modal-card img {
-    width: 100%; max-height: min(72vh, 540px);
-    object-fit: contain; border-radius: 12px; background: #EFE2CC;
-  }
+  .azia-modal-card img { width: 100%; max-height: min(72vh, 540px); object-fit: contain; border-radius: 12px; background: #EFE2CC; }
   .azia-modal-video-wrap { display: none; width: 100%; aspect-ratio: 16 / 9; background: #1A110C; border-radius: 12px; overflow: hidden; }
   .azia-modal-video-wrap iframe, .azia-modal-video-wrap video { width: 100%; height: 100%; border: none; display: block; }
   .azia-modal-title { margin-top: 12px; font-size: 17px; font-weight: 800; color: #3B2416; }
@@ -688,28 +707,20 @@
 
   /* 코드 GIF 묶음 뱃지 및 팝업 격자 스타일 시작 */
   .azia-pf-gif-badge {
-    position: absolute; top: 8px; left: 8px;
-    background: rgba(59, 36, 22, 0.86); color: #FFFBF0;
-    border: 1.5px solid #DFB584; border-radius: 999px;
-    padding: 3px 10px; font-size: 12px; font-weight: 800;
-    letter-spacing: 0.4px; pointer-events: none;
-    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.28);
+    position: absolute; top: 8px; left: 8px; background: rgba(59, 36, 22, 0.86); color: #FFFBF0;
+    border: 1.5px solid #DFB584; border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 800;
+    letter-spacing: 0.4px; pointer-events: none; box-shadow: 0 3px 8px rgba(0, 0, 0, 0.28);
   }
   .azia-modal-gif-grid {
     display: none; grid-template-columns: repeat(3, 1fr); gap: 10px;
-    max-height: min(70vh, 540px); overflow-y: auto; padding: 10px;
-    background: #231812; border-radius: 12px;
+    max-height: min(70vh, 540px); overflow-y: auto; padding: 10px; background: #231812; border-radius: 12px;
   }
   .azia-modal-gif-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
   .azia-modal-gif-item {
-    background: #2F2119; border: 1.5px solid #6B4B37; border-radius: 10px;
-    overflow: hidden; aspect-ratio: 1 / 1;
-    display: flex; align-items: center; justify-content: center; padding: 6px;
+    background: #2F2119; border: 1.5px solid #6B4B37; border-radius: 10px; overflow: hidden;
+    aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; padding: 6px;
   }
-  .azia-modal-gif-item img {
-    width: 100%; height: 100%; max-height: none;
-    object-fit: contain; background: transparent; border-radius: 6px;
-  }
+  .azia-modal-gif-item img { width: 100%; height: 100%; max-height: none; object-fit: contain; background: transparent; border-radius: 6px; }
   /* 코드 GIF 묶음 뱃지 및 팝업 격자 스타일 끝 */
 
   @media (max-width: 780px) {
@@ -722,6 +733,7 @@
     .azia-name-row, .azia-hash-row { justify-content: center; }
     .azia-career-grid { grid-template-columns: repeat(2, 1fr); }
     .azia-schedule-grid { grid-template-columns: 1fr; }
+    .azia-routine-grid { grid-template-columns: 1fr; }
     .azia-atelier-box { padding: 32px 14px 48px; margin-bottom: 60px; }
     .azia-price-grid { grid-template-columns: 1fr; }
     .azia-grid-stage { grid-template-columns: minmax(0, 1fr); }
@@ -812,7 +824,7 @@
   </div>
   <!-- 코드 4. 대표 작업 내역 끝 -->
 
-  <!-- 코드 5. 달력 · 예약 현황 시작 -->
+  <!-- 코드 5. 달력 · 예약 현황 · 주간 작업 일정 시작 -->
   <div class="azia-section-box" id="azia-schedule">
     <div class="azia-box-header"><span class="azia-box-title">• 달력 · 예약 현황 •</span></div>
     <div class="azia-schedule-grid">
@@ -838,8 +850,16 @@
         </div>
       </div>
     </div>
+
+    <!-- 코드 주간 작업 일정(월·화 / 수 / 목·금) 안내 HTML 시작 -->
+    <div class="azia-routine-box" id="azia-routine-box">
+      <div class="azia-routine-title" id="azia-routine-title"></div>
+      <div class="azia-routine-grid" id="azia-routine-grid"></div>
+      <div class="azia-routine-note" id="azia-routine-note"></div>
+    </div>
+    <!-- 코드 주간 작업 일정(월·화 / 수 / 목·금) 안내 HTML 끝 -->
   </div>
-  <!-- 코드 5. 달력 · 예약 현황 끝 -->
+  <!-- 코드 5. 달력 · 예약 현황 · 주간 작업 일정 끝 -->
 
   <!-- 코드 6. 가죽 마도서 포트폴리오 & 가격표 시작 -->
   <div class="azia-atelier-box" id="azia-atelier">
@@ -849,8 +869,8 @@
 
     <!-- 코드 상단 좌측 책갈피 + 가격표 2단 레이아웃 시작 -->
     <div class="azia-tab-guide">
-      <span class="azia-tab-guide-left">👈</span>
-      <span>옆의 <b>책갈피</b>를 눌러 원하시는 작업의 <b>가격표 · 의뢰목록 · 포트폴리오</b>를 확인해 보세요!</span>
+      <span class="azia-tab-guide-bounce">👇</span>
+      <span>아래 왼쪽 <b>책갈피</b>를 눌러 원하시는 작업의 <b>가격표 · 의뢰목록 · 포트폴리오</b>를 확인해 보세요!</span>
     </div>
     <div class="azia-book-top-layout">
       <div class="azia-tab-bar" id="azia-tab-bar"></div>
@@ -924,11 +944,7 @@
     <button type="button" class="azia-modal-close" id="azia-modal-close">×</button>
     <img id="azia-modal-img" src="" alt="포트폴리오 확대">
     <div class="azia-modal-video-wrap" id="azia-modal-video-wrap"></div>
-
-    <!-- 코드 팝업 GIF 묶음 재생 영역 시작 -->
     <div class="azia-modal-gif-grid" id="azia-modal-gif-grid"></div>
-    <!-- 코드 팝업 GIF 묶음 재생 영역 끝 -->
-
     <div class="azia-modal-title" id="azia-modal-title"></div>
   </div>
 </div>
@@ -973,6 +989,28 @@
     ],
     limitText: "🎬 인트로/아웃트로 영상 · LD 일러스트는 고난도 작업으로 월 소수 슬롯만 진행합니다.",
     limitPill: "월 한정 / 협의",
+    routineTitle: "🗓️ 주간 작업 일정 안내 (월·화 / 수 / 목·금)",
+    routineDays: [
+      {
+        day: "월 · 화",
+        tag: "🎬 메인 프로젝트 날",
+        desc: "무조건 영상 작업 집중!\n(인트로 · 아웃트로 · 트랜지션 등 메인 영상)",
+        accent: "main"
+      },
+      {
+        day: "수요일",
+        tag: "✨ 간단한 작업 날",
+        desc: "이모티콘 · 구독뱃지 · 간단한 후원애니 등\n가볍고 빠른 작업 위주로 진행합니다.",
+        accent: "light"
+      },
+      {
+        day: "목 · 금",
+        tag: "🎨 자유 프로젝트 날",
+        desc: "자유 프로젝트 및 일정 조율 작업!\n영상애니·후원애니 3~4장 이상 시 월·화·목·금 공유",
+        accent: "free"
+      }
+    ],
+    routineNote: "💡 영상애니 또는 후원애니를 3~4장 이상 다량으로 신청하실 경우, 월·화·목·금 일정을 함께 공유하여 꼼꼼하게 작업해 드립니다!",
     atelierTitle: "연금술 도감 & 가격표 ⚗️",
     atelierSub: "원하시는 카테고리 책갈피를 누르시면 가격표와 포트폴리오 카드가 전환됩니다. 카드를 누르면 크게 볼 수 있어요!",
     stampUrl: "",
@@ -1049,24 +1087,57 @@
     careerGrid.appendChild(card);
   });
 
-  // 4. 달력 & 슬롯
-  var cal = cfg.calendar || { year: 2026, month: 12, restDays: [] };
-  document.getElementById("azia-cal-ym").textContent = cal.year + ". " + (cal.month < 10 ? "0" + cal.month : cal.month);
+  // 코드 4. 다중 달력(1~3달+) · 하트 슬롯 · 주간 작업 일정 렌더링 시작
+  var calList = (Array.isArray(cfg.calendars) && cfg.calendars.length)
+    ? cfg.calendars
+    : [cfg.calendar || { year: 2026, month: 12, restDays: [] }];
+  var activeCalIdx = 0;
+
+  var calPanel = document.querySelector(".azia-cal-panel");
   var calGrid = document.getElementById("azia-cal-grid");
-  ["일","월","화","수","목","금","토"].forEach(function(d) {
-    var el = document.createElement("div"); el.className = "azia-cal-dow"; el.textContent = d; calGrid.appendChild(el);
-  });
-  var firstDay = new Date(cal.year, cal.month - 1, 1).getDay();
-  var lastDate = new Date(cal.year, cal.month, 0).getDate();
-  for (var i = 0; i < firstDay; i++) {
-    var em = document.createElement("div"); em.className = "azia-cal-cell empty"; calGrid.appendChild(em);
+  var calTabsWrap = document.createElement("div");
+  calTabsWrap.className = "azia-cal-tabs";
+  if (calList.length > 1 && calPanel && calGrid) {
+    calPanel.insertBefore(calTabsWrap, calGrid);
   }
-  for (var day = 1; day <= lastDate; day++) {
-    var cell = document.createElement("div");
-    cell.className = "azia-cal-cell" + ((cal.restDays || []).indexOf(day) !== -1 ? " rest" : "");
-    cell.textContent = day;
-    calGrid.appendChild(cell);
+
+  function renderCalendarView() {
+    var cal = calList[activeCalIdx] || calList[0];
+    document.getElementById("azia-cal-ym").textContent =
+      cal.year + ". " + (cal.month < 10 ? "0" + cal.month : cal.month);
+
+    if (calList.length > 1) {
+      calTabsWrap.innerHTML = "";
+      calList.forEach(function(item, idx) {
+        var tb = document.createElement("button");
+        tb.type = "button";
+        tb.className = "azia-cal-tab" + (idx === activeCalIdx ? " active" : "");
+        tb.textContent = item.year + "." + (item.month < 10 ? "0" + item.month : item.month);
+        tb.onclick = function() {
+          activeCalIdx = idx;
+          renderCalendarView();
+        };
+        calTabsWrap.appendChild(tb);
+      });
+    }
+
+    calGrid.innerHTML = "";
+    ["일","월","화","수","목","금","토"].forEach(function(d) {
+      var el = document.createElement("div"); el.className = "azia-cal-dow"; el.textContent = d; calGrid.appendChild(el);
+    });
+    var firstDay = new Date(cal.year, cal.month - 1, 1).getDay();
+    var lastDate = new Date(cal.year, cal.month, 0).getDate();
+    for (var i = 0; i < firstDay; i++) {
+      var em = document.createElement("div"); em.className = "azia-cal-cell empty"; calGrid.appendChild(em);
+    }
+    for (var day = 1; day <= lastDate; day++) {
+      var cell = document.createElement("div");
+      cell.className = "azia-cal-cell" + ((cal.restDays || []).indexOf(day) !== -1 ? " rest" : "");
+      cell.textContent = day;
+      calGrid.appendChild(cell);
+    }
   }
+  renderCalendarView();
 
   document.getElementById("azia-slot-title").textContent = cfg.slotTitle;
   document.getElementById("azia-limit-text").textContent = cfg.limitText;
@@ -1081,6 +1152,35 @@
     tr.innerHTML = html;
     slotTbody.appendChild(tr);
   });
+
+  // 주간 작업 일정(월·화 / 수 / 목·금) 렌더링
+  var routineBox = document.getElementById("azia-routine-box");
+  var routineDays = (Array.isArray(cfg.routineDays) && cfg.routineDays.length) ? cfg.routineDays : DEFAULT_CONFIG.routineDays;
+  if (routineBox) {
+    document.getElementById("azia-routine-title").textContent = cfg.routineTitle || DEFAULT_CONFIG.routineTitle;
+    var rGrid = document.getElementById("azia-routine-grid");
+    rGrid.innerHTML = "";
+    routineDays.forEach(function(rd) {
+      var card = document.createElement("div");
+      card.className = "azia-routine-card" + (rd.accent ? " " + rd.accent : "");
+      card.innerHTML =
+        '<div class="azia-routine-top">' +
+          '<span class="azia-routine-day">' + (rd.day || "") + '</span>' +
+          (rd.tag ? '<span class="azia-routine-badge">' + rd.tag + '</span>' : '') +
+        '</div>' +
+        '<div class="azia-routine-desc">' + (rd.desc || "") + '</div>';
+      rGrid.appendChild(card);
+    });
+    var rNoteEl = document.getElementById("azia-routine-note");
+    var noteTxt = (cfg.routineNote !== undefined) ? cfg.routineNote : DEFAULT_CONFIG.routineNote;
+    if (noteTxt) {
+      rNoteEl.textContent = noteTxt;
+      rNoteEl.style.display = "block";
+    } else {
+      rNoteEl.style.display = "none";
+    }
+  }
+  // 코드 4. 다중 달력(1~3달+) · 하트 슬롯 · 주간 작업 일정 렌더링 끝
 
   // 5. 연금술 도감 & 가격표
   document.getElementById("azia-at-title").textContent = cfg.atelierTitle;
@@ -1115,7 +1215,6 @@
   var modalGifGrid = document.getElementById("azia-modal-gif-grid");
   var modalTitle = document.getElementById("azia-modal-title");
 
-  // 코드 태그 정규화 및 기본 필터 계산 헬퍼 시작
   function normalizeTagName(raw) {
     var s = String(raw || "").trim();
     if (!s) return "";
@@ -1143,9 +1242,7 @@
     var hasFeatured = works.some(function(w) { return !!w.featured; });
     return hasFeatured ? "FEATURED" : "ALL";
   }
-  // 코드 태그 정규화 및 기본 필터 계산 헬퍼 끝
 
-  // 코드 클릭한 작품 위치에 팝업 표시 시작
   function openMediaModal(work, triggerEl) {
     var modalCard = modal.querySelector(".azia-modal-card");
     if (modalCard) {
@@ -1196,7 +1293,6 @@
       modal.classList.add("open");
     }
   }
-  // 코드 클릭한 작품 위치에 팝업 표시 끝
 
   function closeMediaModal() {
     modal.classList.remove("open");
@@ -1207,19 +1303,14 @@
   document.getElementById("azia-modal-close").onclick = closeMediaModal;
   modal.onclick = function(e) { if (e.target === modal) closeMediaModal(); };
 
-  function goPrevPage() {
-    if (activePage > 1) { activePage--; renderCategory(); }
-  }
-  function goNextPage() {
-    if (activePage < currentTotalPages) { activePage++; renderCategory(); }
-  }
+  function goPrevPage() { if (activePage > 1) { activePage--; renderCategory(); } }
+  function goNextPage() { if (activePage < currentTotalPages) { activePage++; renderCategory(); } }
 
   sidePrev.onclick = goPrevPage;
   sideNext.onclick = goNextPage;
   topPrev.onclick = goPrevPage;
   topNext.onclick = goNextPage;
 
-  // 모바일 좌우 스와이프 페이지 넘김 지원
   var touchStartX = 0;
   var touchStartY = 0;
   cardGrid.addEventListener("touchstart", function(e) {
@@ -1237,7 +1328,6 @@
     }
   }, { passive: true });
 
-  // 코드 상단·하단 카테고리 책갈피 바 동기화 및 발도장 렌더링 시작
   function selectCategory(catId, scrollToTop) {
     activeCatId = catId;
     var targetCat = cats.filter(function(c) { return c.id === catId; })[0];
@@ -1289,7 +1379,6 @@
       tabBarBottom.appendChild(botBtn);
     });
   }
-  // 코드 상단·하단 카테고리 책갈피 바 동기화 및 발도장 렌더링 끝
 
   function buildPageNumbers(current, total) {
     var list = [];
@@ -1307,7 +1396,6 @@
     return list;
   }
 
-  // 코드 태그 단추(⭐ 대표작품 · 전체 · #태그) 바 렌더링 시작
   function renderTagBar(cat, allWorks) {
     var tagOrder = [];
     var counts = {};
@@ -1355,11 +1443,7 @@
       featBtn.type = "button";
       featBtn.className = "azia-folder-btn featured" + (activeTag === "FEATURED" ? " active" : "");
       featBtn.textContent = "⭐ 대표작품 (" + featuredCount + ")";
-      featBtn.onclick = function() {
-        activeTag = "FEATURED";
-        activePage = 1;
-        renderCategory();
-      };
+      featBtn.onclick = function() { activeTag = "FEATURED"; activePage = 1; renderCategory(); };
       folderBar.appendChild(featBtn);
     }
 
@@ -1367,11 +1451,7 @@
     allBtn.type = "button";
     allBtn.className = "azia-folder-btn" + (activeTag === "ALL" ? " active" : "");
     allBtn.textContent = "전체 (" + allWorks.length + ")";
-    allBtn.onclick = function() {
-      activeTag = "ALL";
-      activePage = 1;
-      renderCategory();
-    };
+    allBtn.onclick = function() { activeTag = "ALL"; activePage = 1; renderCategory(); };
     folderBar.appendChild(allBtn);
 
     tagOrder.forEach(function(tname) {
@@ -1379,15 +1459,10 @@
       tBtn.type = "button";
       tBtn.className = "azia-folder-btn" + (activeTag === tname ? " active" : "");
       tBtn.textContent = tname + " (" + counts[tname] + ")";
-      tBtn.onclick = function() {
-        activeTag = tname;
-        activePage = 1;
-        renderCategory();
-      };
+      tBtn.onclick = function() { activeTag = tname; activePage = 1; renderCategory(); };
       folderBar.appendChild(tBtn);
     });
   }
-  // 코드 태그 단추(⭐ 대표작품 · 전체 · #태그) 바 렌더링 끝
 
   function renderCategory() {
     var cat = cats.filter(function(c) { return c.id === activeCatId; })[0];
@@ -1413,7 +1488,6 @@
       works = allWorks.filter(function(w) { return getWorkTags(w).indexOf(activeTag) !== -1; });
     }
 
-    // 코드 1칸·2칸(16:9) 혼합 12칸 기준 페이지 분할 및 렌더링 시작
     var pages = [];
     if (cat.cols === 2) {
       for (var pi = 0; pi < works.length; pi += 6) {
@@ -1488,7 +1562,6 @@
       var workTags = getWorkTags(work);
       var tagBadgeText = workTags.length ? workTags.slice(0, 2).join(" ") : "";
 
-      // 코드 카드 썸네일 폴더 양방향 자동 탐색 시작
       var fallbackSrc = "";
       if (thumbUrl && thumbUrl.indexOf("http") !== 0 && thumbUrl.indexOf("data:") !== 0) {
         fallbackSrc = (thumbUrl.indexOf("/") === -1)
@@ -1499,7 +1572,6 @@
         ? '<img src="' + thumbUrl + '" alt="' + work.title + '" loading="lazy"' +
           (fallbackSrc ? ' onerror="if(!this.dataset.tried){this.dataset.tried=\'1\';this.src=\'' + fallbackSrc.replace(/'/g, "\\'") + '\';}"' : '') + '>'
         : '<span>' + work.title + '<br>(편집기에서 이미지/영상 추가)</span>';
-      // 코드 카드 썸네일 폴더 양방향 자동 탐색 끝
 
       card.innerHTML =
         '<div class="azia-pf-thumb' + ((cat.wide || isWideCard) ? ' wide' : '') + '">' + thumbContent +
@@ -1512,7 +1584,6 @@
       card.onclick = function() { openMediaModal(work, card); };
       cardGrid.appendChild(card);
     });
-    // 코드 1칸·2칸(16:9) 혼합 12칸 기준 페이지 분할 및 렌더링 끝
 
     if (totalPages > 1) {
       moreWrap.style.display = "block";
@@ -1590,22 +1661,63 @@
     noticeList.appendChild(d);
   });
 
-  document.getElementById("azia-form-text").textContent = cfg.formText;
+  // 코드 아트머그 iframe 호환 신청 양식 복사(3단계 폴백) 시작
+  var formBoxEl = document.getElementById("azia-form-text");
+  formBoxEl.textContent = cfg.formText;
   var copyBtn = document.getElementById("azia-copy-btn");
+
+  function showCopySuccess() {
+    copyBtn.textContent = "✅ 복사 완료! 문의창에 붙여넣기 하세요";
+    setTimeout(function() { copyBtn.textContent = "📋 신청 양식 원클릭 복사하기"; }, 2200);
+  }
+
+  function fallbackCopyExec(text) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.cssText = "position:fixed;top:0;left:0;width:2px;height:2px;opacity:0;";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return !!ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function selectFormTextForManualCopy() {
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(formBoxEl);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) {}
+    copyBtn.textContent = "📋 양식이 선택되었습니다! Ctrl+C로 복사해 주세요";
+    setTimeout(function() { copyBtn.textContent = "📋 신청 양식 원클릭 복사하기"; }, 3200);
+  }
+
   copyBtn.onclick = function() {
-    var text = document.getElementById("azia-form-text").innerText;
+    var text = formBoxEl.innerText || cfg.formText || "";
+    if (fallbackCopyExec(text)) {
+      showCopySuccess();
+      return;
+    }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(function() {
-        copyBtn.textContent = "✅ 복사 완료! 문의창에 붙여넣기 하세요";
-        setTimeout(function() { copyBtn.textContent = "📋 신청 양식 원클릭 복사하기"; }, 2200);
+        showCopySuccess();
+      }).catch(function() {
+        selectFormTextForManualCopy();
       });
     } else {
-      var ta = document.createElement("textarea"); ta.value = text;
-      document.body.appendChild(ta); ta.select(); document.execCommand("copy"); document.body.removeChild(ta);
-      copyBtn.textContent = "✅ 복사 완료! 문의창에 붙여넣기 하세요";
-      setTimeout(function() { copyBtn.textContent = "📋 신청 양식 원클릭 복사하기"; }, 2200);
+      selectFormTextForManualCopy();
     }
   };
+  // 코드 아트머그 iframe 호환 신청 양식 복사(3단계 폴백) 끝
 })();
 </script>
 <!-- 코드 외부 데이터(data.js) 연결 및 자동 렌더링 끝 -->
