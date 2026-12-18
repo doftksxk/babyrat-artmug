@@ -336,14 +336,32 @@
   }
   .azia-copy-btn:hover { background: #5C341C; }
 
-  /* 팝업 라이트박스 */
-  .azia-modal { display: none; position: fixed; inset: 0; background: rgba(25, 16, 11, 0.86); z-index: 9999; align-items: center; justify-content: center; padding: 20px; }
+  /* 코드 팝업 라이트박스 (현재 클릭 위치 표시) 시작 */
+  .azia-modal {
+    display: none; position: fixed; inset: 0;
+    background: rgba(25, 16, 11, 0.86); z-index: 9999;
+    align-items: flex-start; justify-content: center;
+    padding: 20px; overflow-y: auto;
+  }
   .azia-modal.open { display: flex; }
-  .azia-modal-card { background: #FBF4E4; border: 2.5px solid #B58C60; border-radius: 20px; max-width: 680px; width: 100%; padding: 16px; text-align: center; position: relative; }
-  .azia-modal-card img { width: 100%; max-height: 72vh; object-fit: contain; border-radius: 12px; background: #EFE2CC; }
+  .azia-modal-card {
+    background: #FBF4E4; border: 2.5px solid #B58C60; border-radius: 20px;
+    max-width: 680px; width: 100%; padding: 16px; text-align: center;
+    position: relative; margin-bottom: 40px;
+  }
+  .azia-modal-card img {
+    width: 100%; max-height: min(72vh, 540px);
+    object-fit: contain; border-radius: 12px; background: #EFE2CC;
+  }
   .azia-modal-video-wrap { display: none; width: 100%; aspect-ratio: 16 / 9; background: #1A110C; border-radius: 12px; overflow: hidden; }
   .azia-modal-video-wrap iframe, .azia-modal-video-wrap video { width: 100%; height: 100%; border: none; display: block; }
-    /* 코드 GIF 묶음 뱃지 및 팝업 격자 스타일 시작 */
+  .azia-modal-title { margin-top: 10px; font-size: 15px; font-weight: 800; color: #3B2416; }
+  .azia-modal-close {
+    position: absolute; top: -14px; right: -14px; width: 36px; height: 36px; border-radius: 50%;
+    border: 2px solid #FBF4E4; background: var(--wax-red); color: #FFFFFF; font-size: 18px; font-weight: 900; cursor: pointer;
+  }
+  /* 코드 팝업 라이트박스 (현재 클릭 위치 표시) 끝 */
+  /* 코드 GIF 묶음 뱃지 및 팝업 격자 스타일 시작 */
   .azia-pf-gif-badge {
     position: absolute; top: 8px; left: 8px;
     background: rgba(59, 36, 22, 0.86); color: #FFFBF0;
@@ -356,7 +374,7 @@
     display: none;
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
-    max-height: 70vh;
+    max-height: min(70vh, 540px);
     overflow-y: auto;
     padding: 10px;
     background: #231812;
@@ -716,7 +734,22 @@
   var modalGifGrid = document.getElementById("azia-modal-gif-grid");
   var modalTitle = document.getElementById("azia-modal-title");
 
-  function openMediaModal(work) {
+  // 코드 클릭한 작품 위치에 팝업 표시 시작
+  function openMediaModal(work, triggerEl) {
+    var modalCard = modal.querySelector(".azia-modal-card");
+    if (modalCard) {
+      if (triggerEl && triggerEl.getBoundingClientRect) {
+        var rect = triggerEl.getBoundingClientRect();
+        var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+        var topPos = Math.round(rect.top - 90);
+        if (topPos > vh - 580) topPos = vh - 580;
+        if (topPos < 20) topPos = 20;
+        modalCard.style.marginTop = topPos + "px";
+      } else {
+        modalCard.style.marginTop = "40px";
+      }
+    }
+
     modalTitle.textContent = work.title || "";
     modalImg.style.display = "none"; modalImg.src = "";
     modalVideoWrap.style.display = "none"; modalVideoWrap.innerHTML = "";
@@ -741,6 +774,8 @@
       modal.classList.add("open");
     }
   }
+  // 코드 클릭한 작품 위치에 팝업 표시 끝
+  
   function closeMediaModal() {
     modal.classList.remove("open");
     modalVideoWrap.innerHTML = "";
@@ -801,7 +836,7 @@
         (isVideo && !hasGifs ? '<span class="azia-pf-play">▶</span>' : '') +
         '<span class="azia-pf-zoom">' + (hasGifs ? '🎞️' : (isVideo ? '▶' : '↗')) + '</span></div>' +
         '<div class="azia-pf-foot"><span class="azia-pf-title">' + work.title + '</span><span class="azia-pf-num">' + num + '</span></div>';
-      card.onclick = function() { openMediaModal(work); };
+      card.onclick = function() { openMediaModal(work, card); };
       cardGrid.appendChild(card);
     });
 
