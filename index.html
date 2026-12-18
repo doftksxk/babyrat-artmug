@@ -341,6 +341,54 @@
     color: #6E4327;
     line-height: 1.6;
   }
+
+    /* 코드 주간 일정 마감 상태·접수 예정일·다중 안내 문구 스타일 시작 */
+  .azia-routine-card.is-closed {
+    background: #F9EAE6;
+    border-color: #D48475;
+  }
+  .azia-routine-status-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 6px;
+    padding-top: 8px;
+    border-top: 1px dashed rgba(181, 140, 96, 0.55);
+  }
+  .azia-routine-status-pill {
+    font-size: 12px;
+    font-weight: 900;
+    padding: 3px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .azia-routine-status-pill.closed {
+    background: var(--wax-red);
+    color: #FFFBF0;
+    border: 1px solid #9E3726;
+  }
+  .azia-routine-status-pill.open {
+    background: #4F783B;
+    color: #FFFBF0;
+    border: 1px solid #3C5E2B;
+  }
+  .azia-routine-open-date {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: #8F3424;
+  }
+  .azia-routine-notes-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 12px;
+  }
+  .azia-routine-notes-wrap .azia-routine-note {
+    margin-top: 0;
+  }
+  /* 코드 주간 일정 마감 상태·접수 예정일·다중 안내 문구 스타일 끝 */
+  
   /* 코드 주간 작업 일정(월·화 / 수 / 목·금) 안내 박스 스타일 끝 */
 
   /* 코드 6. 가죽 마도서 포트폴리오 & 가격표 시작 */
@@ -1087,7 +1135,7 @@
     careerGrid.appendChild(card);
   });
 
-  // 코드 4. 다중 달력(1~3달+) · 하트 슬롯 · 주간 작업 일정 렌더링 시작
+  // 코드 4. 다중 달력(월별 슬롯 연동) · 주간 작업 일정(마감·예정일·다중 문구) 렌더링 시작
   var calList = (Array.isArray(cfg.calendars) && cfg.calendars.length)
     ? cfg.calendars
     : [cfg.calendar || { year: 2026, month: 12, restDays: [] }];
@@ -1095,10 +1143,31 @@
 
   var calPanel = document.querySelector(".azia-cal-panel");
   var calGrid = document.getElementById("azia-cal-grid");
+  var slotTbody = document.getElementById("azia-slot-tbody");
+  document.getElementById("azia-slot-title").textContent = cfg.slotTitle;
+  document.getElementById("azia-limit-text").textContent = cfg.limitText;
+  document.getElementById("azia-limit-pill").textContent = cfg.limitPill;
+
   var calTabsWrap = document.createElement("div");
   calTabsWrap.className = "azia-cal-tabs";
   if (calList.length > 1 && calPanel && calGrid) {
     calPanel.insertBefore(calTabsWrap, calGrid);
+  }
+
+  function renderSlotsForCal(cal) {
+    slotTbody.innerHTML = "";
+    var targetSlots = (cal && Array.isArray(cal.slots) && cal.slots.length)
+      ? cal.slots
+      : (cfg.slots || []);
+    targetSlots.forEach(function(row) {
+      var tr = document.createElement("tr");
+      var html = "<td>" + (row.month || "") + "</td><td>" + (row.week || "") + "</td>";
+      (row.hearts || []).forEach(function(h) {
+        html += h === 1 ? '<td class="azia-heart-closed">♥</td>' : '<td class="azia-heart-open">♡</td>';
+      });
+      tr.innerHTML = html;
+      slotTbody.appendChild(tr);
+    });
   }
 
   function renderCalendarView() {
@@ -1136,24 +1205,12 @@
       cell.textContent = day;
       calGrid.appendChild(cell);
     }
+
+    renderSlotsForCal(cal);
   }
   renderCalendarView();
 
-  document.getElementById("azia-slot-title").textContent = cfg.slotTitle;
-  document.getElementById("azia-limit-text").textContent = cfg.limitText;
-  document.getElementById("azia-limit-pill").textContent = cfg.limitPill;
-  var slotTbody = document.getElementById("azia-slot-tbody");
-  (cfg.slots || []).forEach(function(row) {
-    var tr = document.createElement("tr");
-    var html = "<td>" + row.month + "</td><td>" + row.week + "</td>";
-    (row.hearts || []).forEach(function(h) {
-      html += h === 1 ? '<td class="azia-heart-closed">♥</td>' : '<td class="azia-heart-open">♡</td>';
-    });
-    tr.innerHTML = html;
-    slotTbody.appendChild(tr);
-  });
-
-  // 주간 작업 일정(월·화 / 수 / 목·금) 렌더링
+  // 주간 작업 일정(월·화 / 수 / 목·금 + 마감표시·접수 예정일·다중 안내 문구) 렌더링
   var routineBox = document.getElementById("azia-routine-box");
   var routineDays = (Array.isArray(cfg.routineDays) && cfg.routineDays.length) ? cfg.routineDays : DEFAULT_CONFIG.routineDays;
   if (routineBox) {
@@ -1161,26 +1218,49 @@
     var rGrid = document.getElementById("azia-routine-grid");
     rGrid.innerHTML = "";
     routineDays.forEach(function(rd) {
+      var isClosed = !!rd.closed;
+      var openDateTxt = String(rd.openDate || "").trim();
       var card = document.createElement("div");
-      card.className = "azia-routine-card" + (rd.accent ? " " + rd.accent : "");
+      card.className = "azia-routine-card" + (rd.accent ? " " + rd.accent : "") + (isClosed ? " is-closed" : "");
+      var statusHtml =
+        '<div class="azia-routine-status-row">' +
+          '<span class="azia-routine-status-pill ' + (isClosed ? 'closed' : 'open') + '">' +
+            (isClosed ? '🔒 마감' : '🟢 접수 가능') +
+          '</span>' +
+          (openDateTxt ? '<span class="azia-routine-open-date">📅 ' + openDateTxt + '</span>' : '') +
+        '</div>';
       card.innerHTML =
         '<div class="azia-routine-top">' +
           '<span class="azia-routine-day">' + (rd.day || "") + '</span>' +
           (rd.tag ? '<span class="azia-routine-badge">' + rd.tag + '</span>' : '') +
         '</div>' +
-        '<div class="azia-routine-desc">' + (rd.desc || "") + '</div>';
+        '<div class="azia-routine-desc">' + (rd.desc || "") + '</div>' +
+        statusHtml;
       rGrid.appendChild(card);
     });
+
     var rNoteEl = document.getElementById("azia-routine-note");
-    var noteTxt = (cfg.routineNote !== undefined) ? cfg.routineNote : DEFAULT_CONFIG.routineNote;
-    if (noteTxt) {
-      rNoteEl.textContent = noteTxt;
-      rNoteEl.style.display = "block";
+    var notesArr = Array.isArray(cfg.routineNotes)
+      ? cfg.routineNotes.filter(function(s) { return String(s || "").trim(); })
+      : (cfg.routineNote !== undefined
+          ? (String(cfg.routineNote).trim() ? [cfg.routineNote] : [])
+          : [DEFAULT_CONFIG.routineNote]);
+
+    if (notesArr.length) {
+      var notesWrap = document.createElement("div");
+      notesWrap.className = "azia-routine-notes-wrap";
+      notesArr.forEach(function(txt) {
+        var nDiv = document.createElement("div");
+        nDiv.className = "azia-routine-note";
+        nDiv.textContent = txt;
+        notesWrap.appendChild(nDiv);
+      });
+      rNoteEl.parentNode.replaceChild(notesWrap, rNoteEl);
     } else {
       rNoteEl.style.display = "none";
     }
   }
-  // 코드 4. 다중 달력(1~3달+) · 하트 슬롯 · 주간 작업 일정 렌더링 끝
+  // 코드 4. 다중 달력(월별 슬롯 연동) · 주간 작업 일정(마감·예정일·다중 문구) 렌더링 끝
 
   // 5. 연금술 도감 & 가격표
   document.getElementById("azia-at-title").textContent = cfg.atelierTitle;
