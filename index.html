@@ -566,6 +566,21 @@
   .azia-card-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; animation: aziaPageFade 0.22s ease; min-width: 0; }
   .azia-card-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
   .azia-card-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+
+  /* 코드 2칸(16:9) 와이드 일러스트 카드 스타일 시작 */
+  .azia-card-grid { grid-auto-flow: dense; }
+  .azia-pf-card.is-wide { grid-column: span 2; }
+  .azia-pf-card.is-wide .azia-pf-thumb {
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    background: #EFE2CC;
+  }
+  .azia-pf-card.is-wide .azia-pf-thumb img {
+    object-fit: contain;
+    object-position: center;
+  }
+  /* 코드 2칸(16:9) 와이드 일러스트 카드 스타일 끝 */
+  
   @keyframes aziaPageFade {
     from { opacity: 0.35; transform: translateY(4px); }
     to { opacity: 1; transform: translateY(0); }
@@ -757,6 +772,9 @@
     .azia-side-nav { display: none !important; }
     .azia-card-grid, .azia-card-grid.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .azia-card-grid.cols-2 { grid-template-columns: 1fr; }
+
+    .azia-pf-card.is-wide { grid-column: span 2; }
+    
     .azia-section-box, .azia-staff-card, .azia-company-card { padding: 40px 16px 24px; }
     .azia-tab-btn { padding: 10px 15px; font-size: 14.5px; }
 
@@ -1448,14 +1466,107 @@
       works = allWorks.filter(function(w) { return getWorkTags(w).indexOf(activeTag) !== -1; });
     }
 
-    var perPage = cat.cols === 2 ? 6 : 12;
-    var totalPages = Math.max(1, Math.ceil(works.length / perPage));
+    // 코드 1칸·2칸(16:9) 혼합 12칸 기준 페이지 분할 및 렌더링 시작
+    var pages = [];
+    if (cat.cols === 2) {
+      for (var pi = 0; pi < works.length; pi += 6) {
+        pages.push({ start: pi, items: works.slice(pi, pi + 6) });
+      }
+    } else {
+      var curItems = [];
+      var curSlots = 0;
+      var curStart = 0;
+      for (var wi = 0; wi < works.length; wi++) {
+        var span = works[wi].wide ? 2 : 1;
+        if (curItems.length > 0 && curSlots + span > 12) {
+          pages.push({ start: curStart, items: curItems });
+          curItems = [];
+          curSlots = 0;
+          curStart = wi;
+        }
+        curItems.push(works[wi]);
+        curSlots += span;
+      }
+      if (curItems.length > 0) {
+        pages.push({ start: curStart, items: curItems });
+      }
+    }
+    if (!pages.length) pages.push({ start: 0, items: [] });
+
+    var totalPages = pages.length;
     currentTotalPages = totalPages;
     if (activePage > totalPages) activePage = totalPages;
     if (activePage < 1) activePage = 1;
 
-    var startIdx = (activePage - 1) * perPage;
-    var pageWorks = works.slice(startIdx, startIdx + perPage);
+    var curPageObj = pages[activePage - 1];
+    var startIdx = curPageObj.start;
+    var pageWorks = curPageObj.items;
+
+    // 좌·우 대형 버튼 및 상단 간편 바 상태 업데이트
+    if (totalPages > 1) {
+      gridStage.className = "azia-grid-stage";
+      topPager.className = "azia-top-pager show";
+      topStatus.textContent = activePage + " / " + totalPages + " 페이지 · 총 " + works.length + "개";
+      sidePrev.disabled = activePage === 1;
+      sideNext.disabled = activePage === totalPages;
+      topPrev.disabled = activePage === 1;
+      topNext.disabled = activePage === totalPages;
+    } else {
+      gridStage.className = "azia-grid-stage single-page";
+      topPager.className = "azia-top-pager";
+    }
+
+    cardGrid.className = "azia-card-grid" + (cat.cols === 2 ? " cols-2" : " cols-4");
+    cardGrid.style.animation = "none";
+    void cardGrid.offsetWidth;
+    cardGrid.style.animation = "";
+    cardGrid.innerHTML = "";
+
+    if (!pageWorks.length) {
+      cardGrid.innerHTML = '<div class="azia-empty-works">아직 이 태그에 등록된 작품이 없어요. 다른 태그나 [전체] 단추를 눌러 구경해 보세요!</div>';
+    }
+
+    pageWorks.forEach(function(work, idx) {
+      var globalIdx = startIdx + idx + 1;
+      var num = globalIdx < 10 ? "0" + globalIdx : "" + globalIdx;
+      var isWideCard = !!(work.wide && cat.cols !== 2);
+      var card = document.createElement("div");
+      card.className = "azia-pf-card" + (isWideCard ? " is-wide" : "");
+      var ytId = work.video ? getYouTubeId(work.video) : "";
+      var thumbUrl = work.thumb
+        || (work.gifs && work.gifs.length && work.gifs[0] ? work.gifs[0] : "")
+        || work.img
+        || (ytId ? "https://img.youtube.com/vi/" + ytId + "/hqdefault.jpg" : "");
+      var isVideo = !!work.video;
+      var hasGifs = !!(work.gifs && work.gifs.length);
+      var workTags = getWorkTags(work);
+      var tagBadgeText = workTags.length ? workTags.slice(0, 2).join(" ") : "";
+
+      // 코드 카드 썸네일 폴더 양방향 자동 탐색 시작
+      var fallbackSrc = "";
+      if (thumbUrl && thumbUrl.indexOf("http") !== 0 && thumbUrl.indexOf("data:") !== 0) {
+        fallbackSrc = (thumbUrl.indexOf("/") === -1)
+          ? ("images/" + cat.id + "/" + thumbUrl)
+          : thumbUrl.split("/").pop();
+      }
+      var thumbContent = thumbUrl
+        ? '<img src="' + thumbUrl + '" alt="' + work.title + '" loading="lazy"' +
+          (fallbackSrc ? ' onerror="if(!this.dataset.tried){this.dataset.tried=\'1\';this.src=\'' + fallbackSrc.replace(/'/g, "\\'") + '\';}"' : '') + '>'
+        : '<span>' + work.title + '<br>(편집기에서 이미지/영상 추가)</span>';
+      // 코드 카드 썸네일 폴더 양방향 자동 탐색 끝
+
+      card.innerHTML =
+        '<div class="azia-pf-thumb' + ((cat.wide || isWideCard) ? ' wide' : '') + '">' + thumbContent +
+        (hasGifs ? '<span class="azia-pf-gif-badge">GIF ×' + work.gifs.length + '</span>' : '') +
+        (work.featured ? '<span class="azia-pf-star-badge">⭐ 대표</span>' : '') +
+        (tagBadgeText && (activeTag === "ALL" || activeTag === "FEATURED") ? '<span class="azia-pf-folder-tag">' + tagBadgeText + '</span>' : '') +
+        (isVideo && !hasGifs ? '<span class="azia-pf-play">▶</span>' : '') +
+        '<span class="azia-pf-zoom">' + (hasGifs ? '🎞️' : (isVideo ? '▶' : '↗')) + '</span></div>' +
+        '<div class="azia-pf-foot"><span class="azia-pf-title" title="' + work.title + '">' + work.title + '</span><span class="azia-pf-num">' + num + '</span></div>';
+      card.onclick = function() { openMediaModal(work, card); };
+      cardGrid.appendChild(card);
+    });
+    // 코드 1칸·2칸(16:9) 혼합 12칸 기준 페이지 분할 및 렌더링 끝
 
     // 좌·우 대형 버튼 및 상단 간편 바 상태 업데이트
     if (totalPages > 1) {
