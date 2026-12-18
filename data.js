@@ -293,7 +293,7 @@ window.AZIA_CONFIG = {
           "name": "미니 오너캐 디자인",
           "desc": "캐릭터가 없으신 분을 위한 제작",
           "cost": "60,000원",
-          "best": false
+          "best": true
         },
         {
           "name": "SD 채널배너 / 대기화면 (16:9)",
@@ -1381,13 +1381,13 @@ window.AZIA_CONFIG = {
           "name": "고화질 구독티콘 / 도네 1장",
           "desc": "380 × 380px 선명한 고화질",
           "cost": "33,000원",
-          "best": false
+          "best": true
         },
         {
           "name": "★ 방송용 고화질 세트 A (4종)",
           "desc": "[인사 · 하트 · 팝콘 · 쓰담] 가성비 추천!",
           "cost": "100,000원",
-          "best": true
+          "best": false
         }
       ],
       "works": [
@@ -1549,7 +1549,7 @@ window.AZIA_CONFIG = {
           "name": "악세사리 변경형 뱃지",
           "desc": "베이스에 소품/악세사리 변화",
           "cost": "18,000원",
-          "best": false
+          "best": true
         },
         {
           "name": "★ 성장형 구독뱃지",
