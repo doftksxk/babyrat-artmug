@@ -588,22 +588,6 @@ window.AZIA_CONFIG = {
       ],
       "works": [
         {
-          "title": "여린히읗_완",
-          "img": "images/gif/여린히읗_완.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "22",
-          "img": "images/gif/22.gif",
-          "video": "",
-          "tags": [
-            "#춤추기"
-          ]
-        },
-        {
           "title": "깐숙애니_02_아기쥐작업소_nill",
           "img": "images/gif/깐숙애니_02_아기쥐작업소_nill.gif",
           "video": "",
@@ -636,178 +620,16 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "셈플__",
-          "img": "레아 치즈 냠냠_2차색상_아기쥐작업소_출처를명시해주세요.gif",
-          "video": "",
-          "tags": []
-        },
-        {
           "title": "얼빡제발",
           "img": "images/gif/얼빡제발.gif",
           "video": "",
           "tags": []
         },
         {
-          "title": "an_아기쥐작업소_핥콘오리지널",
-          "img": "images/gif/an_아기쥐작업소_핥콘오리지널.gif",
+          "title": "셈플__",
+          "img": "레아 치즈 냠냠_2차색상_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
-          "tags": [
-            "#움짤콘"
-          ]
-        },
-        {
-          "title": "an_아기쥐작업소_트월킹패러디_X",
-          "img": "images/gif/an_아기쥐작업소_트월킹패러디_X.gif",
-          "video": "",
-          "tags": [
-            "#움짤콘"
-          ]
-        },
-        {
-          "title": "an_아기쥐작업소_2025_야광봉_유즈",
-          "img": "images/gif/an_아기쥐작업소_2025_야광봉_유즈.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "an_아기쥐작업소_핥콘오리지널_유즈",
-          "img": "images/gif/an_아기쥐작업소_핥콘오리지널_유즈.gif",
-          "video": "",
-          "tags": [
-            "#움짤콘"
-          ]
-        },
-        {
-          "title": "토오끼응원콘",
-          "img": "images/gif/토오끼응원콘.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "조이냥의 응원 Copy-301",
-          "img": "images/gif/조이냥의 응원 Copy-301.GIF",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "밥밥 컬러",
-          "img": "images/gif/밥밥 컬러.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ],
-          "featured": false
-        },
-        {
-          "title": "아기쥐작업소_뽀냥봉_380",
-          "img": "images/gif/아기쥐작업소_뽀냥봉_380.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "까악춤_원본__아기쥐작업소_출처를명시해주세요",
-          "img": "images/gif/까악춤_원본__아기쥐작업소_출처를명시해주세요.gif",
-          "video": "",
-          "tags": [
-            "#춤추기"
-          ]
-        },
-        {
-          "title": "뽀냥봉_아기쥐작업소_출처를명시해주세요_380",
-          "img": "images/gif/뽀냥봉_아기쥐작업소_출처를명시해주세요_380.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "봉봉응원콘2",
-          "img": "images/gif/봉봉응원콘2.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "알플레이_춤추는필구_아기쥐작업소4",
-          "img": "images/gif/알플레이_춤추는필구_아기쥐작업소4.gif",
-          "video": "",
-          "tags": [
-            "#춤추기"
-          ]
-        },
-        {
-          "title": "알플레이_응원_아기쥐작업소_380_무지개",
-          "img": "images/gif/알플레이_응원_아기쥐작업소_380_무지개.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "아기쥐작업소_완다호_메트로늄응원봉_확대",
-          "img": "images/gif/아기쥐작업소_완다호_메트로늄응원봉_확대.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "아기쥐작업소_완다호_메트로늄야광봉_380_서비스",
-          "img": "images/gif/아기쥐작업소_완다호_메트로늄야광봉_380_서비스.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "느앙_응원_아기쥐작업소",
-          "img": "images/gif/느앙_응원_아기쥐작업소.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ],
-          "featured": true
-        },
-        {
-          "title": "라푸쾅_아기쥐작업소_출처를명시해주세요",
-          "img": "images/gif/라푸쾅_아기쥐작업소_출처를명시해주세요.gif",
-          "video": "",
-          "tags": [
-            "#움짤콘"
-          ]
-        },
-        {
-          "title": "라푸봉2_아기쥐작업소_출처를명시해주세요",
-          "img": "images/gif/라푸봉2_아기쥐작업소_출처를명시해주세요.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "나츠키오타게_380_확대2",
-          "img": "images/gif/나츠키오타게_380_확대2.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
-        },
-        {
-          "title": "나츠키오타게3802",
-          "img": "images/gif/나츠키오타게3802.gif",
-          "video": "",
-          "tags": [
-            "#응원봉"
-          ]
+          "tags": []
         },
         {
           "title": "비둘기두마리 흩날리는스피커_후원콘_380",
@@ -823,30 +645,6 @@ window.AZIA_CONFIG = {
           "video": "",
           "tags": [
             "#후원콘"
-          ]
-        },
-        {
-          "title": "수이 빙구리",
-          "img": "images/gif/수이 빙구리.gif",
-          "video": "",
-          "tags": [
-            "#춤추기"
-          ]
-        },
-        {
-          "title": "토꽁냥",
-          "img": "images/gif/토꽁냥.gif",
-          "video": "",
-          "tags": [
-            "#후원콘"
-          ]
-        },
-        {
-          "title": "여린히읗_부웩",
-          "img": "images/gif/여린히읗_부웩.gif",
-          "video": "",
-          "tags": [
-            "#움짤콘"
           ]
         },
         {
@@ -901,6 +699,266 @@ window.AZIA_CONFIG = {
           ]
         },
         {
+          "title": "4 Copy-510 Copy-512",
+          "img": "images/gif/4 Copy-510 Copy-512.GIF",
+          "video": "",
+          "tags": [
+            "#후원콘",
+            "#룰렛"
+          ]
+        },
+        {
+          "title": "유토링_도토리_덮치기_완성",
+          "img": "images/gif/유토링_도토리_덮치기_완성.gif",
+          "video": "",
+          "tags": [
+            "#후원콘"
+          ]
+        },
+        {
+          "title": "유토링_도토리밀치기_완성2 Copy-272",
+          "img": "images/gif/유토링_도토리밀치기_완성2 Copy-272.GIF",
+          "video": "",
+          "tags": [
+            "#후원콘"
+          ]
+        },
+        {
+          "title": "유토링_파닥이2 Copy-282",
+          "img": "images/gif/유토링_파닥이2 Copy-282.GIF",
+          "video": "",
+          "tags": [
+            "#후원콘"
+          ]
+        },
+        {
+          "title": "유토링_파닥이 Copy-283",
+          "img": "images/gif/유토링_파닥이 Copy-283.GIF",
+          "video": "",
+          "tags": [
+            "#후원콘"
+          ]
+        },
+        {
+          "title": "핫삐 클린업및컬러링2",
+          "img": "images/gif/핫삐 클린업및컬러링2.gif",
+          "video": "",
+          "tags": [
+            "#후원콘"
+          ],
+          "featured": true
+        },
+        {
+          "title": "an_아기쥐작업소_2025_야광봉_유즈",
+          "img": "images/gif/an_아기쥐작업소_2025_야광봉_유즈.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "여린히읗_완",
+          "img": "images/gif/여린히읗_완.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "an_아기쥐작업소_핥콘오리지널_유즈",
+          "img": "images/gif/an_아기쥐작업소_핥콘오리지널_유즈.gif",
+          "video": "",
+          "tags": [
+            "#움짤콘"
+          ]
+        },
+        {
+          "title": "토오끼응원콘",
+          "img": "images/gif/토오끼응원콘.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "조이냥의 응원 Copy-301",
+          "img": "images/gif/조이냥의 응원 Copy-301.GIF",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "밥밥 컬러",
+          "img": "images/gif/밥밥 컬러.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ],
+          "featured": false
+        },
+        {
+          "title": "아기쥐작업소_뽀냥봉_380",
+          "img": "images/gif/아기쥐작업소_뽀냥봉_380.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "뽀냥봉_아기쥐작업소_출처를명시해주세요_380",
+          "img": "images/gif/뽀냥봉_아기쥐작업소_출처를명시해주세요_380.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "봉봉응원콘2",
+          "img": "images/gif/봉봉응원콘2.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "알플레이_응원_아기쥐작업소_380_무지개",
+          "img": "images/gif/알플레이_응원_아기쥐작업소_380_무지개.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "아기쥐작업소_완다호_메트로늄응원봉_확대",
+          "img": "images/gif/아기쥐작업소_완다호_메트로늄응원봉_확대.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "아기쥐작업소_완다호_메트로늄야광봉_380_서비스",
+          "img": "images/gif/아기쥐작업소_완다호_메트로늄야광봉_380_서비스.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "느앙_응원_아기쥐작업소",
+          "img": "images/gif/느앙_응원_아기쥐작업소.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ],
+          "featured": true
+        },
+        {
+          "title": "라푸봉2_아기쥐작업소_출처를명시해주세요",
+          "img": "images/gif/라푸봉2_아기쥐작업소_출처를명시해주세요.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "나츠키오타게_380_확대2",
+          "img": "images/gif/나츠키오타게_380_확대2.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "나츠키오타게3802",
+          "img": "images/gif/나츠키오타게3802.gif",
+          "video": "",
+          "tags": [
+            "#응원봉"
+          ]
+        },
+        {
+          "title": "an_아기쥐작업소_트월킹패러디_X",
+          "img": "images/gif/an_아기쥐작업소_트월킹패러디_X.gif",
+          "video": "",
+          "tags": [
+            "#움짤콘"
+          ]
+        },
+        {
+          "title": "an_아기쥐작업소_핥콘오리지널",
+          "img": "images/gif/an_아기쥐작업소_핥콘오리지널.gif",
+          "video": "",
+          "tags": [
+            "#움짤콘"
+          ]
+        },
+        {
+          "title": "22",
+          "img": "images/gif/22.gif",
+          "video": "",
+          "tags": [
+            "#춤추기"
+          ]
+        },
+        {
+          "title": "까악춤_원본__아기쥐작업소_출처를명시해주세요",
+          "img": "images/gif/까악춤_원본__아기쥐작업소_출처를명시해주세요.gif",
+          "video": "",
+          "tags": [
+            "#춤추기"
+          ]
+        },
+        {
+          "title": "알플레이_춤추는필구_아기쥐작업소4",
+          "img": "images/gif/알플레이_춤추는필구_아기쥐작업소4.gif",
+          "video": "",
+          "tags": [
+            "#춤추기"
+          ]
+        },
+        {
+          "title": "수이 빙구리",
+          "img": "images/gif/수이 빙구리.gif",
+          "video": "",
+          "tags": [
+            "#춤추기"
+          ]
+        },
+        {
+          "title": "토끼_원본사이즈_빙글_아기쥐작업소_출처를명시해주세요",
+          "img": "images/gif/토끼_원본사이즈_빙글_아기쥐작업소_출처를명시해주세요.gif",
+          "video": "",
+          "tags": [
+            "#춤추기"
+          ]
+        },
+        {
+          "title": "라푸쾅_아기쥐작업소_출처를명시해주세요",
+          "img": "images/gif/라푸쾅_아기쥐작업소_출처를명시해주세요.gif",
+          "video": "",
+          "tags": [
+            "#움짤콘"
+          ]
+        },
+        {
+          "title": "토꽁냥",
+          "img": "images/gif/토꽁냥.gif",
+          "video": "",
+          "tags": [
+            "#후원콘"
+          ]
+        },
+        {
+          "title": "여린히읗_부웩",
+          "img": "images/gif/여린히읗_부웩.gif",
+          "video": "",
+          "tags": [
+            "#움짤콘"
+          ]
+        },
+        {
           "title": "밤뇽_밤빵핥기",
           "img": "images/gif/밤뇽_밤빵핥기.gif",
           "video": "",
@@ -930,15 +988,6 @@ window.AZIA_CONFIG = {
           "video": "",
           "tags": [
             "#움짤콘"
-          ]
-        },
-        {
-          "title": "4 Copy-510 Copy-512",
-          "img": "images/gif/4 Copy-510 Copy-512.GIF",
-          "video": "",
-          "tags": [
-            "#후원콘",
-            "#룰렛"
           ]
         },
         {
@@ -1062,14 +1111,6 @@ window.AZIA_CONFIG = {
           "video": "",
           "tags": [
             "#후원콘"
-          ]
-        },
-        {
-          "title": "토끼_원본사이즈_빙글_아기쥐작업소_출처를명시해주세요",
-          "img": "images/gif/토끼_원본사이즈_빙글_아기쥐작업소_출처를명시해주세요.gif",
-          "video": "",
-          "tags": [
-            "#춤추기"
           ]
         },
         {
@@ -1208,40 +1249,8 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "유토링_도토리_덮치기_완성",
-          "img": "images/gif/유토링_도토리_덮치기_완성.gif",
-          "video": "",
-          "tags": [
-            "#후원콘"
-          ]
-        },
-        {
-          "title": "유토링_도토리밀치기_완성2 Copy-272",
-          "img": "images/gif/유토링_도토리밀치기_완성2 Copy-272.GIF",
-          "video": "",
-          "tags": [
-            "#후원콘"
-          ]
-        },
-        {
           "title": "유토링_도토리_덮치기_완성 Copy-271 Copy-273",
           "img": "images/gif/유토링_도토리_덮치기_완성 Copy-271 Copy-273.GIF",
-          "video": "",
-          "tags": [
-            "#후원콘"
-          ]
-        },
-        {
-          "title": "유토링_파닥이2 Copy-282",
-          "img": "images/gif/유토링_파닥이2 Copy-282.GIF",
-          "video": "",
-          "tags": [
-            "#후원콘"
-          ]
-        },
-        {
-          "title": "유토링_파닥이 Copy-283",
-          "img": "images/gif/유토링_파닥이 Copy-283.GIF",
           "video": "",
           "tags": [
             "#후원콘"
@@ -1415,15 +1424,6 @@ window.AZIA_CONFIG = {
           "tags": [
             "#춤추기"
           ]
-        },
-        {
-          "title": "핫삐 클린업및컬러링2",
-          "img": "images/gif/핫삐 클린업및컬러링2.gif",
-          "video": "",
-          "tags": [
-            "#후원콘"
-          ],
-          "featured": true
         },
         {
           "title": "나나양 애니",
