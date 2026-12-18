@@ -35,12 +35,13 @@
 
   body {
     font-family: 'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+    font-size: 16px;
     background-color: var(--parchment-bg);
     background-image:
       radial-gradient(ellipse at center, rgba(255, 250, 238, 0.72) 0%, rgba(226, 202, 168, 0.48) 100%),
       repeating-linear-gradient(0deg, rgba(141, 91, 60, 0.025) 0px, rgba(141, 91, 60, 0.025) 1px, transparent 1px, transparent 4px);
     color: var(--ink-deep);
-    line-height: 1.65;
+    line-height: 1.7;
     padding: 0 12px 64px;
   }
 
@@ -69,38 +70,38 @@
   .azia-company-card {
     position: relative; background: var(--parchment-paper);
     border: 2px solid #C8A67D; outline: 1.5px dashed rgba(181, 140, 96, 0.6); outline-offset: -8px;
-    border-radius: 22px; padding: 36px 28px 28px; margin-bottom: 34px; text-align: center;
+    border-radius: 22px; padding: 38px 28px 30px; margin-bottom: 36px; text-align: center;
     box-shadow: 0 10px 26px rgba(74, 46, 27, 0.1), inset 0 0 36px rgba(198, 156, 109, 0.2);
   }
   .azia-company-eyebrow {
     display: inline-block; background: var(--parchment-card); border: 1.5px solid #B58C60;
-    color: var(--ink-main); font-size: 12px; font-weight: 800; letter-spacing: 1.4px;
-    padding: 4px 16px; border-radius: 999px; margin-bottom: 12px;
+    color: var(--ink-main); font-size: 13.5px; font-weight: 800; letter-spacing: 1.2px;
+    padding: 5px 18px; border-radius: 999px; margin-bottom: 14px;
   }
   .azia-company-logo-wrap { margin: 0 auto 12px; display: flex; justify-content: center; align-items: center; }
   .azia-company-logo-wrap img {
-    max-width: 120px; max-height: 120px; width: auto; height: auto; object-fit: contain; display: block;
+    max-width: 126px; max-height: 126px; width: auto; height: auto; object-fit: contain; display: block;
     filter: drop-shadow(0 4px 10px rgba(74, 46, 27, 0.16));
   }
   .azia-company-title {
     font-family: 'Gowun Batang', 'Pretendard', serif;
-    font-size: 36px; font-weight: 700; color: var(--ink-deep); letter-spacing: -0.6px; margin-bottom: 10px;
+    font-size: 40px; font-weight: 700; color: var(--ink-deep); letter-spacing: -0.6px; margin-bottom: 12px;
   }
   .azia-company-desc {
-    font-size: 15px; color: #5C3D28; max-width: 680px; margin: 0 auto 18px;
-    line-height: 1.75; white-space: pre-line;
+    font-size: 16.5px; color: #5C3D28; max-width: 720px; margin: 0 auto 20px;
+    line-height: 1.8; white-space: pre-line;
   }
-  .azia-company-badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+  .azia-company-badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin-bottom: 24px; }
   .azia-cbadge {
-    font-size: 12.5px; font-weight: 800; padding: 5px 13px; border-radius: 8px;
+    font-size: 14px; font-weight: 800; padding: 6px 15px; border-radius: 9px;
     background: var(--parchment-card); border: 1.5px dashed #C69C6D; color: var(--ink-main);
   }
   .azia-cbadge.wax { background: var(--wax-red); border: 1.5px solid #9E3726; color: #FFFBF0; }
   .azia-quick-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
   .azia-qbtn {
-    display: inline-flex; align-items: center; gap: 6px; padding: 11px 22px; border-radius: 10px;
+    display: inline-flex; align-items: center; gap: 6px; padding: 13px 24px; border-radius: 11px;
     background: linear-gradient(135deg, #8F5B3A, #6B4025); color: #FFFBF0;
-    font-size: 14px; font-weight: 800; text-decoration: none; border: 1.5px solid #59341D;
+    font-size: 15.5px; font-weight: 800; text-decoration: none; border: 1.5px solid #59341D;
     transition: transform 0.16s ease, box-shadow 0.16s ease;
     box-shadow: 0 4px 12px rgba(107, 64, 37, 0.25);
   }
@@ -111,68 +112,68 @@
   .azia-staff-card {
     position: relative; background: var(--parchment-paper);
     border: 2px solid var(--parchment-edge); outline: 1.5px dashed rgba(181, 140, 96, 0.55); outline-offset: -8px;
-    border-radius: 22px; padding: 40px 28px 28px; margin-bottom: 44px;
+    border-radius: 22px; padding: 44px 28px 30px; margin-bottom: 46px;
     box-shadow: 0 10px 26px rgba(74, 46, 27, 0.09), inset 0 0 32px rgba(198, 156, 109, 0.16);
   }
   .azia-staff-inner { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; justify-content: center; }
   .azia-avatar-ring {
-    width: 158px; height: 158px; border-radius: 50%; padding: 7px;
+    width: 164px; height: 164px; border-radius: 50%; padding: 7px;
     background: linear-gradient(135deg, #FBF3E2, #D5B082); border: 2px solid #9E7248;
     box-shadow: 0 10px 24px rgba(74, 46, 27, 0.16); position: relative; flex-shrink: 0;
   }
   .azia-avatar-inner {
     width: 100%; height: 100%; border-radius: 50%; background: #F6E9D3; border: 1.5px dashed #B58C60;
     overflow: hidden; display: flex; align-items: center; justify-content: center;
-    color: #8F684A; font-size: 13px; font-weight: 700; text-align: center; padding: 10px;
+    color: #8F684A; font-size: 14px; font-weight: 700; text-align: center; padding: 10px;
   }
   .azia-avatar-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .azia-avatar-badge {
     position: absolute; bottom: 2px; right: -4px;
     background: radial-gradient(circle at 35% 35%, #DF6A55, #B53E2C);
-    color: #FFF9F0; font-size: 11px; font-weight: 800; padding: 5px 11px; border-radius: 999px;
+    color: #FFF9F0; font-size: 12.5px; font-weight: 800; padding: 5px 12px; border-radius: 999px;
     border: 2px solid #FBF4E4; box-shadow: 0 4px 10px rgba(181, 62, 44, 0.4);
   }
   .azia-staff-info { flex: 1 1 360px; }
   .azia-role-pill {
     display: inline-block; background: #EFE0C7; color: var(--ink-main); border: 1px solid #C69C6D;
-    font-size: 12px; font-weight: 800; padding: 3px 12px; border-radius: 999px; margin-bottom: 8px;
+    font-size: 13.5px; font-weight: 800; padding: 4px 14px; border-radius: 999px; margin-bottom: 10px;
   }
-  .azia-name-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-  .azia-name-ko { font-family: 'Gowun Batang', 'Pretendard', serif; font-size: 28px; font-weight: 700; color: var(--ink-deep); }
-  .azia-name-en { font-size: 13px; font-weight: 800; color: #A0744D; letter-spacing: 0.8px; }
-  .azia-bio { font-size: 14.5px; color: #5C3D28; margin-bottom: 12px; line-height: 1.75; white-space: pre-line; }
-  .azia-hash-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .azia-name-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+  .azia-name-ko { font-family: 'Gowun Batang', 'Pretendard', serif; font-size: 31px; font-weight: 700; color: var(--ink-deep); }
+  .azia-name-en { font-size: 15px; font-weight: 800; color: #A0744D; letter-spacing: 0.6px; }
+  .azia-bio { font-size: 16px; color: #5C3D28; margin-bottom: 14px; line-height: 1.8; white-space: pre-line; }
+  .azia-hash-row { display: flex; flex-wrap: wrap; gap: 7px; }
   .azia-hash {
-    font-size: 12.5px; font-weight: 700; color: #6E4327;
-    background: var(--parchment-card); border: 1.5px dashed #C69C6D; padding: 4px 11px; border-radius: 8px;
+    font-size: 14px; font-weight: 700; color: #6E4327;
+    background: var(--parchment-card); border: 1.5px dashed #C69C6D; padding: 5px 13px; border-radius: 8px;
   }
 
   /* 공통 양피지 섹션 */
   .azia-section-box {
     position: relative; background: var(--parchment-paper);
     border: 2px solid var(--parchment-edge); outline: 1.5px dashed rgba(181, 140, 96, 0.55); outline-offset: -8px;
-    border-radius: 22px; padding: 44px 28px 30px; margin-bottom: 44px;
+    border-radius: 22px; padding: 48px 28px 32px; margin-bottom: 46px;
     box-shadow: 0 10px 26px rgba(74, 46, 27, 0.09), inset 0 0 36px rgba(198, 156, 109, 0.18);
   }
   .azia-box-header {
-    position: absolute; top: -20px; left: 50%; transform: translateX(-50%);
+    position: absolute; top: -22px; left: 50%; transform: translateX(-50%);
     display: flex; align-items: center; gap: 10px; white-space: nowrap;
   }
   .azia-box-title {
     font-family: 'Gowun Batang', 'Pretendard', serif; background: var(--parchment-card);
-    border: 2px solid #B58C60; border-radius: 10px; padding: 6px 24px;
-    font-size: 16px; font-weight: 700; color: var(--ink-deep); box-shadow: 0 4px 12px rgba(74, 46, 27, 0.1);
+    border: 2px solid #B58C60; border-radius: 11px; padding: 7px 26px;
+    font-size: 18.5px; font-weight: 700; color: var(--ink-deep); box-shadow: 0 4px 12px rgba(74, 46, 27, 0.1);
   }
   .azia-box-subbadge {
     background: var(--wax-red); color: #FFFBF0; border: 1.5px solid #9E3726; border-radius: 8px;
-    padding: 6px 12px; font-size: 12px; font-weight: 800; box-shadow: 0 3px 8px rgba(181, 62, 44, 0.25);
+    padding: 7px 14px; font-size: 13.5px; font-weight: 800; box-shadow: 0 3px 8px rgba(181, 62, 44, 0.25);
   }
 
   /* 코드 4. 대표 작업 내역 (호버 시 선명화 및 글자 숨김) 시작 */
   .azia-career-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
   .azia-career-card {
-    background: var(--parchment-card); border: 1.5px solid #D9C09C; border-radius: 12px;
-    min-height: 92px; padding: 14px 10px; display: flex; flex-direction: column;
+    background: var(--parchment-card); border: 1.5px solid #D9C09C; border-radius: 13px;
+    min-height: 102px; padding: 16px 12px; display: flex; flex-direction: column;
     align-items: center; justify-content: center; text-align: center;
     position: relative; overflow: hidden; box-shadow: 0 3px 8px rgba(74, 46, 27, 0.05);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -191,11 +192,11 @@
     filter: blur(0); opacity: 1; transform: scale(1);
   }
   .azia-career-name {
-    position: relative; z-index: 1; font-size: 14px; font-weight: 800; color: var(--ink-deep);
+    position: relative; z-index: 1; font-size: 15.5px; font-weight: 800; color: var(--ink-deep);
     transition: opacity 0.22s ease;
   }
   .azia-career-role {
-    position: relative; z-index: 1; font-size: 12px; font-weight: 700; color: var(--ink-main); margin-top: 3px;
+    position: relative; z-index: 1; font-size: 13.5px; font-weight: 700; color: var(--ink-main); margin-top: 4px;
     transition: opacity 0.22s ease;
   }
   .azia-career-card:has(.azia-career-bg):hover .azia-career-name,
@@ -203,167 +204,296 @@
     opacity: 0;
   }
   /* 코드 4. 대표 작업 내역 (호버 시 선명화 및 글자 숨김) 끝 */
-  
+
   /* 5. 달력 · 예약 현황 */
   .azia-schedule-grid { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 18px; }
   .azia-cal-panel, .azia-slot-panel {
     background: var(--parchment-card); border: 1.5px solid #D9C09C; border-radius: 16px;
-    padding: 18px; box-shadow: inset 0 0 18px rgba(198, 156, 109, 0.12);
+    padding: 20px; box-shadow: inset 0 0 18px rgba(198, 156, 109, 0.12);
   }
   .azia-cal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
-  .azia-cal-ym { font-family: 'Gowun Batang', 'Pretendard', serif; font-size: 19px; font-weight: 700; color: var(--ink-main); }
-  .azia-cal-legend { font-size: 12px; font-weight: 700; color: var(--ink-soft); }
+  .azia-cal-ym { font-family: 'Gowun Batang', 'Pretendard', serif; font-size: 21px; font-weight: 700; color: var(--ink-main); }
+  .azia-cal-legend { font-size: 13.5px; font-weight: 700; color: var(--ink-soft); }
   .azia-cal-legend b {
-    display: inline-block; width: 10px; height: 10px; border-radius: 3px;
-    background: var(--wax-red); margin-right: 4px; vertical-align: middle;
+    display: inline-block; width: 11px; height: 11px; border-radius: 3px;
+    background: var(--wax-red); margin-right: 5px; vertical-align: middle;
   }
   .azia-cal-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; text-align: center; }
-  .azia-cal-dow { background: #EFE0C7; color: #5C3D28; font-size: 12px; font-weight: 800; padding: 6px 0; border-radius: 6px; margin-bottom: 4px; }
-  .azia-cal-cell { font-size: 12.5px; font-weight: 700; color: #5C3D28; padding: 8px 0; border-radius: 7px; background: #FBF4E4; border: 1px solid #E8D5B9; }
+  .azia-cal-dow { background: #EFE0C7; color: #5C3D28; font-size: 13.5px; font-weight: 800; padding: 7px 0; border-radius: 6px; margin-bottom: 4px; }
+  .azia-cal-cell { font-size: 14.5px; font-weight: 700; color: #5C3D28; padding: 9px 0; border-radius: 7px; background: #FBF4E4; border: 1px solid #E8D5B9; }
   .azia-cal-cell.empty { background: transparent; border-color: transparent; }
   .azia-cal-cell.rest { background: var(--wax-red); color: #FFFBF0; border-color: #A83E2D; font-weight: 900; }
 
   .azia-heart-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-  .azia-heart-title { font-size: 14px; font-weight: 900; color: var(--ink-deep); }
-  .azia-heart-legend { font-size: 12px; font-weight: 700; color: var(--ink-soft); }
-  .azia-slot-table { width: 100%; border-collapse: separate; border-spacing: 0 6px; font-size: 13px; text-align: center; }
-  .azia-slot-table th { background: #EFE0C7; color: #5C3D28; padding: 7px 4px; font-weight: 800; }
+  .azia-heart-title { font-size: 16px; font-weight: 900; color: var(--ink-deep); }
+  .azia-heart-legend { font-size: 13.5px; font-weight: 700; color: var(--ink-soft); }
+  .azia-slot-table { width: 100%; border-collapse: separate; border-spacing: 0 6px; font-size: 14.5px; text-align: center; }
+  .azia-slot-table th { background: #EFE0C7; color: #5C3D28; padding: 8px 4px; font-weight: 800; }
   .azia-slot-table th:first-child { border-radius: 8px 0 0 8px; }
   .azia-slot-table th:last-child { border-radius: 0 8px 8px 0; }
-  .azia-slot-table td { background: #FBF4E4; padding: 9px 4px; font-weight: 700; color: #5C3D28; border-top: 1px solid #E8D5B9; border-bottom: 1px solid #E8D5B9; }
+  .azia-slot-table td { background: #FBF4E4; padding: 10px 4px; font-weight: 700; color: #5C3D28; border-top: 1px solid #E8D5B9; border-bottom: 1px solid #E8D5B9; }
   .azia-slot-table td:first-child { border-left: 1px solid #E8D5B9; border-radius: 8px 0 0 8px; }
   .azia-slot-table td:last-child { border-right: 1px solid #E8D5B9; border-radius: 0 8px 8px 0; }
-  .azia-heart-closed { color: var(--wax-red); font-size: 16px; }
-  .azia-heart-open { color: #C29E79; font-size: 16px; }
+  .azia-heart-closed { color: var(--wax-red); font-size: 19px; }
+  .azia-heart-open { color: #C29E79; font-size: 19px; }
   .azia-limit-banner {
-    margin-top: 12px; background: #FBECE6; border: 1.5px dashed #D98B7C; border-radius: 12px;
-    padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px;
-    font-size: 12.5px; color: #7A3226;
+    margin-top: 14px; background: #FBECE6; border: 1.5px dashed #D98B7C; border-radius: 12px;
+    padding: 12px 15px; display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    font-size: 14px; font-weight: 600; color: #7A3226;
   }
-  .azia-limit-pill { background: var(--wax-red); color: #FFFBF0; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 800; white-space: nowrap; }
+  .azia-limit-pill { background: var(--wax-red); color: #FFFBF0; padding: 4px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 800; white-space: nowrap; }
 
-  /* 6. 가죽 마도서 포트폴리오 & 가격표 */
+  /* 코드 6. 가죽 마도서 포트폴리오 & 가격표 (탭 유도 · 소분류 폴더 · 대형 넘기기) 시작 */
   .azia-atelier-box {
     background: var(--leather-dark);
     background-image: radial-gradient(circle at top right, #422B1F 0%, #2B1A12 68%);
     color: #FFF8EC; border: 2.5px solid #8A6242; outline: 1.5px dashed rgba(214, 174, 123, 0.45); outline-offset: -9px;
-    border-radius: 26px; padding: 44px 32px 40px; margin-bottom: 44px;
+    border-radius: 26px; padding: 44px 30px 42px; margin-bottom: 46px;
     box-shadow: 0 18px 42px rgba(45, 28, 20, 0.28);
   }
-  .azia-at-eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 1.8px; color: #DFB584; margin-bottom: 6px; }
-  .azia-at-title { font-family: 'Gowun Batang', 'Pretendard', serif; font-size: 30px; font-weight: 700; margin-bottom: 6px; color: #FFF6E5; }
-  .azia-at-sub { font-size: 13.5px; color: #CDB6A0; margin-bottom: 22px; }
-  .azia-tab-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
-  .azia-tab-btn {
-    padding: 9px 17px; border-radius: 999px; border: 1.5px solid var(--leather-line);
-    background: var(--leather-card); color: #E3CEB8; font-size: 13.5px; font-weight: 700; cursor: pointer; transition: all 0.16s ease;
+  .azia-at-eyebrow { font-size: 13px; font-weight: 800; letter-spacing: 1.8px; color: #DFB584; margin-bottom: 6px; }
+  .azia-at-title { font-family: 'Gowun Batang', 'Pretendard', serif; font-size: 33px; font-weight: 700; margin-bottom: 8px; color: #FFF6E5; }
+  .azia-at-sub { font-size: 15.5px; color: #DFC8B0; margin-bottom: 18px; line-height: 1.65; }
+
+  /* 탭 클릭 유도 안내 배너 */
+  .azia-tab-guide {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(247, 200, 146, 0.16); border: 1.5px solid rgba(247, 200, 146, 0.55);
+    color: #FFE4BF; font-size: 14.5px; font-weight: 800;
+    padding: 8px 16px; border-radius: 12px; margin-bottom: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
   }
-  .azia-tab-btn:hover { background: #4E3426; color: #FFFFFF; }
-  .azia-tab-btn.active { background: linear-gradient(135deg, #D9A773, #A36B3F); color: #FFFDF7; border-color: #F2CFA2; box-shadow: 0 5px 14px rgba(217, 167, 115, 0.35); }
-  .azia-price-panel { background: rgba(59, 38, 28, 0.85); border: 1.5px solid var(--leather-line); border-radius: 18px; padding: 18px 20px; margin-bottom: 24px; }
-  .azia-price-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-  .azia-price-top h3 { font-size: 17px; font-weight: 800; color: #FFF5E4; }
-  .azia-cat-badge { font-size: 12px; font-weight: 800; padding: 4px 11px; border-radius: 999px; }
+  .azia-tab-guide-bounce {
+    display: inline-block;
+    animation: aziaTabBounce 1.4s ease-in-out infinite;
+  }
+  @keyframes aziaTabBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(3px); }
+  }
+
+  /* 도톰하고 눈에 띄는 카테고리 탭 버튼 */
+  .azia-tab-bar { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 22px; }
+  .azia-tab-btn {
+    padding: 12px 20px; border-radius: 14px; border: 2px solid #8A6242;
+    background: #3F291E; color: #F2DFC9; font-size: 15.5px; font-weight: 800;
+    cursor: pointer; transition: all 0.16s ease;
+    box-shadow: 0 4px 0 #1E120C, 0 5px 12px rgba(0, 0, 0, 0.25);
+  }
+  .azia-tab-btn:hover {
+    background: #573A2B; color: #FFFFFF; border-color: #DFB584;
+    transform: translateY(-2px);
+  }
+  .azia-tab-btn.active {
+    background: linear-gradient(135deg, #F2C28B, #C2834A);
+    color: #2B180E; border-color: #FFF0D4;
+    box-shadow: 0 4px 0 #6B4025, 0 6px 18px rgba(242, 194, 139, 0.4);
+    transform: translateY(-1px);
+  }
+
+  .azia-price-panel { background: rgba(59, 38, 28, 0.88); border: 1.5px solid var(--leather-line); border-radius: 18px; padding: 20px 22px; margin-bottom: 22px; }
+  .azia-price-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+  .azia-price-top h3 { font-size: 19.5px; font-weight: 800; color: #FFF5E4; }
+  .azia-cat-badge { font-size: 13.5px; font-weight: 800; padding: 5px 13px; border-radius: 999px; }
   .azia-cat-badge.open { background: #3D5E2F; color: #E8F8DE; border: 1px solid #6E9E58; }
   .azia-cat-badge.limit { background: #7D3329; color: #FFE3DF; border: 1px solid #C8523E; }
   .azia-price-note {
-    font-size: 13px; color: #F0D9C0; background: rgba(217, 167, 115, 0.14);
-    border-left: 3px solid #D9A773; padding: 9px 13px; border-radius: 8px; margin-bottom: 14px; white-space: pre-line;
+    font-size: 15px; color: #F4DEC6; background: rgba(217, 167, 115, 0.14);
+    border-left: 3.5px solid #D9A773; padding: 11px 15px; border-radius: 8px; margin-bottom: 16px; white-space: pre-line; line-height: 1.7;
   }
-  .azia-price-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .azia-price-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; }
   .azia-price-item {
-    background: rgba(255, 248, 236, 0.05); border: 1px solid rgba(223, 181, 132, 0.18);
-    border-radius: 12px; padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    background: rgba(255, 248, 236, 0.06); border: 1px solid rgba(223, 181, 132, 0.22);
+    border-radius: 12px; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px;
   }
-  .azia-price-item.best { border-color: #DFB584; background: rgba(223, 181, 132, 0.15); }
-  .azia-pi-name { font-size: 13.5px; font-weight: 800; color: #FFF8EC; }
-  .azia-pi-desc { font-size: 12px; color: #C9B19B; margin-top: 2px; }
-  .azia-pi-val { font-size: 14.5px; font-weight: 900; color: #F7C892; white-space: nowrap; }
- /* 코드 아담한 카드 그리드(크기 고정) 및 책장 넘기기 스타일 시작 */
- .azia-card-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; animation: aziaPageFade 0.22s ease; }
- .azia-card-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
- .azia-card-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
- @keyframes aziaPageFade {
-  from { opacity: 0.35; transform: translateY(4px); }
-  to { opacity: 1; transform: translateY(0); }
- }
- .azia-pf-card {
-  min-width: 0; overflow: hidden;
-  background: #FBF4E4; border: 2px solid #C69C6D; border-radius: 14px; padding: 8px 8px 10px;
-  color: var(--ink-deep); cursor: pointer; transition: transform 0.18s ease, box-shadow 0.18s ease;
-  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.26);
- }
- .azia-pf-card:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(0, 0, 0, 0.4); }
- .azia-pf-thumb {
-  width: 100%; aspect-ratio: 1 / 1; border-radius: 9px; background: #EFE2CC; border: 1px solid #DCC2A0;
-  overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center;
-  color: #8F684A; font-size: 12px; font-weight: 700; text-align: center; padding: 8px;
- }
- .azia-pf-thumb.wide { aspect-ratio: 16 / 9; }
- .azia-pf-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: left top; display: block; }
- .azia-pf-play {
-  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
-  width: 46px; height: 46px; border-radius: 50%; background: rgba(59, 36, 22, 0.78);
-  border: 2px solid #FBF4E4; color: #FFFBF0; display: flex; align-items: center; justify-content: center;
-  font-size: 18px; padding-left: 3px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35); pointer-events: none;
- }
- .azia-pf-zoom {
-  position: absolute; right: 6px; bottom: 6px; width: 25px; height: 25px; border-radius: 7px;
-  background: rgba(251, 244, 228, 0.94); border: 1px solid #C69C6D; color: #3B2416;
-  display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 900;
- }
- .azia-pf-foot { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 7px; padding: 0 3px; min-width: 0; }
- .azia-pf-title {
-  flex: 1; min-width: 0;
-  font-size: 12px; font-weight: 800; color: var(--ink-deep);
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
- }
- .azia-pf-num { font-size: 11px; font-weight: 800; color: #A0744D; flex-shrink: 0; }
+  .azia-price-item.best { border-color: #DFB584; background: rgba(223, 181, 132, 0.18); }
+  .azia-pi-name { font-size: 15.5px; font-weight: 800; color: #FFF8EC; }
+  .azia-pi-desc { font-size: 13.5px; color: #D4BFA9; margin-top: 3px; }
+  .azia-pi-val { font-size: 16.5px; font-weight: 900; color: #F7C892; white-space: nowrap; }
 
+  /* 코드 소분류(폴더) 필터 바 스타일 시작 */
+  .azia-folder-bar {
+    display: none;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+    padding: 12px 15px;
+    background: rgba(255, 248, 236, 0.07);
+    border: 1.5px dashed rgba(223, 181, 132, 0.45);
+    border-radius: 14px;
+  }
+  .azia-folder-bar.show { display: flex; }
+  .azia-folder-label {
+    font-size: 14px; font-weight: 800; color: #F7C892; margin-right: 4px;
+  }
+  .azia-folder-btn {
+    padding: 8px 15px; border-radius: 999px;
+    border: 1.5px solid #8A6242; background: #2D1C14; color: #EAD6C0;
+    font-size: 14px; font-weight: 800; cursor: pointer; transition: all 0.15s ease;
+  }
+  .azia-folder-btn:hover { background: #4E3426; color: #FFFFFF; border-color: #DFB584; }
+  .azia-folder-btn.active {
+    background: #FBF4E4; color: #3B2416; border-color: #F7C892;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  }
+  /* 코드 소분류(폴더) 필터 바 스타일 끝 */
 
- .azia-more-wrap { text-align: center; margin-top: 22px; }
- .azia-pager {
-  display: inline-flex; align-items: center; justify-content: center;
-  flex-wrap: wrap; gap: 6px; padding: 8px 12px; border-radius: 999px;
-  background: rgba(59, 38, 28, 0.88); border: 1.5px solid #6B4B37;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
- }
- .azia-page-btn {
-  min-width: 34px; height: 34px; padding: 0 10px; border-radius: 999px;
-  border: 1.5px solid #6B4B37; background: #2D1C14; color: #E3CEB8;
-  font-size: 13px; font-weight: 800; cursor: pointer; transition: all 0.15s ease;
-  display: inline-flex; align-items: center; justify-content: center;
- }
- .azia-page-btn:hover:not(:disabled) { background: #4E3426; color: #FFF8EC; border-color: #DFB584; }
- .azia-page-btn.active {
-  background: linear-gradient(135deg, #D9A773, #A36B3F);
-  color: #FFFDF7; border-color: #F2CFA2;
-  box-shadow: 0 3px 10px rgba(217, 167, 115, 0.35);
- }
- .azia-page-btn.nav { padding: 0 14px; color: #F7C892; }
- .azia-page-btn:disabled { opacity: 0.35; cursor: default; }
- .azia-page-dots { color: #A88B72; font-size: 13px; font-weight: 800; padding: 0 3px; }
- .azia-page-info { margin-top: 8px; font-size: 12px; color: #CDB6A0; font-weight: 700; }
- /* 코드 아담한 카드 그리드 및 책장 넘기기(페이지네이션) 스타일 끝 */
+  /* 코드 좌·우 대형 페이지 넘기기 스테이지 및 카드 그리드 스타일 시작 */
+  .azia-top-pager {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .azia-top-pager.show { display: flex; }
+  .azia-top-page-status {
+    font-size: 14.5px; font-weight: 800; color: #F7C892;
+    background: rgba(59, 38, 28, 0.9); border: 1.5px solid #6B4B37;
+    padding: 7px 16px; border-radius: 999px;
+  }
 
+  .azia-grid-stage {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr) 52px;
+    gap: 12px;
+    align-items: stretch;
+  }
+  .azia-grid-stage.single-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .azia-grid-stage.single-page .azia-side-nav {
+    display: none;
+  }
 
+  .azia-side-nav {
+    width: 52px;
+    min-height: 180px;
+    border-radius: 16px;
+    border: 2px solid #9A714E;
+    background: linear-gradient(180deg, #4A3022, #322016);
+    color: #FFE4BF;
+    font-size: 26px;
+    font-weight: 900;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    transition: all 0.16s ease;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    user-select: none;
+  }
+  .azia-side-nav span {
+    font-size: 12px;
+    font-weight: 800;
+    color: #DFB584;
+  }
+  .azia-side-nav:hover:not(:disabled) {
+    background: linear-gradient(180deg, #D9A773, #A36B3F);
+    color: #2B180E;
+    border-color: #FFF0D4;
+    transform: scale(1.03);
+  }
+  .azia-side-nav:hover:not(:disabled) span { color: #2B180E; }
+  .azia-side-nav:disabled {
+    opacity: 0.25;
+    cursor: default;
+  }
+
+  .azia-card-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; animation: aziaPageFade 0.22s ease; min-width: 0; }
+  .azia-card-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .azia-card-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  @keyframes aziaPageFade {
+    from { opacity: 0.35; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .azia-pf-card {
+    min-width: 0; overflow: hidden;
+    background: #FBF4E4; border: 2px solid #C69C6D; border-radius: 14px; padding: 8px 8px 11px;
+    color: var(--ink-deep); cursor: pointer; transition: transform 0.18s ease, box-shadow 0.18s ease;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.26);
+  }
+  .azia-pf-card:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(0, 0, 0, 0.4); }
+  .azia-pf-thumb {
+    width: 100%; aspect-ratio: 1 / 1; border-radius: 9px; background: #EFE2CC; border: 1px solid #DCC2A0;
+    overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center;
+    color: #8F684A; font-size: 13px; font-weight: 700; text-align: center; padding: 8px;
+  }
+  .azia-pf-thumb.wide { aspect-ratio: 16 / 9; }
+  .azia-pf-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: left top; display: block; }
+  .azia-pf-play {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    width: 48px; height: 48px; border-radius: 50%; background: rgba(59, 36, 22, 0.78);
+    border: 2px solid #FBF4E4; color: #FFFBF0; display: flex; align-items: center; justify-content: center;
+    font-size: 19px; padding-left: 3px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35); pointer-events: none;
+  }
+  .azia-pf-zoom {
+    position: absolute; right: 6px; bottom: 6px; width: 28px; height: 28px; border-radius: 8px;
+    background: rgba(251, 244, 228, 0.94); border: 1px solid #C69C6D; color: #3B2416;
+    display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900;
+  }
+  .azia-pf-folder-tag {
+    position: absolute; left: 6px; bottom: 6px;
+    background: rgba(45, 28, 20, 0.86); color: #F7C892;
+    border: 1px solid #C69C6D; border-radius: 6px;
+    padding: 2px 7px; font-size: 11px; font-weight: 800; pointer-events: none;
+  }
+  .azia-pf-foot { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 8px; padding: 0 3px; min-width: 0; }
+  .azia-pf-title {
+    flex: 1; min-width: 0;
+    font-size: 13.5px; font-weight: 800; color: var(--ink-deep);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .azia-pf-num { font-size: 12px; font-weight: 800; color: #A0744D; flex-shrink: 0; }
+
+  .azia-more-wrap { text-align: center; margin-top: 24px; }
+  .azia-pager {
+    display: inline-flex; align-items: center; justify-content: center;
+    flex-wrap: wrap; gap: 8px; padding: 10px 16px; border-radius: 18px;
+    background: rgba(59, 38, 28, 0.92); border: 2px solid #8A6242;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  }
+  .azia-page-btn {
+    min-width: 42px; height: 42px; padding: 0 12px; border-radius: 12px;
+    border: 1.5px solid #8A6242; background: #2D1C14; color: #F2DFC9;
+    font-size: 15px; font-weight: 800; cursor: pointer; transition: all 0.15s ease;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .azia-page-btn:hover:not(:disabled) { background: #573A2B; color: #FFF8EC; border-color: #F2C28B; }
+  .azia-page-btn.active {
+    background: linear-gradient(135deg, #F2C28B, #C2834A);
+    color: #2B180E; border-color: #FFF0D4;
+    box-shadow: 0 3px 10px rgba(242, 194, 139, 0.4);
+  }
+  .azia-page-btn.nav {
+    padding: 0 20px; font-size: 15.5px; color: #FFE4BF;
+    background: #4A3022; border-color: #B58C60;
+  }
+  .azia-page-btn:disabled { opacity: 0.32; cursor: default; }
+  .azia-page-dots { color: #C9A98A; font-size: 15px; font-weight: 800; padding: 0 4px; }
+  .azia-page-info { margin-top: 10px; font-size: 14px; color: #DFC8B0; font-weight: 700; }
+  /* 코드 좌·우 대형 페이지 넘기기 스테이지 및 카드 그리드 스타일 끝 */
+  /* 코드 6. 가죽 마도서 포트폴리오 & 가격표 (탭 유도 · 소분류 폴더 · 대형 넘기기) 끝 */
 
   /* 7. 진행 방식 · 공지사항 · 신청 양식 */
-  .azia-stack-list { display: flex; flex-direction: column; gap: 10px; }
-  .azia-stack-card { background: var(--parchment-card); border: 1.5px solid #D9C09C; border-radius: 12px; padding: 15px 18px; font-size: 14px; color: #5C3D28; white-space: pre-line; }
-  .azia-stack-card h4 { font-size: 15px; font-weight: 900; color: var(--ink-main); margin-bottom: 5px; }
-  .azia-sub-callout { margin-top: 8px; background: #F4E8D3; border: 1px dashed #C69C6D; border-radius: 8px; padding: 8px 12px; font-size: 12.5px; color: #6E4327; }
-  .azia-notice-item { background: var(--parchment-card); border: 1.5px solid #D9C09C; border-radius: 10px; padding: 12px 16px; font-size: 13.5px; color: #5C3D28; font-weight: 600; }
+  .azia-stack-list { display: flex; flex-direction: column; gap: 12px; }
+  .azia-stack-card { background: var(--parchment-card); border: 1.5px solid #D9C09C; border-radius: 13px; padding: 18px 20px; font-size: 15.5px; color: #4A2E1B; white-space: pre-line; line-height: 1.78; }
+  .azia-stack-card h4 { font-size: 17.5px; font-weight: 900; color: var(--ink-main); margin-bottom: 6px; }
+  .azia-sub-callout { margin-top: 10px; background: #F4E8D3; border: 1.5px dashed #C69C6D; border-radius: 9px; padding: 10px 14px; font-size: 14px; font-weight: 700; color: #6E4327; }
+  .azia-notice-item { background: var(--parchment-card); border: 1.5px solid #D9C09C; border-radius: 11px; padding: 14px 18px; font-size: 15.5px; color: #4A2E1B; font-weight: 600; line-height: 1.7; }
   .azia-notice-item::before { content: "✦ "; color: var(--wax-red); font-weight: 900; }
   .azia-form-box {
     background: var(--parchment-card); border: 1.5px dashed #B58C60; border-radius: 14px;
-    padding: 18px; font-size: 13.5px; white-space: pre-line; color: #4A2E1B; margin-bottom: 14px;
+    padding: 20px; font-size: 15.5px; line-height: 1.85; white-space: pre-line; color: #3B2416; margin-bottom: 16px;
     box-shadow: inset 0 0 18px rgba(198, 156, 109, 0.12);
   }
   .azia-copy-btn {
-    padding: 12px 26px; border-radius: 10px; border: 1.5px solid #59341D;
+    padding: 14px 30px; border-radius: 12px; border: 1.5px solid #59341D;
     background: linear-gradient(135deg, #8F5B3A, #6B4025); color: #FFFBF0;
-    font-size: 14px; font-weight: 800; cursor: pointer; box-shadow: 0 4px 12px rgba(107, 64, 37, 0.25);
+    font-size: 16px; font-weight: 800; cursor: pointer; box-shadow: 0 4px 12px rgba(107, 64, 37, 0.25);
   }
   .azia-copy-btn:hover { background: #5C341C; }
 
@@ -386,18 +516,19 @@
   }
   .azia-modal-video-wrap { display: none; width: 100%; aspect-ratio: 16 / 9; background: #1A110C; border-radius: 12px; overflow: hidden; }
   .azia-modal-video-wrap iframe, .azia-modal-video-wrap video { width: 100%; height: 100%; border: none; display: block; }
-  .azia-modal-title { margin-top: 10px; font-size: 15px; font-weight: 800; color: #3B2416; }
+  .azia-modal-title { margin-top: 12px; font-size: 17px; font-weight: 800; color: #3B2416; }
   .azia-modal-close {
-    position: absolute; top: -14px; right: -14px; width: 36px; height: 36px; border-radius: 50%;
-    border: 2px solid #FBF4E4; background: var(--wax-red); color: #FFFFFF; font-size: 18px; font-weight: 900; cursor: pointer;
+    position: absolute; top: -14px; right: -14px; width: 38px; height: 38px; border-radius: 50%;
+    border: 2px solid #FBF4E4; background: var(--wax-red); color: #FFFFFF; font-size: 20px; font-weight: 900; cursor: pointer;
   }
   /* 코드 팝업 라이트박스 (현재 클릭 위치 표시) 끝 */
+
   /* 코드 GIF 묶음 뱃지 및 팝업 격자 스타일 시작 */
   .azia-pf-gif-badge {
     position: absolute; top: 8px; left: 8px;
     background: rgba(59, 36, 22, 0.86); color: #FFFBF0;
     border: 1.5px solid #DFB584; border-radius: 999px;
-    padding: 3px 9px; font-size: 11px; font-weight: 800;
+    padding: 3px 10px; font-size: 12px; font-weight: 800;
     letter-spacing: 0.4px; pointer-events: none;
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.28);
   }
@@ -429,25 +560,27 @@
     border-radius: 6px;
   }
   /* 코드 GIF 묶음 뱃지 및 팝업 격자 스타일 끝 */
-  .azia-modal-title { margin-top: 10px; font-size: 15px; font-weight: 800; color: #3B2416; }
-  .azia-modal-close {
-    position: absolute; top: -14px; right: -14px; width: 36px; height: 36px; border-radius: 50%;
-    border: 2px solid #FBF4E4; background: var(--wax-red); color: #FFFFFF; font-size: 18px; font-weight: 900; cursor: pointer;
-  }
 
   @media (max-width: 780px) {
+    body { font-size: 15px; }
     .azia-awning-scallops { grid-template-columns: repeat(8, 1fr); }
     .azia-scallop:nth-child(n+9) { display: none; }
-    .azia-company-title { font-size: 28px; }
+    .azia-company-title { font-size: 31px; }
+    .azia-at-title { font-size: 27px; }
     .azia-staff-info { text-align: center; }
     .azia-name-row, .azia-hash-row { justify-content: center; }
     .azia-career-grid { grid-template-columns: repeat(2, 1fr); }
     .azia-schedule-grid { grid-template-columns: 1fr; }
-    .azia-atelier-box { padding: 32px 16px; }
+    .azia-atelier-box { padding: 32px 14px; }
     .azia-price-grid { grid-template-columns: 1fr; }
-    .azia-card-grid, .azia-card-grid.cols-4 { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .azia-grid-stage { grid-template-columns: minmax(0, 1fr); }
+    .azia-side-nav { display: none !important; }
+    .azia-card-grid, .azia-card-grid.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .azia-card-grid.cols-2 { grid-template-columns: 1fr; }
-    .azia-section-box, .azia-staff-card, .azia-company-card { padding: 36px 16px 22px; }
+    .azia-section-box, .azia-staff-card, .azia-company-card { padding: 40px 16px 24px; }
+    .azia-tab-btn { padding: 10px 15px; font-size: 14.5px; }
+    .azia-page-btn { min-width: 38px; height: 40px; font-size: 14.5px; }
+    .azia-page-btn.nav { padding: 0 15px; font-size: 14.5px; }
   }
 </style>
 <!-- 코드 전체 스타일(CSS) 끝 -->
@@ -550,12 +683,35 @@
     <div class="azia-at-eyebrow">✦ 02 · ALCHEMY PORTFOLIO &amp; PRICE</div>
     <h2 class="azia-at-title" id="azia-at-title">연금술 도감 &amp; 가격표 ⚗️</h2>
     <p class="azia-at-sub" id="azia-at-sub">원하시는 카테고리 탭을 누르시면 가격표와 포트폴리오 카드가 전환됩니다. 카드를 누르면 크게 볼 수 있어요!</p>
+
+    <div class="azia-tab-guide">
+      <span class="azia-tab-guide-bounce">👇</span>
+      <span>원하시는 작업 탭을 눌러 가격표와 샘플을 확인해 보세요!</span>
+    </div>
     <div class="azia-tab-bar" id="azia-tab-bar"></div>
     <div class="azia-price-panel" id="azia-price-panel"></div>
-    <div class="azia-card-grid" id="azia-card-grid"></div>
-    <div class="azia-more-wrap" id="azia-more-wrap" style="display:none;">
-      <button type="button" class="azia-more-btn" id="azia-more-btn">+ 작품 더보기</button>
+
+    <!-- 코드 소분류(폴더) 필터 바 HTML 시작 -->
+    <div class="azia-folder-bar" id="azia-folder-bar"></div>
+    <!-- 코드 소분류(폴더) 필터 바 HTML 끝 -->
+
+    <!-- 코드 상단 간편 페이지 이동 바 시작 -->
+    <div class="azia-top-pager" id="azia-top-pager">
+      <button type="button" class="azia-page-btn nav" id="azia-top-prev">◀ 이전</button>
+      <span class="azia-top-page-status" id="azia-top-status">1 / 1 페이지</span>
+      <button type="button" class="azia-page-btn nav" id="azia-top-next">다음 ▶</button>
     </div>
+    <!-- 코드 상단 간편 페이지 이동 바 끝 -->
+
+    <!-- 코드 좌·우 대형 넘기기 스테이지 시작 -->
+    <div class="azia-grid-stage" id="azia-grid-stage">
+      <button type="button" class="azia-side-nav" id="azia-side-prev" aria-label="이전 페이지">◀<span>이전</span></button>
+      <div class="azia-card-grid" id="azia-card-grid"></div>
+      <button type="button" class="azia-side-nav" id="azia-side-next" aria-label="다음 페이지">▶<span>다음</span></button>
+    </div>
+    <!-- 코드 좌·우 대형 넘기기 스테이지 끝 -->
+
+    <div class="azia-more-wrap" id="azia-more-wrap" style="display:none;"></div>
   </div>
   <!-- 코드 6. 가죽 마도서 포트폴리오 & 가격표 끝 -->
 
@@ -591,11 +747,11 @@
     <button type="button" class="azia-modal-close" id="azia-modal-close">×</button>
     <img id="azia-modal-img" src="" alt="포트폴리오 확대">
     <div class="azia-modal-video-wrap" id="azia-modal-video-wrap"></div>
-    
+
     <!-- 코드 팝업 GIF 묶음 재생 영역 시작 -->
     <div class="azia-modal-gif-grid" id="azia-modal-gif-grid"></div>
     <!-- 코드 팝업 GIF 묶음 재생 영역 끝 -->
-    
+
     <div class="azia-modal-title" id="azia-modal-title"></div>
   </div>
 </div>
@@ -752,244 +908,356 @@
   document.getElementById("azia-at-title").textContent = cfg.atelierTitle;
   document.getElementById("azia-at-sub").textContent = cfg.atelierSub;
   var cats = cfg.categories || [];
-  
- // 코드 연금술 도감 책장 넘기기(페이지네이션) 및 GIF 묶음 팝업 재생 시작
- var activeCatId = cats.length ? cats[0].id : "";
- var activePage = 1;
- var tabBar = document.getElementById("azia-tab-bar");
- var pricePanel = document.getElementById("azia-price-panel");
- var cardGrid = document.getElementById("azia-card-grid");
- var moreWrap = document.getElementById("azia-more-wrap");
 
- var modal = document.getElementById("azia-modal");
- var modalImg = document.getElementById("azia-modal-img");
- var modalVideoWrap = document.getElementById("azia-modal-video-wrap");
- var modalGifGrid = document.getElementById("azia-modal-gif-grid");
- var modalTitle = document.getElementById("azia-modal-title");
+  // 코드 연금술 도감 책장 넘기기(좌·우 버튼 · 소분류 폴더 · 스와이프) 및 GIF 묶음 팝업 재생 시작
+  var activeCatId = cats.length ? cats[0].id : "";
+  var activeFolder = "ALL";
+  var activePage = 1;
+  var currentTotalPages = 1;
 
- // 코드 클릭한 작품 위치에 팝업 표시 시작
- function openMediaModal(work, triggerEl) {
-  var modalCard = modal.querySelector(".azia-modal-card");
-  if (modalCard) {
-   if (triggerEl && triggerEl.getBoundingClientRect) {
-    var rect = triggerEl.getBoundingClientRect();
-    var vh = window.innerHeight || document.documentElement.clientHeight || 800;
-    var topPos = Math.round(rect.top - 90);
-    if (topPos > vh - 580) topPos = vh - 580;
-    if (topPos < 20) topPos = 20;
-    modalCard.style.marginTop = topPos + "px";
-   } else {
-    modalCard.style.marginTop = "40px";
-   }
-  }
+  var tabBar = document.getElementById("azia-tab-bar");
+  var pricePanel = document.getElementById("azia-price-panel");
+  var folderBar = document.getElementById("azia-folder-bar");
+  var topPager = document.getElementById("azia-top-pager");
+  var topPrev = document.getElementById("azia-top-prev");
+  var topNext = document.getElementById("azia-top-next");
+  var topStatus = document.getElementById("azia-top-status");
+  var gridStage = document.getElementById("azia-grid-stage");
+  var sidePrev = document.getElementById("azia-side-prev");
+  var sideNext = document.getElementById("azia-side-next");
+  var cardGrid = document.getElementById("azia-card-grid");
+  var moreWrap = document.getElementById("azia-more-wrap");
 
-  modalTitle.textContent = work.title || "";
-  modalImg.style.display = "none"; modalImg.src = "";
-  modalVideoWrap.style.display = "none"; modalVideoWrap.innerHTML = "";
-  modalGifGrid.style.display = "none"; modalGifGrid.innerHTML = "";
+  var modal = document.getElementById("azia-modal");
+  var modalImg = document.getElementById("azia-modal-img");
+  var modalVideoWrap = document.getElementById("azia-modal-video-wrap");
+  var modalGifGrid = document.getElementById("azia-modal-gif-grid");
+  var modalTitle = document.getElementById("azia-modal-title");
 
-  if (work.gifs && work.gifs.length) {
-   modalGifGrid.className = "azia-modal-gif-grid" + (work.gifs.length <= 4 ? " cols-2" : "");
-   modalGifGrid.innerHTML = work.gifs.map(function(gSrc) {
-    return '<div class="azia-modal-gif-item"><img src="' + gSrc + '" alt="GIF 샘플"></div>';
-   }).join("");
-   modalGifGrid.style.display = "grid";
-   modal.classList.add("open");
-  } else if (work.video) {
-   modalVideoWrap.style.display = "block";
-   var ytId = getYouTubeId(work.video);
-   modalVideoWrap.innerHTML = ytId
-    ? '<iframe src="https://www.youtube.com/embed/' + ytId + '?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'
-    : '<video src="' + work.video + '" controls autoplay playsinline></video>';
-   modal.classList.add("open");
-
-   // 코드 팝업 이미지 폴더 양방향 자동 탐색 시작
-   } else if (work.img) {
-    modalImg.style.display = "block";
-    modalImg.dataset.tried = "";
-    modalImg.onerror = function() {
-     if (this.dataset.tried || !work.img || work.img.indexOf("http") === 0 || work.img.indexOf("data:") === 0) return;
-     this.dataset.tried = "1";
-     if (work.img.indexOf("/") === -1) {
-      this.src = "images/" + activeCatId + "/" + work.img;
-     } else {
-      this.src = work.img.split("/").pop();
-     }
-    };
-    modalImg.src = work.img;
-    modal.classList.add("open");
-   }
-   // 코드 팝업 이미지 폴더 양방향 자동 탐색 끝
-    
- }
- // 코드 클릭한 작품 위치에 팝업 표시 끝
-
- function closeMediaModal() {
-  modal.classList.remove("open");
-  modalVideoWrap.innerHTML = "";
-  modalGifGrid.innerHTML = "";
-  modalImg.src = "";
- }
- document.getElementById("azia-modal-close").onclick = closeMediaModal;
- modal.onclick = function(e) { if (e.target === modal) closeMediaModal(); };
-
- function renderTabs() {
-  tabBar.innerHTML = "";
-  cats.forEach(function(cat) {
-   var btn = document.createElement("button");
-   btn.type = "button";
-   btn.className = "azia-tab-btn" + (cat.id === activeCatId ? " active" : "");
-   btn.textContent = cat.tab;
-   btn.onclick = function() {
-    activeCatId = cat.id;
-    activePage = 1;
-    renderTabs();
-    renderCategory();
-   };
-   tabBar.appendChild(btn);
-  });
- }
-
- function buildPageNumbers(current, total) {
-  var list = [];
-  if (total <= 7) {
-   for (var i = 1; i <= total; i++) list.push(i);
-   return list;
-  }
-  list.push(1);
-  if (current > 3) list.push("...");
-  var start = Math.max(2, current - 1);
-  var end = Math.min(total - 1, current + 1);
-  for (var j = start; j <= end; j++) list.push(j);
-  if (current < total - 2) list.push("...");
-  list.push(total);
-  return list;
- }
-
- function renderCategory() {
-  var cat = cats.filter(function(c) { return c.id === activeCatId; })[0];
-  if (!cat) return;
-
-  var pricesHtml = (cat.prices || []).map(function(p) {
-   return '<div class="azia-price-item' + (p.best ? ' best' : '') + '">' +
-    '<div><div class="azia-pi-name">' + p.name + '</div><div class="azia-pi-desc">' + p.desc + '</div></div>' +
-    '<div class="azia-pi-val">' + p.cost + '</div></div>';
-  }).join("");
-  pricePanel.innerHTML =
-   '<div class="azia-price-top"><h3>' + cat.title + '</h3><span class="azia-cat-badge ' + cat.badgeType + '">' + cat.badgeText + '</span></div>' +
-   '<div class="azia-price-note">' + cat.note + '</div>' +
-   '<div class="azia-price-grid">' + pricesHtml + '</div>';
-
-  var works = cat.works || [];
-  var perPage = cat.cols === 2 ? 6 : 12;
-  var totalPages = Math.max(1, Math.ceil(works.length / perPage));
-  if (activePage > totalPages) activePage = totalPages;
-  if (activePage < 1) activePage = 1;
-
-  var startIdx = (activePage - 1) * perPage;
-  var pageWorks = works.slice(startIdx, startIdx + perPage);
-
-  cardGrid.className = "azia-card-grid" + (cat.cols === 2 ? " cols-2" : " cols-4");
-  cardGrid.style.animation = "none";
-  void cardGrid.offsetWidth;
-  cardGrid.style.animation = "";
-  cardGrid.innerHTML = "";
-
-  pageWorks.forEach(function(work, idx) {
-   var globalIdx = startIdx + idx + 1;
-   var num = globalIdx < 10 ? "0" + globalIdx : "" + globalIdx;
-   var card = document.createElement("div");
-   card.className = "azia-pf-card";
-   var ytId = work.video ? getYouTubeId(work.video) : "";
-   var thumbUrl = work.thumb
-    || (work.gifs && work.gifs.length && work.gifs[0] ? work.gifs[0] : "")
-    || work.img
-    || (ytId ? "https://img.youtube.com/vi/" + ytId + "/hqdefault.jpg" : "");
-   var isVideo = !!work.video;
-   var hasGifs = !!(work.gifs && work.gifs.length);
-
-   // 코드 카드 썸네일 폴더 양방향 자동 탐색 시작
-   var fallbackSrc = "";
-   if (thumbUrl && thumbUrl.indexOf("http") !== 0 && thumbUrl.indexOf("data:") !== 0) {
-    fallbackSrc = (thumbUrl.indexOf("/") === -1)
-     ? ("images/" + cat.id + "/" + thumbUrl)
-     : thumbUrl.split("/").pop();
-   }
-   var thumbContent = thumbUrl
-    ? '<img src="' + thumbUrl + '" alt="' + work.title + '" loading="lazy"' +
-      (fallbackSrc ? ' onerror="if(!this.dataset.tried){this.dataset.tried=\'1\';this.src=\'' + fallbackSrc.replace(/'/g, "\\'") + '\';}"' : '') + '>'
-    : '<span>' + work.title + '<br>(편집기에서 이미지/영상 추가)</span>';
-   // 코드 카드 썸네일 폴더 양방향 자동 탐색 끝
-    
-   card.innerHTML =
-    '<div class="azia-pf-thumb' + (cat.wide ? ' wide' : '') + '">' + thumbContent +
-    (hasGifs ? '<span class="azia-pf-gif-badge">GIF ×' + work.gifs.length + '</span>' : '') +
-    (isVideo && !hasGifs ? '<span class="azia-pf-play">▶</span>' : '') +
-    '<span class="azia-pf-zoom">' + (hasGifs ? '🎞️' : (isVideo ? '▶' : '↗')) + '</span></div>' +
-    '<div class="azia-pf-foot"><span class="azia-pf-title" title="' + work.title + '">' + work.title + '</span><span class="azia-pf-num">' + num + '</span></div>';
-   card.onclick = function() { openMediaModal(work, card); };
-   cardGrid.appendChild(card);
-  });
-
-  if (totalPages > 1) {
-   moreWrap.style.display = "block";
-   moreWrap.innerHTML = "";
-
-   var pager = document.createElement("div");
-   pager.className = "azia-pager";
-
-   var prevBtn = document.createElement("button");
-   prevBtn.type = "button";
-   prevBtn.className = "azia-page-btn nav";
-   prevBtn.textContent = "◀ 이전";
-   prevBtn.disabled = activePage === 1;
-   prevBtn.onclick = function() {
-    if (activePage > 1) { activePage--; renderCategory(); }
-   };
-   pager.appendChild(prevBtn);
-
-   buildPageNumbers(activePage, totalPages).forEach(function(item) {
-    if (item === "...") {
-     var dots = document.createElement("span");
-     dots.className = "azia-page-dots";
-     dots.textContent = "···";
-     pager.appendChild(dots);
-    } else {
-     var pBtn = document.createElement("button");
-     pBtn.type = "button";
-     pBtn.className = "azia-page-btn" + (item === activePage ? " active" : "");
-     pBtn.textContent = item;
-     pBtn.onclick = function() {
-      if (activePage !== item) { activePage = item; renderCategory(); }
-     };
-     pager.appendChild(pBtn);
+  // 코드 클릭한 작품 위치에 팝업 표시 시작
+  function openMediaModal(work, triggerEl) {
+    var modalCard = modal.querySelector(".azia-modal-card");
+    if (modalCard) {
+      if (triggerEl && triggerEl.getBoundingClientRect) {
+        var rect = triggerEl.getBoundingClientRect();
+        var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+        var topPos = Math.round(rect.top - 90);
+        if (topPos > vh - 580) topPos = vh - 580;
+        if (topPos < 20) topPos = 20;
+        modalCard.style.marginTop = topPos + "px";
+      } else {
+        modalCard.style.marginTop = "40px";
+      }
     }
-   });
 
-   var nextBtn = document.createElement("button");
-   nextBtn.type = "button";
-   nextBtn.className = "azia-page-btn nav";
-   nextBtn.textContent = "다음 ▶";
-   nextBtn.disabled = activePage === totalPages;
-   nextBtn.onclick = function() {
-    if (activePage < totalPages) { activePage++; renderCategory(); }
-   };
-   pager.appendChild(nextBtn);
+    modalTitle.textContent = work.title || "";
+    modalImg.style.display = "none"; modalImg.src = "";
+    modalVideoWrap.style.display = "none"; modalVideoWrap.innerHTML = "";
+    modalGifGrid.style.display = "none"; modalGifGrid.innerHTML = "";
 
-   var info = document.createElement("div");
-   info.className = "azia-page-info";
-   info.textContent = activePage + " / " + totalPages + " 페이지 · 총 " + works.length + "개 작품 (다음 장을 넘겨 더 구경해 보세요!)";
+    if (work.gifs && work.gifs.length) {
+      modalGifGrid.className = "azia-modal-gif-grid" + (work.gifs.length <= 4 ? " cols-2" : "");
+      modalGifGrid.innerHTML = work.gifs.map(function(gSrc) {
+        return '<div class="azia-modal-gif-item"><img src="' + gSrc + '" alt="GIF 샘플"></div>';
+      }).join("");
+      modalGifGrid.style.display = "grid";
+      modal.classList.add("open");
+    } else if (work.video) {
+      modalVideoWrap.style.display = "block";
+      var ytId = getYouTubeId(work.video);
+      modalVideoWrap.innerHTML = ytId
+        ? '<iframe src="https://www.youtube.com/embed/' + ytId + '?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'
+        : '<video src="' + work.video + '" controls autoplay playsinline></video>';
+      modal.classList.add("open");
 
-   moreWrap.appendChild(pager);
-   moreWrap.appendChild(info);
-  } else {
-   moreWrap.style.display = "none";
-   moreWrap.innerHTML = "";
+      // 코드 팝업 이미지 폴더 양방향 자동 탐색 시작
+    } else if (work.img) {
+      modalImg.style.display = "block";
+      modalImg.dataset.tried = "";
+      modalImg.onerror = function() {
+        if (this.dataset.tried || !work.img || work.img.indexOf("http") === 0 || work.img.indexOf("data:") === 0) return;
+        this.dataset.tried = "1";
+        if (work.img.indexOf("/") === -1) {
+          this.src = "images/" + activeCatId + "/" + work.img;
+        } else {
+          this.src = work.img.split("/").pop();
+        }
+      };
+      modalImg.src = work.img;
+      modal.classList.add("open");
+    }
+    // 코드 팝업 이미지 폴더 양방향 자동 탐색 끝
   }
- }
- if (cats.length) { renderTabs(); renderCategory(); }
- // 코드 연금술 도감 책장 넘기기(페이지네이션) 및 GIF 묶음 팝업 재생 끝
+  // 코드 클릭한 작품 위치에 팝업 표시 끝
 
+  function closeMediaModal() {
+    modal.classList.remove("open");
+    modalVideoWrap.innerHTML = "";
+    modalGifGrid.innerHTML = "";
+    modalImg.src = "";
+  }
+  document.getElementById("azia-modal-close").onclick = closeMediaModal;
+  modal.onclick = function(e) { if (e.target === modal) closeMediaModal(); };
+
+  function goPrevPage() {
+    if (activePage > 1) { activePage--; renderCategory(); }
+  }
+  function goNextPage() {
+    if (activePage < currentTotalPages) { activePage++; renderCategory(); }
+  }
+
+  sidePrev.onclick = goPrevPage;
+  sideNext.onclick = goNextPage;
+  topPrev.onclick = goPrevPage;
+  topNext.onclick = goNextPage;
+
+  // 모바일 좌우 스와이프 페이지 넘김 지원
+  var touchStartX = 0;
+  var touchStartY = 0;
+  cardGrid.addEventListener("touchstart", function(e) {
+    if (!e.touches || !e.touches.length) return;
+    touchStartX = e.touches[0].clientX;
+    touchStartY = e.touches[0].clientY;
+  }, { passive: true });
+  cardGrid.addEventListener("touchend", function(e) {
+    if (!e.changedTouches || !e.changedTouches.length || currentTotalPages <= 1) return;
+    var dx = e.changedTouches[0].clientX - touchStartX;
+    var dy = e.changedTouches[0].clientY - touchStartY;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      if (dx < 0) goNextPage();
+      else goPrevPage();
+    }
+  }, { passive: true });
+
+  function renderTabs() {
+    tabBar.innerHTML = "";
+    cats.forEach(function(cat) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "azia-tab-btn" + (cat.id === activeCatId ? " active" : "");
+      btn.textContent = cat.tab;
+      btn.onclick = function() {
+        activeCatId = cat.id;
+        activeFolder = "ALL";
+        activePage = 1;
+        renderTabs();
+        renderCategory();
+      };
+      tabBar.appendChild(btn);
+    });
+  }
+
+  function buildPageNumbers(current, total) {
+    var list = [];
+    if (total <= 7) {
+      for (var i = 1; i <= total; i++) list.push(i);
+      return list;
+    }
+    list.push(1);
+    if (current > 3) list.push("...");
+    var start = Math.max(2, current - 1);
+    var end = Math.min(total - 1, current + 1);
+    for (var j = start; j <= end; j++) list.push(j);
+    if (current < total - 2) list.push("...");
+    list.push(total);
+    return list;
+  }
+
+  function renderFolderBar(allWorks) {
+    var folderNames = [];
+    var counts = {};
+    allWorks.forEach(function(w) {
+      var f = (w.folder || "").trim();
+      if (f) {
+        if (!counts[f]) {
+          counts[f] = 0;
+          folderNames.push(f);
+        }
+        counts[f]++;
+      }
+    });
+
+    if (!folderNames.length) {
+      folderBar.className = "azia-folder-bar";
+      folderBar.innerHTML = "";
+      activeFolder = "ALL";
+      return;
+    }
+
+    if (activeFolder !== "ALL" && !counts[activeFolder]) {
+      activeFolder = "ALL";
+    }
+
+    folderBar.className = "azia-folder-bar show";
+    folderBar.innerHTML = '<span class="azia-folder-label">📂 용도별 폴더 보기:</span>';
+
+    var allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.className = "azia-folder-btn" + (activeFolder === "ALL" ? " active" : "");
+    allBtn.textContent = "전체 (" + allWorks.length + ")";
+    allBtn.onclick = function() {
+      activeFolder = "ALL";
+      activePage = 1;
+      renderCategory();
+    };
+    folderBar.appendChild(allBtn);
+
+    folderNames.forEach(function(fname) {
+      var fBtn = document.createElement("button");
+      fBtn.type = "button";
+      fBtn.className = "azia-folder-btn" + (activeFolder === fname ? " active" : "");
+      fBtn.textContent = fname + " (" + counts[fname] + ")";
+      fBtn.onclick = function() {
+        activeFolder = fname;
+        activePage = 1;
+        renderCategory();
+      };
+      folderBar.appendChild(fBtn);
+    });
+  }
+
+  function renderCategory() {
+    var cat = cats.filter(function(c) { return c.id === activeCatId; })[0];
+    if (!cat) return;
+
+    var pricesHtml = (cat.prices || []).map(function(p) {
+      return '<div class="azia-price-item' + (p.best ? ' best' : '') + '">' +
+        '<div><div class="azia-pi-name">' + p.name + '</div><div class="azia-pi-desc">' + p.desc + '</div></div>' +
+        '<div class="azia-pi-val">' + p.cost + '</div></div>';
+    }).join("");
+    pricePanel.innerHTML =
+      '<div class="azia-price-top"><h3>' + cat.title + '</h3><span class="azia-cat-badge ' + cat.badgeType + '">' + cat.badgeText + '</span></div>' +
+      '<div class="azia-price-note">' + cat.note + '</div>' +
+      '<div class="azia-price-grid">' + pricesHtml + '</div>';
+
+    var allWorks = cat.works || [];
+    renderFolderBar(allWorks);
+
+    var works = activeFolder === "ALL"
+      ? allWorks
+      : allWorks.filter(function(w) { return (w.folder || "").trim() === activeFolder; });
+
+    var perPage = cat.cols === 2 ? 6 : 12;
+    var totalPages = Math.max(1, Math.ceil(works.length / perPage));
+    currentTotalPages = totalPages;
+    if (activePage > totalPages) activePage = totalPages;
+    if (activePage < 1) activePage = 1;
+
+    var startIdx = (activePage - 1) * perPage;
+    var pageWorks = works.slice(startIdx, startIdx + perPage);
+
+    // 좌·우 대형 버튼 및 상단 간편 바 상태 업데이트
+    if (totalPages > 1) {
+      gridStage.className = "azia-grid-stage";
+      topPager.className = "azia-top-pager show";
+      topStatus.textContent = activePage + " / " + totalPages + " 페이지 · 총 " + works.length + "개";
+      sidePrev.disabled = activePage === 1;
+      sideNext.disabled = activePage === totalPages;
+      topPrev.disabled = activePage === 1;
+      topNext.disabled = activePage === totalPages;
+    } else {
+      gridStage.className = "azia-grid-stage single-page";
+      topPager.className = "azia-top-pager";
+    }
+
+    cardGrid.className = "azia-card-grid" + (cat.cols === 2 ? " cols-2" : " cols-4");
+    cardGrid.style.animation = "none";
+    void cardGrid.offsetWidth;
+    cardGrid.style.animation = "";
+    cardGrid.innerHTML = "";
+
+    pageWorks.forEach(function(work, idx) {
+      var globalIdx = startIdx + idx + 1;
+      var num = globalIdx < 10 ? "0" + globalIdx : "" + globalIdx;
+      var card = document.createElement("div");
+      card.className = "azia-pf-card";
+      var ytId = work.video ? getYouTubeId(work.video) : "";
+      var thumbUrl = work.thumb
+        || (work.gifs && work.gifs.length && work.gifs[0] ? work.gifs[0] : "")
+        || work.img
+        || (ytId ? "https://img.youtube.com/vi/" + ytId + "/hqdefault.jpg" : "");
+      var isVideo = !!work.video;
+      var hasGifs = !!(work.gifs && work.gifs.length);
+      var folderTag = (work.folder || "").trim();
+
+      // 코드 카드 썸네일 폴더 양방향 자동 탐색 시작
+      var fallbackSrc = "";
+      if (thumbUrl && thumbUrl.indexOf("http") !== 0 && thumbUrl.indexOf("data:") !== 0) {
+        fallbackSrc = (thumbUrl.indexOf("/") === -1)
+          ? ("images/" + cat.id + "/" + thumbUrl)
+          : thumbUrl.split("/").pop();
+      }
+      var thumbContent = thumbUrl
+        ? '<img src="' + thumbUrl + '" alt="' + work.title + '" loading="lazy"' +
+          (fallbackSrc ? ' onerror="if(!this.dataset.tried){this.dataset.tried=\'1\';this.src=\'' + fallbackSrc.replace(/'/g, "\\'") + '\';}"' : '') + '>'
+        : '<span>' + work.title + '<br>(편집기에서 이미지/영상 추가)</span>';
+      // 코드 카드 썸네일 폴더 양방향 자동 탐색 끝
+
+      card.innerHTML =
+        '<div class="azia-pf-thumb' + (cat.wide ? ' wide' : '') + '">' + thumbContent +
+        (hasGifs ? '<span class="azia-pf-gif-badge">GIF ×' + work.gifs.length + '</span>' : '') +
+        (folderTag && activeFolder === "ALL" ? '<span class="azia-pf-folder-tag">' + folderTag + '</span>' : '') +
+        (isVideo && !hasGifs ? '<span class="azia-pf-play">▶</span>' : '') +
+        '<span class="azia-pf-zoom">' + (hasGifs ? '🎞️' : (isVideo ? '▶' : '↗')) + '</span></div>' +
+        '<div class="azia-pf-foot"><span class="azia-pf-title" title="' + work.title + '">' + work.title + '</span><span class="azia-pf-num">' + num + '</span></div>';
+      card.onclick = function() { openMediaModal(work, card); };
+      cardGrid.appendChild(card);
+    });
+
+    if (totalPages > 1) {
+      moreWrap.style.display = "block";
+      moreWrap.innerHTML = "";
+
+      var pager = document.createElement("div");
+      pager.className = "azia-pager";
+
+      var prevBtn = document.createElement("button");
+      prevBtn.type = "button";
+      prevBtn.className = "azia-page-btn nav";
+      prevBtn.textContent = "◀ 이전 페이지";
+      prevBtn.disabled = activePage === 1;
+      prevBtn.onclick = goPrevPage;
+      pager.appendChild(prevBtn);
+
+      buildPageNumbers(activePage, totalPages).forEach(function(item) {
+        if (item === "...") {
+          var dots = document.createElement("span");
+          dots.className = "azia-page-dots";
+          dots.textContent = "···";
+          pager.appendChild(dots);
+        } else {
+          var pBtn = document.createElement("button");
+          pBtn.type = "button";
+          pBtn.className = "azia-page-btn" + (item === activePage ? " active" : "");
+          pBtn.textContent = item;
+          pBtn.onclick = function() {
+            if (activePage !== item) { activePage = item; renderCategory(); }
+          };
+          pager.appendChild(pBtn);
+        }
+      });
+
+      var nextBtn = document.createElement("button");
+      nextBtn.type = "button";
+      nextBtn.className = "azia-page-btn nav";
+      nextBtn.textContent = "다음 페이지 ▶";
+      nextBtn.disabled = activePage === totalPages;
+      nextBtn.onclick = goNextPage;
+      pager.appendChild(nextBtn);
+
+      var info = document.createElement("div");
+      info.className = "azia-page-info";
+      info.textContent = activePage + " / " + totalPages + " 페이지 · 총 " + works.length + "개 작품 (좌·우 화살표를 눌러 다음 장을 구경해 보세요!)";
+
+      moreWrap.appendChild(pager);
+      moreWrap.appendChild(info);
+    } else {
+      moreWrap.style.display = "none";
+      moreWrap.innerHTML = "";
+    }
+  }
+  if (cats.length) { renderTabs(); renderCategory(); }
+  // 코드 연금술 도감 책장 넘기기(좌·우 버튼 · 소분류 폴더 · 스와이프) 및 GIF 묶음 팝업 재생 끝
 
   // 6. 진행 방식 · 공지사항 · 신청 양식
   var procList = document.getElementById("azia-process-list");
@@ -1027,6 +1295,7 @@
 })();
 </script>
 <!-- 코드 외부 데이터(data.js) 연결 및 자동 렌더링 끝 -->
+
 <!-- 코드 iframe 자동 높이 전송 시작 -->
 <script>
 (function() {
