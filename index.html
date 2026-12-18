@@ -390,6 +390,55 @@
     filter: drop-shadow(0 6px 10px rgba(242, 194, 139, 0.4));
     transform: translateY(-2px);
   }
+
+  /* 코드 자신있는 메뉴 책갈피 발도장 마크 스타일 시작 */
+  .azia-book-top-layout .azia-tab-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .azia-bottom-tabs-wrap .azia-tab-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  .azia-tab-label {
+    min-width: 0;
+  }
+  .azia-tab-stamp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    transform: rotate(-14deg);
+    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35));
+    pointer-events: none;
+  }
+  .azia-tab-stamp img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .azia-tab-stamp-emoji {
+    font-size: 17px;
+    line-height: 1;
+    background: rgba(200, 82, 62, 0.92);
+    color: #FFFBF0;
+    border: 1.5px solid #FFD9CE;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  /* 코드 자신있는 메뉴 책갈피 발도장 마크 스타일 끝 */
+  
   /* 코드 마도서 좌측·하단 리본 V자 책갈피 탭 및 큰 안내 배너 스타일 끝 */
   
   .azia-price-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
@@ -1234,6 +1283,18 @@
     }
   }
 
+  function buildTabButtonInner(cat) {
+    var html = '<span class="azia-tab-label">' + cat.tab + '</span>';
+    if (cat.stamped) {
+      if (cfg.stampUrl) {
+        html += '<span class="azia-tab-stamp" title="자신있는 추천 메뉴!"><img src="' + cfg.stampUrl + '" alt="발도장"></span>';
+      } else {
+        html += '<span class="azia-tab-stamp" title="자신있는 추천 메뉴!"><span class="azia-tab-stamp-emoji">🐾</span></span>';
+      }
+    }
+    return html;
+  }
+
   function renderTabs() {
     tabBar.innerHTML = "";
     tabBarBottom.innerHTML = "";
@@ -1244,17 +1305,19 @@
     bottomTabsWrap.style.display = "block";
 
     cats.forEach(function(cat) {
+      var btnHtml = buildTabButtonInner(cat);
+
       var topBtn = document.createElement("button");
       topBtn.type = "button";
       topBtn.className = "azia-tab-btn" + (cat.id === activeCatId ? " active" : "");
-      topBtn.textContent = cat.tab;
+      topBtn.innerHTML = btnHtml;
       topBtn.onclick = function() { selectCategory(cat.id, false); };
       tabBar.appendChild(topBtn);
 
       var botBtn = document.createElement("button");
       botBtn.type = "button";
       botBtn.className = "azia-tab-btn" + (cat.id === activeCatId ? " active" : "");
-      botBtn.textContent = cat.tab;
+      botBtn.innerHTML = btnHtml;
       botBtn.onclick = function() { selectCategory(cat.id, true); };
       tabBarBottom.appendChild(botBtn);
     });
