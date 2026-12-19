@@ -3876,14 +3876,15 @@ window.AZIA_CONFIG = {
           "img": "images/ld/KakaoTalk_20260205_142841915.png",
           "video": "",
           "tags": [],
-          "wide": true
+          "wide": false
         },
         {
           "title": "아지아",
           "img": "images/ld/아지아.png",
           "video": "",
           "tags": [],
-          "featured": false
+          "featured": false,
+          "wide": true
         },
         {
           "title": "시루콩 장패드5",
