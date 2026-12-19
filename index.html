@@ -438,14 +438,16 @@
     position: relative;
     z-index: 2;
   }
+
+  /* 코드 책갈피 기본(황금 베이지)·선택(다홍색) 스타일 시작 */
   .azia-book-top-layout .azia-tab-btn {
     width: 100%;
     text-align: left;
     padding: 13px 14px 13px 28px;
     border: none;
     border-radius: 0;
-    background: linear-gradient(90deg, #3D261B, #543627);
-    color: #F2DFC9;
+    background: linear-gradient(135deg, #F6CB96, #C9884E);
+    color: #2B180E;
     font-size: 15px;
     font-weight: 800;
     cursor: pointer;
@@ -457,22 +459,23 @@
     transition: all 0.16s ease;
     clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 14px 50%);
     filter: drop-shadow(-3px 4px 5px rgba(0, 0, 0, 0.35));
-    box-shadow: inset 0 2px 0 rgba(223, 181, 132, 0.45), inset 0 -2px 0 rgba(0, 0, 0, 0.35);
+    box-shadow: inset 0 2px 0 #FFF3DB, inset 0 -2px 0 #8F5628;
   }
   .azia-book-top-layout .azia-tab-btn:hover {
-    background: linear-gradient(90deg, #5B3B2B, #724C37);
-    color: #FFFFFF;
+    background: linear-gradient(135deg, #FFE0B5, #DE9B5E);
+    color: #2B180E;
     transform: translateX(-4px);
+    box-shadow: inset 0 2px 0 #FFFFFF, inset 0 -2px 0 #9E6230;
   }
   .azia-book-top-layout .azia-tab-btn.active {
-    background: linear-gradient(135deg, #F6CB96, #C9884E);
-    color: #2B180E;
+    background: linear-gradient(135deg, #F26B52, #C9422E);
+    color: #FFFBF0;
     margin-right: -2px;
     width: calc(100% + 2px);
-    transform: translateX(-5px);
+    transform: translateX(-6px);
     z-index: 3;
-    filter: drop-shadow(-4px 5px 8px rgba(242, 194, 139, 0.35));
-    box-shadow: inset 0 2px 0 #FFF3DB, inset 0 -2px 0 #8F5628;
+    filter: drop-shadow(-4px 5px 10px rgba(242, 107, 82, 0.48));
+    box-shadow: inset 0 2px 0 #FFB8A8, inset 0 -2px 0 #8A2416;
   }
 
   .azia-price-panel {
@@ -509,10 +512,10 @@
   .azia-bottom-tabs-wrap .azia-tab-btn {
     padding: 13px 14px 23px;
     border: none;
-    border-top: 4px solid #DFB584;
+    border-top: 4px solid #FFF0D4;
     border-radius: 6px 6px 0 0;
-    background: linear-gradient(180deg, #523627, #352118);
-    color: #F2DFC9;
+    background: linear-gradient(180deg, #F6CB96, #C9884E);
+    color: #2B180E;
     font-size: 14.5px;
     font-weight: 800;
     cursor: pointer;
@@ -525,18 +528,20 @@
     filter: drop-shadow(0 5px 6px rgba(0, 0, 0, 0.4));
   }
   .azia-bottom-tabs-wrap .azia-tab-btn:hover {
-    background: linear-gradient(180deg, #6B4835, #4B3123);
-    color: #FFFFFF;
-    border-top-color: #FFF0D4;
+    background: linear-gradient(180deg, #FFE0B5, #DE9B5E);
+    color: #2B180E;
+    border-top-color: #FFFFFF;
     transform: translateY(-3px);
   }
   .azia-bottom-tabs-wrap .azia-tab-btn.active {
-    background: linear-gradient(180deg, #F6CB96, #C9884E);
-    color: #2B180E;
-    border-top-color: #C8523E;
-    filter: drop-shadow(0 6px 10px rgba(242, 194, 139, 0.4));
+    background: linear-gradient(180deg, #F26B52, #C9422E);
+    color: #FFFBF0;
+    border-top-color: #FFD0C4;
+    filter: drop-shadow(0 6px 10px rgba(242, 107, 82, 0.48));
     transform: translateY(-2px);
   }
+  /* 코드 책갈피 기본(황금 베이지)·선택(다홍색) 스타일 끝 */
+
 
   /* 코드 자신있는 메뉴 책갈피 발도장 마크 스타일 시작 */
   .azia-tab-label { min-width: 0; }
@@ -824,7 +829,11 @@
       clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 9px), 0 100%);
       font-size: 14px; transform: none !important; margin-right: 0;
     }
-    .azia-book-top-layout .azia-tab-btn.active { width: auto; border-top-color: #C8523E; }
+
+    /* 코드 모바일 선택 책갈피 상단선 다홍 포인트 시작 */
+    .azia-book-top-layout .azia-tab-btn.active { width: auto; border-top-color: #FFD0C4; }
+    /* 코드 모바일 선택 책갈피 상단선 다홍 포인트 끝 */
+    
     .azia-price-panel { border-radius: 16px; padding: 18px 16px; }
     .azia-bottom-tabs-wrap .azia-tab-btn { padding: 10px 14px 18px; font-size: 14px; }
     .azia-page-btn { min-width: 38px; height: 40px; font-size: 14.5px; }
