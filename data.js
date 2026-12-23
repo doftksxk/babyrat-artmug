@@ -1707,7 +1707,7 @@ window.AZIA_CONFIG = {
     },
     {
       "id": "gif",
-      "tab": "⚗️ 움짤 · SD애니",
+      "tab": "⚗️ 후원 · 움짤 · SD애니",
       "title": "움짤 · 짚톡 · SD 애니메이션 (대표 주력)",
       "badgeText": "🔥 아지아 대표 연성!",
       "badgeType": "open",
@@ -1742,7 +1742,7 @@ window.AZIA_CONFIG = {
       ],
       "works": [
         {
-          "title": "니지산지 EN 바르버벨리온 후원 애니메이션",
+          "title": "니지산지 EN 바르버벨리온 후원 애니메이션 (LIVE2D)",
           "img": "images/gif/16754442071.gif",
           "video": "",
           "tags": [
@@ -1751,7 +1751,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "니지산지 EN 바르버벨리온 후원 애니메이션",
+          "title": "니지산지 EN 바르버벨리온 후원 애니메이션 (LIVE2D)",
           "img": "images/gif/16754442070.gif",
           "video": "",
           "tags": [
@@ -1760,7 +1760,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "깐숙애니_02_아기쥐작업소_nill",
+          "title": "깐숙 후원 (고퀄애니)",
           "img": "images/gif/깐숙애니_02_아기쥐작업소_nill.gif",
           "video": "",
           "tags": [
@@ -1770,7 +1770,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "깐숙애니_01_아기쥐작업소_nill",
+          "title": "깐숙 후원 (고퀄애니)",
           "img": "images/gif/깐숙애니_01_아기쥐작업소_nill.gif",
           "video": "",
           "tags": [
@@ -1779,7 +1779,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "깐숙04 완",
+          "title": "깐숙 후원 (고퀄애니)",
           "img": "images/gif/깐숙04 완.gif",
           "video": "",
           "tags": [
@@ -1789,7 +1789,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "깐숙애니_03_아기쥐작업소",
+          "title": "깐숙 후원 (고퀄애니)",
           "img": "images/gif/깐숙애니_03_아기쥐작업소.gif",
           "video": "",
           "tags": [
@@ -1798,7 +1798,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "얼빡제발",
+          "title": "얼빡제발 (고퀄애니)",
           "img": "images/gif/얼빡제발.gif",
           "video": "",
           "tags": [
@@ -1806,7 +1806,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "비둘기두마리 흩날리는스피커_후원콘_380",
+          "title": "비둘기두마리 후원 (고퀄애니)",
           "img": "images/gif/비둘기두마리 흩날리는스피커_후원콘_380.gif",
           "video": "",
           "tags": [
@@ -1815,7 +1815,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "비둘기두마리 다리동동_후원콘2_380",
+          "title": "비둘기두마리 후원 (고퀄애니)",
           "img": "images/gif/비둘기두마리 다리동동_후원콘2_380.GIF",
           "video": "",
           "tags": [
@@ -1824,7 +1824,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "쫑민 2 완_아기쥐작업소_출처를명시해주세요",
+          "title": "쫑민 후원 (고퀄애니)",
           "img": "images/gif/쫑민 2 완_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -1832,7 +1832,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "쫑민 3 완_아기쥐작업소_출처를명시해주세요",
+          "title": "쫑민 후원 (고퀄애니)",
           "img": "images/gif/쫑민 3 완_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -1841,7 +1841,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "쫑민 4 완_아기쥐작업소_출처를명시해주세요",
+          "title": "쫑민 후원 (고퀄애니)",
           "img": "images/gif/쫑민 4 완_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -1849,7 +1849,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "쫑민 1 완_아기쥐작업소_출처를명시해주세요",
+          "title": "쫑민 후원 (고퀄애니)",
           "img": "images/gif/쫑민 1 완_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -1858,15 +1858,15 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "밍두_아기쥐작업소_토리빙그르르_출처를명시해주세요",
+          "title": "밍두_토리 후원 (고퀄애니)",
           "img": "images/gif/밍두_아기쥐작업소_토리빙그르르_출처를명시해주세요.gif",
           "video": "",
           "tags": [
-            "#룰렛"
+            "#후원콘"
           ]
         },
         {
-          "title": "06. 다유+테토리스_투명단독3_380",
+          "title": "다유 테토리스 (고퀄애니)",
           "img": "images/gif/06. 다유+테토리스_투명단독3_380.gif",
           "video": "",
           "tags": [
@@ -1875,7 +1875,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "4 Copy-510 Copy-512",
+          "title": "패러디",
           "img": "images/gif/4 Copy-510 Copy-512.GIF",
           "video": "",
           "tags": [
@@ -1885,7 +1885,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "유토링_도토리_덮치기_완성",
+          "title": "유토링 후원 (고퀄애니)",
           "img": "images/gif/유토링_도토리_덮치기_완성.gif",
           "video": "",
           "tags": [
@@ -1894,34 +1894,37 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "유토링_도토리밀치기_완성2 Copy-272",
+          "title": "유토링 후원 (고퀄애니)",
           "img": "images/gif/유토링_도토리밀치기_완성2 Copy-272.GIF",
           "video": "",
           "tags": [
             "#후원콘"
           ],
-          "wide": true
+          "wide": true,
+          "featured": true
         },
         {
-          "title": "유토링_파닥이2 Copy-282",
+          "title": "유토링 후원 (간단애니)",
           "img": "images/gif/유토링_파닥이2 Copy-282.GIF",
           "video": "",
           "tags": [
             "#후원콘"
           ],
-          "wide": true
+          "wide": true,
+          "featured": true
         },
         {
-          "title": "유토링_파닥이 Copy-283",
+          "title": "유토링 후원 (간단애니)",
           "img": "images/gif/유토링_파닥이 Copy-283.GIF",
           "video": "",
           "tags": [
             "#후원콘"
           ],
-          "wide": true
+          "wide": true,
+          "featured": true
         },
         {
-          "title": "핫삐 클린업및컬러링2",
+          "title": "핫삐 후원 (고퀄애니)",
           "img": "images/gif/핫삐 클린업및컬러링2.gif",
           "video": "",
           "tags": [
@@ -1931,7 +1934,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "an_아기쥐작업소_2025_야광봉_유즈",
+          "title": "유즈 야광봉 (고퀄애니)",
           "img": "images/gif/an_아기쥐작업소_2025_야광봉_유즈.gif",
           "video": "",
           "tags": [
@@ -1939,7 +1942,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "여린히읗_완",
+          "title": "여린히읗 야광봉 (고퀄애니)",
           "img": "images/gif/여린히읗_완.gif",
           "video": "",
           "tags": [
@@ -1947,7 +1950,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "an_아기쥐작업소_핥콘오리지널_유즈",
+          "title": "유즈_ (고퀄애니)",
           "img": "images/gif/an_아기쥐작업소_핥콘오리지널_유즈.gif",
           "video": "",
           "tags": [
@@ -1955,7 +1958,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "토오끼응원콘",
+          "title": "토오끼 야광봉 (고퀄애니)",
           "img": "images/gif/토오끼응원콘.gif",
           "video": "",
           "tags": [
@@ -1963,7 +1966,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "조이냥의 응원 Copy-301",
+          "title": "조이냥의 야광봉 (고퀄애니)",
           "img": "images/gif/조이냥의 응원 Copy-301.GIF",
           "video": "",
           "tags": [
@@ -1971,7 +1974,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "밥밥 컬러",
+          "title": "밥밥 야광봉 (고퀄애니)",
           "img": "images/gif/밥밥 컬러.gif",
           "video": "",
           "tags": [
@@ -1980,7 +1983,7 @@ window.AZIA_CONFIG = {
           "featured": false
         },
         {
-          "title": "아기쥐작업소_뽀냥봉_380",
+          "title": "뽀냥 야광봉 (고퀄애니)",
           "img": "images/gif/아기쥐작업소_뽀냥봉_380.gif",
           "video": "",
           "tags": [
@@ -1988,7 +1991,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "뽀냥봉_아기쥐작업소_출처를명시해주세요_380",
+          "title": "뽀냥봉 야광봉2 (고퀄애니)",
           "img": "images/gif/뽀냥봉_아기쥐작업소_출처를명시해주세요_380.gif",
           "video": "",
           "tags": [
@@ -1996,7 +1999,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "봉봉응원콘2",
+          "title": "봉봉 야광봉 (고퀄애니)",
           "img": "images/gif/봉봉응원콘2.gif",
           "video": "",
           "tags": [
@@ -2004,7 +2007,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "알플레이_응원_아기쥐작업소_380_무지개",
+          "title": "알플레이_이필 야광봉 (고퀄애니)",
           "img": "images/gif/알플레이_응원_아기쥐작업소_380_무지개.gif",
           "video": "",
           "tags": [
@@ -2012,7 +2015,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "아기쥐작업소_완다호_메트로늄응원봉_확대",
+          "title": "완다호 야광봉 (고퀄애니)",
           "img": "images/gif/아기쥐작업소_완다호_메트로늄응원봉_확대.gif",
           "video": "",
           "tags": [
@@ -2020,7 +2023,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "아기쥐작업소_완다호_메트로늄야광봉_380_서비스",
+          "title": "완다호 야광봉 (고퀄애니)",
           "img": "images/gif/아기쥐작업소_완다호_메트로늄야광봉_380_서비스.gif",
           "video": "",
           "tags": [
@@ -2028,7 +2031,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "느앙_응원_아기쥐작업소",
+          "title": "스텔라이브 리제님 야광봉 (고퀄애니)",
           "img": "images/gif/느앙_응원_아기쥐작업소.gif",
           "video": "",
           "tags": [
@@ -2037,7 +2040,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "라푸봉2_아기쥐작업소_출처를명시해주세요",
+          "title": "라푸봉 야광봉 (고퀄애니)",
           "img": "images/gif/라푸봉2_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2045,7 +2048,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "나츠키오타게_380_확대2",
+          "title": "나츠키 오타게 (고퀄애니)",
           "img": "images/gif/나츠키오타게_380_확대2.gif",
           "video": "",
           "tags": [
@@ -2053,7 +2056,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "나츠키오타게3802",
+          "title": "나츠키 오타게2 (고퀄애니)",
           "img": "images/gif/나츠키오타게3802.gif",
           "video": "",
           "tags": [
@@ -2061,23 +2064,25 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "an_아기쥐작업소_트월킹패러디_X",
+          "title": "슈네님 (고퀄애니)",
           "img": "images/gif/an_아기쥐작업소_트월킹패러디_X.gif",
           "video": "",
           "tags": [
             "#움짤콘"
-          ]
+          ],
+          "featured": true
         },
         {
-          "title": "an_아기쥐작업소_핥콘오리지널",
+          "title": "슈네님 (고퀄애니)2",
           "img": "images/gif/an_아기쥐작업소_핥콘오리지널.gif",
           "video": "",
           "tags": [
             "#움짤콘"
-          ]
+          ],
+          "featured": true
         },
         {
-          "title": "22",
+          "title": "여린히읗 댄스 (고퀄애니)",
           "img": "images/gif/22.gif",
           "video": "",
           "tags": [
@@ -2085,7 +2090,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "까악춤_원본__아기쥐작업소_출처를명시해주세요",
+          "title": "까악춤 (고퀄애니)",
           "img": "images/gif/까악춤_원본__아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2093,7 +2098,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "알플레이_춤추는필구_아기쥐작업소4",
+          "title": "알플레이_춤추는필구 (고퀄애니)",
           "img": "images/gif/알플레이_춤추는필구_아기쥐작업소4.gif",
           "video": "",
           "tags": [
@@ -2101,7 +2106,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "수이 빙구리",
+          "title": "수이 빙구리 (고퀄애니)",
           "img": "images/gif/수이 빙구리.gif",
           "video": "",
           "tags": [
@@ -2109,7 +2114,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "토끼_원본사이즈_빙글_아기쥐작업소_출처를명시해주세요",
+          "title": "토끼빙구리 (고퀄애니)",
           "img": "images/gif/토끼_원본사이즈_빙글_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2117,7 +2122,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "라푸쾅_아기쥐작업소_출처를명시해주세요",
+          "title": "라푸쾅 (고퀄애니)",
           "img": "images/gif/라푸쾅_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2125,7 +2130,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "토꽁냥",
+          "title": "토꽁냥 후원 (고퀄애니)",
           "img": "images/gif/토꽁냥.gif",
           "video": "",
           "tags": [
@@ -2133,7 +2138,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "여린히읗_부웩",
+          "title": "여린히읗_부웩 (고퀄애니)",
           "img": "images/gif/여린히읗_부웩.gif",
           "video": "",
           "tags": [
@@ -2141,7 +2146,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "밤뇽_밤빵핥기",
+          "title": "밤뇽_밤빵핥기 (고퀄애니)",
           "img": "images/gif/밤뇽_밤빵핥기.gif",
           "video": "",
           "tags": [
@@ -2165,7 +2170,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "원본 토끼노래",
+          "title": "원본 토끼노래 (LIVE2D)",
           "img": "images/gif/원본 토끼노래.gif",
           "video": "",
           "tags": [
@@ -2181,7 +2186,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "an_아기쥐작업소_댕충콘_112 Copy-678",
+          "title": "유즈_댕충콘 후원 (간단애니)",
           "img": "images/gif/an_아기쥐작업소_댕충콘_112 Copy-678.GIF",
           "video": "",
           "tags": [
@@ -2189,7 +2194,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "울먹_유즈",
+          "title": "울먹_유즈 (고퀄애니)",
           "img": "images/gif/울먹_유즈.gif",
           "video": "",
           "tags": [
@@ -2197,7 +2202,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "유즈땡깡2_클로즈업3_112",
+          "title": "유즈땡깡 (고퀄애니)",
           "img": "images/gif/유즈땡깡2_클로즈업3_112.gif",
           "video": "",
           "tags": [
@@ -2205,15 +2210,16 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "아기쥐작업소_출처를명시해주세요_112_세아_1차_ㅗㅜㅑ3 Copy-710",
+          "title": "세아 ㅗㅜㅑ 후원 (간단애니)",
           "img": "images/gif/아기쥐작업소_출처를명시해주세요_112_세아_1차_ㅗㅜㅑ3 Copy-710.GIF",
           "video": "",
           "tags": [
             "#움짤콘"
-          ]
+          ],
+          "featured": true
         },
         {
-          "title": "아기쥐작업소_출처를명시해주세요_112_세아_1차_사악한웃음_효과 Copy-712",
+          "title": "세아 사악한 웃음 (고퀄애니)",
           "img": "images/gif/아기쥐작업소_출처를명시해주세요_112_세아_1차_사악한웃음_효과 Copy-712.GIF",
           "video": "",
           "tags": [
@@ -2221,7 +2227,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "아기쥐작업소_출처를명시해주세요_112_세아_1차_의문콘 Copy-707",
+          "title": "세아 의문콘 후원 (간단애니)",
           "img": "images/gif/아기쥐작업소_출처를명시해주세요_112_세아_1차_의문콘 Copy-707.GIF",
           "video": "",
           "tags": [
@@ -2229,16 +2235,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "나월_별풍버전",
-          "img": "images/gif/나월_별풍버전.gif",
-          "video": "",
-          "tags": [
-            "#후원콘"
-          ],
-          "wide": true
-        },
-        {
-          "title": "임티용",
+          "title": "임티용 (고퀄애니)",
           "img": "images/gif/임티용.gif",
           "video": "",
           "tags": [
@@ -2247,7 +2244,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "RIRI",
+          "title": "RIRI 룰렛 (고퀄애니)",
           "img": "images/gif/RIRI.gif",
           "video": "",
           "tags": [
@@ -2257,7 +2254,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "네코케노_선컬러ef",
+          "title": "네코케노 후원 (고퀄애니)",
           "img": "images/gif/네코케노_선컬러ef.gif",
           "video": "",
           "tags": [
@@ -2267,7 +2264,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "벤젠 4",
+          "title": "벤젠 후원 (고퀄애니)",
           "img": "images/gif/벤젠 4.gif",
           "video": "",
           "tags": [
@@ -2275,7 +2272,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "유토링_냠냠_완",
+          "title": "유토링_냠냠_ (고퀄애니)",
           "img": "images/gif/유토링_냠냠_완.gif",
           "video": "",
           "tags": [
@@ -2283,7 +2280,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "유토링 갸웃_컬러",
+          "title": "유토링 갸웃 후원 (간단애니)",
           "img": "images/gif/유토링 갸웃_컬러.gif",
           "video": "",
           "tags": [
@@ -2291,7 +2288,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "다유_부비부비 완성3",
+          "title": "다유 후원 (고퀄애니)",
           "img": "images/gif/다유_부비부비 완성3.gif",
           "video": "",
           "tags": [
@@ -2299,7 +2296,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "안아줘요퐉스380_아기쥐작업소_출처를명시해주세요 Copy-445",
+          "title": "안아줘요 후원 (고퀄애니)",
           "img": "images/gif/안아줘요퐉스380_아기쥐작업소_출처를명시해주세요 Copy-445.GIF",
           "video": "",
           "tags": [
@@ -2307,7 +2304,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "마뱀이_까꿍_380_아기쥐작업소_출처를명시해주세요 Copy-406 Copy-410",
+          "title": "마뱀이 후원 (간단애니)",
           "img": "images/gif/마뱀이_까꿍_380_아기쥐작업소_출처를명시해주세요 Copy-406 Copy-410.GIF",
           "video": "",
           "tags": [
@@ -2315,7 +2312,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "마이타케",
+          "title": "마이타케  후원 (간단애니) ",
           "img": "images/gif/마이타케.gif",
           "video": "",
           "tags": [
@@ -2323,7 +2320,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "너귤잉_핥콘_풀샷_380_아기쥐작업소_출처를명시해주세요 Copy-400",
+          "title": "너귤잉_핥콘 (고퀄애니)",
           "img": "images/gif/너귤잉_핥콘_풀샷_380_아기쥐작업소_출처를명시해주세요 Copy-400.GIF",
           "video": "",
           "tags": [
@@ -2339,7 +2336,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "팝콘얌얌_아기쥐작업소_출처를명시해주세요",
+          "title": "팝콘얌얌 후원 (고퀄애니)",
           "img": "images/gif/팝콘얌얌_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2348,7 +2345,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "캔디배터리380_아기쥐작업소_출처를명시해주세요 Copy-346",
+          "title": "캔디배터리 후원 (고퀄애니)",
           "img": "images/gif/캔디배터리380_아기쥐작업소_출처를명시해주세요 Copy-346.GIF",
           "video": "",
           "tags": [
@@ -2357,7 +2354,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "조이냥_2인뚜까_380_아기쥐작업소_출처를명시해주세요 Copy-347",
+          "title": "조이냥 후원 (고퀄애니)",
           "img": "images/gif/조이냥_2인뚜까_380_아기쥐작업소_출처를명시해주세요 Copy-347.GIF",
           "video": "",
           "tags": [
@@ -2366,7 +2363,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "아기쥐작업소_됴앙이_출처를명시해주세요_노답댄스_좌우_112",
+          "title": "아기쥐작업소_됴앙이 (고퀄애니)",
           "img": "images/gif/아기쥐작업소_됴앙이_출처를명시해주세요_노답댄스_좌우_112.GIF",
           "video": "",
           "tags": [
@@ -2375,7 +2372,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "아기쥐작업소_됴앙이_출처를명시해주세요_됴앙이_뚜까콘_최종_112",
+          "title": "아기쥐작업소_됴앙이 (고퀄애니)",
           "img": "images/gif/아기쥐작업소_됴앙이_출처를명시해주세요_됴앙이_뚜까콘_최종_112.GIF",
           "video": "",
           "tags": [
@@ -2383,7 +2380,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "조이냥_돈뒤로_아기쥐작업소_출처를명시해주세요 Copy-343",
+          "title": "조이냥 후원 (고퀄애니)",
           "img": "images/gif/조이냥_돈뒤로_아기쥐작업소_출처를명시해주세요 Copy-343.GIF",
           "video": "",
           "tags": [
@@ -2394,7 +2391,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "조이냥_뚜까까_00000 Copy-294 Copy-296 Copy-331",
+          "title": "조이냥_뚜까까 (고퀄애니)",
           "img": "images/gif/조이냥_뚜까까_00000 Copy-294 Copy-296 Copy-331.GIF",
           "video": "",
           "tags": [
@@ -2402,7 +2399,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "조이냥_빙글빙글",
+          "title": "조이냥_빙글빙글 (고퀄애니)",
           "img": "images/gif/조이냥_빙글빙글.GIF",
           "video": "",
           "tags": [
@@ -2411,7 +2408,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "조이냥의머니건_아기쥐작업소_출처를명시해주세요",
+          "title": "조이냥 후원 (고퀄애니)",
           "img": "images/gif/조이냥의머니건_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2421,7 +2418,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "끄덕단독콘",
+          "title": "끄덕단독콘 (간단애니)",
           "img": "images/gif/끄덕단독콘.GIF",
           "video": "",
           "tags": [
@@ -2429,7 +2426,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "둥이님콘_아기쥐작업소_출처를명시해주세요2_치지직전용",
+          "title": "둥이님 후원 (고퀄애니)",
           "img": "images/gif/둥이님콘_아기쥐작업소_출처를명시해주세요2_치지직전용.gif",
           "video": "",
           "tags": [
@@ -2437,16 +2434,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "유토링_도토리_덮치기_완성 Copy-271 Copy-273",
-          "img": "images/gif/유토링_도토리_덮치기_완성 Copy-271 Copy-273.GIF",
-          "video": "",
-          "tags": [
-            "#후원콘"
-          ],
-          "wide": true
-        },
-        {
-          "title": "치지직_BS_응원_빙그리_아기쥐작업소_출처를명시해주세요",
+          "title": "치지직_BS_ (고퀄애니)",
           "img": "images/gif/치지직_BS_응원_빙그리_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2454,7 +2442,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "치지직_BS_응원_아기쥐작업소_출처를명시해주세요 Copy-255",
+          "title": "BS 야광봉 (고퀄애니)",
           "img": "images/gif/치지직_BS_응원_아기쥐작업소_출처를명시해주세요 Copy-255.gif",
           "video": "",
           "tags": [
@@ -2462,7 +2450,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "챠멜콩_30",
+          "title": "챠멜콩 (고퀄애니)",
           "img": "images/gif/챠멜콩_30.gif",
           "video": "",
           "tags": [
@@ -2470,7 +2458,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "✦서비스!✦꿔다놓은비스자루_출처를명시해주세요_112",
+          "title": "꿔다놓은비스자루 후원 (간단애니)",
           "img": "images/gif/✦서비스!✦꿔다놓은비스자루_출처를명시해주세요_112.gif",
           "video": "",
           "tags": [
@@ -2478,7 +2466,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "✦서비스!✦꿔다놓은챠멜자루_출처를명시해주세요",
+          "title": "꿔다놓은챠멜자루 후원 (간단애니)",
           "img": "images/gif/✦서비스!✦꿔다놓은챠멜자루_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2486,7 +2474,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "챠멜응원콘2 Copy-195",
+          "title": "챠멜 야광봉 (고퀄애니)",
           "img": "images/gif/챠멜응원콘2 Copy-195.gif",
           "video": "",
           "tags": [
@@ -2494,7 +2482,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "혜담치링일반",
+          "title": "혜담 치링 (고퀄애니)",
           "img": "images/gif/혜담치링일반.gif",
           "video": "",
           "tags": [
@@ -2502,7 +2490,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "2. 혜담응원콘4",
+          "title": "혜담 야광봉 (고퀄애니)",
           "img": "images/gif/2. 혜담응원콘4.gif",
           "video": "",
           "tags": [
@@ -2510,7 +2498,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "12.밤뇽_트월킹_380",
+          "title": "12.밤뇽_트월킹 (고퀄애니)",
           "img": "images/gif/12.밤뇽_트월킹_380.gif",
           "video": "",
           "tags": [
@@ -2518,7 +2506,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "12.밤뇽_응원봉 완성_112",
+          "title": "밤뇽 야광봉 (고퀄애니)",
           "img": "images/gif/12.밤뇽_응원봉 완성_112.gif",
           "video": "",
           "tags": [
@@ -2526,7 +2514,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "딱콩 애니메이션",
+          "title": "딱콩 (고퀄애니)",
           "img": "images/gif/딱콩 애니메이션.gif",
           "video": "",
           "tags": [
@@ -2534,7 +2522,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "리리레일 후원용 루프",
+          "title": "리리레일 후원 (고퀄애니)",
           "img": "images/gif/리리레일 후원용 루프.gif",
           "video": "",
           "tags": [
@@ -2543,7 +2531,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "캐릭터소스_아기쥐작업소_출처명시해주세요0013 Copy-43 Copy-46",
+          "title": "캐릭터소스 후원 (고퀄애니)",
           "img": "images/gif/캐릭터소스_아기쥐작업소_출처명시해주세요0013 Copy-43 Copy-46.gif",
           "video": "",
           "tags": [
@@ -2551,7 +2539,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "서비스_친구친구리리",
+          "title": "친구친구리리 후원 (간단애니)",
           "img": "images/gif/서비스_친구친구리리.gif",
           "video": "",
           "tags": [
@@ -2559,7 +2547,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "리리후원콘_아기쥐작업소_출처를명시해주세요",
+          "title": "리리후원콘 후원 (고퀄애니)",
           "img": "images/gif/리리후원콘_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2567,7 +2555,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "쇼트케이크폴라곰_아기쥐작업소_출처를명시해주세용",
+          "title": "쇼트케이크폴라곰 후원 (고퀄애니)",
           "img": "images/gif/쇼트케이크폴라곰_아기쥐작업소_출처를명시해주세용.gif",
           "video": "",
           "tags": [
@@ -2575,7 +2563,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "폴라곰 2차 투명_아기쥐작업소_신청해주셔서감사합니다_출처를명시해주세용",
+          "title": "폴라곰 후원 (고퀄애니)",
           "img": "images/gif/폴라곰 2차 투명_아기쥐작업소_신청해주셔서감사합니다_출처를명시해주세용.gif",
           "video": "",
           "tags": [
@@ -2583,7 +2571,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "밤뇽_밤빵댄스+ 티콘2",
+          "title": "밤뇽_밤빵댄스 (간단애니)",
           "img": "images/gif/밤뇽_밤빵댄스+ 티콘2.gif",
           "video": "",
           "tags": [
@@ -2591,7 +2579,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "밤뇽_밤빵댄스_로고없음",
+          "title": "밤뇽_밤빵댄스 (간단애니)",
           "img": "images/gif/밤뇽_밤빵댄스_로고없음.gif",
           "video": "",
           "tags": [
@@ -2599,7 +2587,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "가람_응원콘_아기쥐작업소_출처를명시해주세요",
+          "title": "가람 야광봉 (고퀄애니)",
           "img": "images/gif/가람_응원콘_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2607,7 +2595,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "가람둠칫_아기쥐작업소_출처를명시해주세요",
+          "title": "가람둠칫 (간단애니)",
           "img": "images/gif/가람둠칫_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2615,7 +2603,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "나나양 애니",
+          "title": "나나양 후원 (고퀄애니)",
           "img": "images/gif/나나양 애니.gif",
           "video": "",
           "tags": [
@@ -2623,7 +2611,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "나나양 쓰담",
+          "title": "나나양 후원 (간단애니)",
           "img": "images/gif/나나양 쓰담.gif",
           "video": "",
           "tags": [
@@ -2632,7 +2620,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "쵸비_쓰담콘",
+          "title": "쵸비 후원 (간단애니)",
           "img": "images/gif/쵸비_쓰담콘.gif",
           "video": "",
           "tags": [
@@ -2641,7 +2629,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "푸딩_나나양_치즈맞기",
+          "title": "푸딩 후원 (간단애니)",
           "img": "images/gif/푸딩_나나양_치즈맞기.gif",
           "video": "",
           "tags": [
@@ -2649,7 +2637,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "남연희_공파리파코피2_최종_아기쥐작업소_출처를명시해주세요",
+          "title": "공파리파코피 후원 (고퀄애니)",
           "img": "images/gif/남연희_공파리파코피2_최종_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2658,7 +2646,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "쵸비_한봉지__아기쥐작업소_출처를명시해주세요",
+          "title": "쵸비_한봉지 후원 (간단애니)",
           "img": "images/gif/쵸비_한봉지__아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2666,7 +2654,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "쵸비 치즈",
+          "title": "쵸비 치즈 후원 (간단애니)",
           "img": "images/gif/쵸비 치즈.gif",
           "video": "",
           "tags": [
@@ -2674,7 +2662,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "쎄랑_끄덕콘_아기쥐작업소_출처를명시해주세욧",
+          "title": "쎄랑_끄덕콘 후원 (고퀄애니)",
           "img": "images/gif/쎄랑_끄덕콘_아기쥐작업소_출처를명시해주세욧.gif",
           "video": "",
           "tags": [
@@ -2682,7 +2670,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "연희님 최ㅏ종2-2_아기쥐작업소_출처를명시해주세요",
+          "title": "연희님 후원 (고퀄애니)",
           "img": "images/gif/연희님 최ㅏ종2-2_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2692,7 +2680,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "연희님 최종 3_아기쥐작업소_출처를명시해주세요",
+          "title": "연희 후원 (고퀄애니)",
           "img": "images/gif/연희님 최종 3_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2701,7 +2689,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "연희님 최종_아기쥐작업소_출처를명시해주세요",
+          "title": "연희님 후원 (고퀄애니)",
           "img": "images/gif/연희님 최종_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2710,7 +2698,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "숙봉최종클롭",
+          "title": "숙봉 후원 (고퀄애니)",
           "img": "images/gif/숙봉최종클롭.gif",
           "video": "",
           "tags": [
@@ -2718,7 +2706,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "오리_트위치_아기쥐작업소_출처를명시해주세요 (6)",
+          "title": "오리_트위치 후원 (고퀄애니)",
           "img": "images/gif/오리_트위치_아기쥐작업소_출처를명시해주세요 (6).gif",
           "video": "",
           "tags": [
@@ -2726,7 +2714,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "오리 4주차 애니 최종",
+          "title": "오리 후원 (고퀄애니)",
           "img": "images/gif/오리 4주차 애니 최종.gif",
           "video": "",
           "tags": [
@@ -2736,7 +2724,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "오리 애니메이션 최종",
+          "title": "오리 애니메이션 (고퀄애니)",
           "img": "images/gif/오리 애니메이션 최종.gif",
           "video": "",
           "tags": [
@@ -2744,7 +2732,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "오리 애니메이션 3주차",
+          "title": "오리 후원 (고퀄애니)",
           "img": "images/gif/오리 애니메이션 3주차.gif",
           "video": "",
           "tags": [
@@ -2753,16 +2741,17 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "아기쥐작업소_뮤아리_룰렛애니메이션",
+          "title": "뮤아리 룰렛 (간단애니)",
           "img": "images/gif/아기쥐작업소_뮤아리_룰렛애니메이션.gif",
           "video": "",
           "tags": [
             "#후원콘",
             "#룰렛"
-          ]
+          ],
+          "featured": true
         },
         {
-          "title": "댜댜댜_돈티콘_380 (2)",
+          "title": "하디아 후원 (고퀄애니)",
           "img": "images/gif/댜댜댜_돈티콘_380 (2).gif",
           "video": "",
           "tags": [
@@ -2771,15 +2760,16 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "댜댜댜_무지개티콘_380",
+          "title": "하디아 야광봉 (고퀄애니)",
           "img": "images/gif/댜댜댜_무지개티콘_380.gif",
           "video": "",
           "tags": [
             "#응원봉"
-          ]
+          ],
+          "featured": true
         },
         {
-          "title": "찬휘_허리춤3 end",
+          "title": "찬휘_허리춤 (고퀄애니)",
           "img": "images/gif/찬휘_허리춤3 end.gif",
           "video": "",
           "tags": [
@@ -2787,7 +2777,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "이렌_380_아기쥐작업소_열어",
+          "title": "이렌 후원 (고퀄애니)",
           "img": "images/gif/이렌_380_아기쥐작업소_열어.gif",
           "video": "",
           "tags": [
@@ -2796,7 +2786,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "이렌_380_아기쥐작업소_핥",
+          "title": "이렌 후원 (고퀄애니)",
           "img": "images/gif/이렌_380_아기쥐작업소_핥.gif",
           "video": "",
           "tags": [
@@ -2805,7 +2795,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "이렌_380_아기쥐작업소_내놔",
+          "title": "이렌 후원 (고퀄애니)",
           "img": "images/gif/이렌_380_아기쥐작업소_내놔.gif",
           "video": "",
           "tags": [
@@ -2813,7 +2803,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "야호리",
+          "title": "야호리 후원 (간단애니)",
           "img": "images/gif/야호리.gif",
           "video": "",
           "tags": [
@@ -2822,7 +2812,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "아기쥐작업소_뮤아리_엣취_112",
+          "title": "뮤아리 후원 (간단애니)",
           "img": "images/gif/아기쥐작업소_뮤아리_엣취_112.gif",
           "video": "",
           "tags": [
@@ -2831,7 +2821,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "닉스애니2",
+          "title": "닉스애니 후원 (간단애니)",
           "img": "images/gif/닉스애니2.gif",
           "video": "",
           "tags": [
@@ -2839,7 +2829,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "아지",
+          "title": "아지 후원 (간단애니)",
           "img": "images/gif/아지.gif",
           "video": "",
           "tags": [
@@ -2847,7 +2837,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "뽀냥_아기쥐작업소_룰렛애니메이션_배경_13",
+          "title": "뽀냥 룰렛 (고퀄애니)",
           "img": "images/gif/뽀냥_아기쥐작업소_룰렛애니메이션_배경_13.gif",
           "video": "",
           "tags": [
@@ -2857,7 +2847,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "히나세애니4",
+          "title": "히나 후원 (간단애니)",
           "img": "images/gif/히나세애니4.gif",
           "video": "",
           "tags": [
@@ -2865,15 +2855,16 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "마이곰이_아기쥐작업소_응원봉_출처를명시해주세요",
+          "title": "마이곰이 야광봉 (고퀄애니)",
           "img": "images/gif/마이곰이_아기쥐작업소_응원봉_출처를명시해주세요.gif",
           "video": "",
           "tags": [
             "#응원봉"
-          ]
+          ],
+          "featured": true
         },
         {
-          "title": "므애애애",
+          "title": "므애애애 후원 (간단애니)",
           "img": "images/gif/므애애애.gif",
           "video": "",
           "tags": [
@@ -2882,7 +2873,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "지옥불_애니메이션_아기쥐작업소_출처를명시해주세요",
+          "title": "지옥불 후원 (고퀄애니)",
           "img": "images/gif/지옥불_애니메이션_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2891,7 +2882,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "봉카부비",
+          "title": "봉카부비 후원 (고퀄애니)",
           "img": "images/gif/봉카부비.gif",
           "video": "",
           "tags": [
@@ -2900,7 +2891,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "알플레이_이필츄_아기쥐작업소_선",
+          "title": "알플레이_이필 후원 (간단애니)",
           "img": "images/gif/알플레이_이필츄_아기쥐작업소_선.gif",
           "video": "",
           "tags": [
@@ -2909,7 +2900,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "알플레이_머리콩_아기쥐작업소_투명",
+          "title": "알플레이_머리콩_ (고퀄애니)",
           "img": "images/gif/알플레이_머리콩_아기쥐작업소_투명.gif",
           "video": "",
           "tags": [
@@ -2917,7 +2908,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "알플레이_이필_문열어_필구_원본사이즈",
+          "title": "알플레이_이필_문열어 (고퀄애니)",
           "img": "images/gif/알플레이_이필_문열어_필구_원본사이즈.gif",
           "video": "",
           "tags": [
@@ -2925,7 +2916,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "소핀박수3_아기쥐작업소_출처를명시해주세요",
+          "title": "소핀박수3_ (고퀄애니)",
           "img": "images/gif/소핀박수3_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2933,7 +2924,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "소핀부끄3_아기쥐작업소_출처를명시해주세요",
+          "title": "소핀부끄3_ (고퀄애니)",
           "img": "images/gif/소핀부끄3_아기쥐작업소_출처를명시해주세요.gif",
           "video": "",
           "tags": [
@@ -2949,33 +2940,36 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "나츠키_총빵야빵야완",
+          "title": "나츠키 (고퀄애니)",
           "img": "images/gif/나츠키_총빵야빵야완.gif",
           "video": "",
           "tags": [
             "#후원콘",
             "#움짤콘"
-          ]
+          ],
+          "featured": true
         },
         {
-          "title": "탄생비화오마주",
+          "title": "나츠키 탄생비화 후원 (고퀄애니)",
           "img": "images/gif/탄생비화오마주.gif",
           "video": "",
           "tags": [
             "#후원콘"
           ],
-          "wide": true
+          "wide": true,
+          "featured": true
         },
         {
-          "title": "뚜까노리_380",
+          "title": "나츠키_뚜까노리 (고퀄애니)",
           "img": "images/gif/뚜까노리_380.gif",
           "video": "",
           "tags": [
             "#움짤콘"
-          ]
+          ],
+          "featured": true
         },
         {
-          "title": "닝닝_아웃트로애니메이션",
+          "title": "닝닝 후원 (간단애니)",
           "img": "images/gif/닝닝_아웃트로애니메이션.gif",
           "video": "",
           "tags": [
@@ -3042,7 +3036,7 @@ window.AZIA_CONFIG = {
       ],
       "works": [
         {
-          "title": "스텔라이브 토아님 대기화면 애니메이션",
+          "title": "스텔라이브 토아님 대기화면 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "https://youtu.be/xZhOcPabft0",
           "tags": [
@@ -3051,7 +3045,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "플라네타 쿠온레이님 트렌지션",
+          "title": "플라네타 쿠온레이님 트렌지션 (리액션 2장면)",
           "img": "",
           "video": "https://youtu.be/dCgsYN0p-lo",
           "tags": [
@@ -3060,7 +3054,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "플라네타 치치님 트렌지션",
+          "title": "플라네타 치치님 트렌지션 (리액션 2장면)",
           "img": "",
           "video": "https://youtu.be/c32v2_85kB0",
           "tags": [
@@ -3069,7 +3063,7 @@ window.AZIA_CONFIG = {
           "featured": true
         },
         {
-          "title": "포요님 인트로 애니메이션",
+          "title": "포요님 인트로 애니메이션(스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/O7GhkV5JjbY?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3080,7 +3074,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "미츄 희지님 인트로 애니메이션",
+          "title": "미츄 희지님 인트로 애니메이션(스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/pKZZ5Iyj0hs?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3091,7 +3085,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "스타게이저 낭만숟가락님 인트로 애니메이션",
+          "title": "스타게이저 낭만숟가락님 인트로 애니메이션 (퍼포먼스 3장면)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=wNvICXnZLGE&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=62",
           "tags": [
@@ -3102,7 +3096,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "수젭이님 데뷔 PV",
+          "title": "수젭이님 데뷔 PV (스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/ZiX6EIw2Gho",
           "tags": [
@@ -3113,7 +3107,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "토꽁님 트렌지션",
+          "title": "토꽁님 트렌지션 (리액션 2장면)",
           "img": "",
           "video": "https://youtu.be/YC6neiy2HNY",
           "tags": [
@@ -3124,7 +3118,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "란코님 트렌지션",
+          "title": "란코님 트렌지션 (리액션 2장면)",
           "img": "",
           "video": "https://youtu.be/UMerb47--IE?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3135,7 +3129,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "야시로님 트렌지션",
+          "title": "야시로님 트렌지션 (리액션 2장면)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=GMEy5jTGUeE&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=19",
           "tags": [
@@ -3145,7 +3139,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "유토링님 트렌지션",
+          "title": "유토링님 트렌지션 (포즈 트렌지션 1장면)",
           "img": "",
           "video": "https://youtu.be/mObRb96H7E4?list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y",
           "tags": [
@@ -3153,7 +3147,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "밍두님 트렌지션",
+          "title": "밍두님 트렌지션 (리액션 2장면)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=B96XYVSUN1g&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=67",
           "tags": [
@@ -3162,7 +3156,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "냥냥이 트렌지션",
+          "title": "냥냥이 트렌지션 (포즈 트렌지션 1장면)",
           "img": "",
           "video": "https://youtu.be/n9ZO-QNMYak",
           "tags": [
@@ -3173,7 +3167,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "가람님 인트로",
+          "title": "가람님 인트로 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/tlr6PhWLbP0",
           "tags": [
@@ -3184,7 +3178,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "달루나님 트렌지션",
+          "title": "달루나님 트렌지션 (포즈 트렌지션 1장면)",
           "img": "",
           "video": "https://youtu.be/c693oY5xpAQ?si=a8xHIDDGE9dKy6Np",
           "tags": [
@@ -3195,7 +3189,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "트렌지션",
+          "title": "트렌지션 (포즈 트렌지션 1장면)",
           "img": "",
           "video": "https://youtu.be/4J1b3KFwO7s",
           "tags": [
@@ -3206,7 +3200,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "아마네메이님 인트로",
+          "title": "아마네메이님 인트로 (퍼포먼스 3장면)",
           "img": "",
           "video": "https://youtu.be/LG4XgR3vEz4?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3217,7 +3211,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "맘파님 인트로",
+          "title": "맘파님 인트로 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/iZ-zavPTS5E?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3228,7 +3222,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "뇽맹님 인트로 애니메이션",
+          "title": "뇽맹님 인트로 애니메이션 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/2nEzSzp-4Z0?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3239,7 +3233,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "수이님 트렌지션",
+          "title": "수이님 트렌지션 (퍼포먼스 3장면)",
           "img": "",
           "video": "https://youtu.be/Bsn_CuYp0fw?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3249,7 +3243,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "잼덕님 트렌지션겸 아웃트로",
+          "title": "잼덕님 트렌지션겸 아웃트로 (퍼포먼스 3장면)",
           "img": "",
           "video": "<iframe width=\"1211\" height=\"681\" src=\"https://www.youtube.com/embed/FlgNkuwHt1o?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I\" title=\"잼덕_인트로_사용예제\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
           "tags": [
@@ -3262,7 +3256,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "루얀님 인트로",
+          "title": "루얀님 인트로 (퍼포먼스 3장면)",
           "img": "",
           "video": "https://youtu.be/FRiV568lZOI?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3273,7 +3267,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "고망지님 로딩화면",
+          "title": "고망지님 로딩화면 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "https://youtu.be/mGuQskf8wYI?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3284,7 +3278,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "빛나람님 인트로 애니메이션",
+          "title": "빛나람님 인트로 애니메이션 (스토리텔링 4장면~)",
           "img": "",
           "video": "<iframe width=\"1211\" height=\"681\" src=\"https://www.youtube.com/embed/wOmYjkGb1vE?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I\" title=\"빛나람_스토리텔링인트로_최종 #잔잔 #어쿠스틱\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
           "tags": [
@@ -3295,7 +3289,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "꾸니찡님 인트로 애니메이션",
+          "title": "꾸니찡님 인트로 애니메이션 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/gYm-FkUL9e4?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3306,7 +3300,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "푸뽀님 인트로 애니메이션",
+          "title": "푸뽀님 인트로 애니메이션 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/6xcZ1eljxa8?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3317,7 +3311,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "푸뽀님 로딩화면",
+          "title": "푸뽀님 로딩화면 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "https://youtu.be/43IKBWn8KFE?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3328,7 +3322,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "이랴님 인트로 애니메이션",
+          "title": "이랴님 인트로 애니메이션 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/n4bITI2r-5Q?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3339,7 +3333,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "하해님 인트로 애니메이션",
+          "title": "하해님 인트로 애니메이션 (퍼포먼스 3장면)",
           "img": "",
           "video": "https://youtu.be/HcW_hAGCEyE?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3350,7 +3344,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "유노유노님 인트로 애니메이션",
+          "title": "유노유노님 인트로 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/2bHj0yH0-CE?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3361,7 +3355,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "수녕님 트렌지션",
+          "title": "수녕님 트렌지션 (포즈 트렌지션 1장면)",
           "img": "",
           "video": "https://youtu.be/c9Bo0kVKHbw?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3372,7 +3366,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "수녕님 아웃트로 애니메이션",
+          "title": "수녕님 아웃트로 (퍼포먼스 3장면)",
           "img": "",
           "video": "https://youtu.be/IBkkp87nG_E?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3383,7 +3377,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "희지님 인트로 애니메이션",
+          "title": "희지님 인트로 (리액션 2장면)",
           "img": "",
           "video": "https://youtu.be/ZMgqVO-pifQ?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3393,7 +3387,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "수녕님 인트로 애니메이션",
+          "title": "수녕님 인트로 애니메이션 (퍼포먼스 3장면)",
           "img": "",
           "video": "https://youtu.be/tcoO_mVEfbw?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3404,7 +3398,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "카코이 유이님 인트로 애니메이션",
+          "title": "카코이 유이님 (퍼포먼스 3장면)",
           "img": "",
           "video": "https://youtu.be/2jUMu0Do6i4?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3415,7 +3409,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "시루콩님 데뷔 PV",
+          "title": "시루콩님 데뷔 PV (스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/27TV-IqZeKg?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3427,7 +3421,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "빙밍님 인트로 애니메이션",
+          "title": "빙밍님 인트로 애니메이션 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://youtu.be/3dr4i3SBqok?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3438,7 +3432,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "정한솔님 아웃트로 애니메이션",
+          "title": "정한솔님 아웃트로 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "https://youtu.be/8D4ZX0rCmt4?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I",
           "tags": [
@@ -3449,7 +3443,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "쨈도은님 인트로 애니메이션",
+          "title": "쨈도은님 인트로 (퍼포먼스 3장면)",
           "img": "",
           "video": "<iframe width=\"1211\" height=\"681\" src=\"https://www.youtube.com/embed/FfCCKLXzQxA?list=PLue5bAHsAWW32JluhrtTHUgQprJ7crc1I\" title=\"쩀도은님 리액션 인트로 애니메이션 최종 #칩튠 #게임기 #큐트 #발랄\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
           "tags": [
@@ -3528,7 +3522,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "보리담님 인트로 애니메이션",
+          "title": "보리담님 인트로 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=mUXF9wp0B7k&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=68",
           "tags": [
@@ -3539,7 +3533,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "새 작품 30",
+          "title": "고망지님 트렌지션 (포즈 트렌지션 1장면)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=UPODcDGgudE&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=66",
           "tags": [
@@ -3548,7 +3542,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "마우쥐님 인트로 애니메이션",
+          "title": "마우쥐님 인트로 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=A0Ss1GvU9RA&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=59",
           "tags": [
@@ -3558,7 +3552,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "밍두님 인트로 애니메이션",
+          "title": "밍두님 인트로 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=rkJGeSxOWbE&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=56",
           "tags": [
@@ -3577,7 +3571,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "아즈린님 아웃트로 애니메이션",
+          "title": "아즈린님 아웃트로 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=NQAm29sQoak&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=54",
           "tags": [
@@ -3604,7 +3598,7 @@ window.AZIA_CONFIG = {
           ]
         },
         {
-          "title": "유토링님 트렌지션",
+          "title": "유토링님 트렌지션 (포즈 트렌지션 1장면)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=ubufREvOYWo&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=38",
           "tags": [
@@ -3613,7 +3607,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "아지아 로딩화면",
+          "title": "아지아 로딩화면 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=tQ_fuinKI7Y&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=37",
           "tags": [
@@ -3622,7 +3616,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "유토링님 트렌지션",
+          "title": "유토링님 트렌지션 (포즈 트렌지션 1장면)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=s-Kvpjqh7-U&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=36",
           "tags": [
@@ -3631,7 +3625,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "딸기님 아웃트로 애니메이션",
+          "title": "딸기님 아웃트로 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=g1gNaN3sgNY&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=35",
           "tags": [
@@ -3640,7 +3634,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "아즈린님 로딩화면",
+          "title": "아즈린님 로딩화면 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=I6_kc4w9oG8&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=34",
           "tags": [
@@ -3650,7 +3644,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "밤뇽님 아웃트로 애니메이션",
+          "title": "밤뇽님 아웃트로 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=dbCfOQTch8k&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=31",
           "tags": [
@@ -3660,7 +3654,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "딸기님 로딩화면",
+          "title": "딸기님 로딩화면 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=6w2MfPtfpxI&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=33",
           "tags": [
@@ -3669,7 +3663,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "쨈도은님 인트로 애니메이션",
+          "title": "쨈도은님 인트로 (스토리텔링 4장면~)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=qX367S-RdAI&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=28",
           "tags": [
@@ -3708,7 +3702,7 @@ window.AZIA_CONFIG = {
           "featured": false
         },
         {
-          "title": "러비비님 인트로 애니메이션",
+          "title": "러비비님 인트로 (퍼포먼스 3장면)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=nwg0UyJl1pQ&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=24",
           "tags": [
@@ -3728,7 +3722,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "사라블루님 인트로 애니메이션",
+          "title": "사라블루님 인트로  (리액션 2장면)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=DHUN9pxvk-Y&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=15",
           "tags": [
@@ -3737,7 +3731,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "트렌지션",
+          "title": "트렌지션 (리액션 2장면)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=WrQm5kbG5ow&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=12",
           "tags": [
@@ -3746,7 +3740,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "아멜님 인트로 애니메이션",
+          "title": "아멜님 인트로 (리액션 2장면)",
           "img": "",
           "video": "https://www.youtube.com/watch?v=fshDgyiGDik&list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y&index=10",
           "tags": [
@@ -3755,7 +3749,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "아멜님 아웃트로 애니메이션",
+          "title": "아멜님 아웃트로 (아웃트로 모먼트 1장면 길게 루프)",
           "img": "",
           "video": "<iframe width=\"1083\" height=\"609\" src=\"https://www.youtube.com/embed/5W5WxNUlgr0?list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y\" title=\"[V]아멜_아웃트로\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
           "tags": [
@@ -3764,7 +3758,7 @@ window.AZIA_CONFIG = {
           "wide": true
         },
         {
-          "title": "해이님 인트로 애니메이션",
+          "title": "해이님 인트로 (퍼포먼스 3장면)",
           "img": "",
           "video": "<iframe width=\"1083\" height=\"609\" src=\"https://www.youtube.com/embed/54dbVRQB4Tc?list=PLue5bAHsAWW1fczZhNDPx9hD3WrqUJ36y\" title=\"해이 최종\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
           "tags": [
